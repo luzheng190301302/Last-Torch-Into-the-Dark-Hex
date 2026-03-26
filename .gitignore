@@ -1,0 +1,14 @@
+# Godot 4 generated files
+.godot/
+*.translation
+
+# Build output
+/export/
+/exports/
+
+# Editor-specific
+*.uid
+
+# OS generated
+.DS_Store
+Thumbs.db

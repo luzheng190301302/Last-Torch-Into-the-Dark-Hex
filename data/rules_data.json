@@ -1,0 +1,266 @@
+{
+  "_source": "NoteQuest Expanded World (English), Tiago Junges, Coisinha Verde, 2020",
+  "_note": "All data transcribed directly from rulebook. Array indices 0-5 correspond to d6 results 1-6.",
+
+  "terrain_tables": {
+    "_note": "Roll 1d6 for each neighboring hex. Index = die result - 1. Current terrain = key.",
+    "hot_climate": {
+      "plain":    ["water", "mountain", "forest", "plain", "plain", "plain"],
+      "mountain": ["desert", "mountain", "mountain", "forest", "forest", "plain"],
+      "forest":   ["water", "swamp", "mountain", "forest", "forest", "plain"],
+      "swamp":    ["water", "water", "forest", "swamp", "swamp", "swamp"],
+      "desert":   ["desert", "desert", "desert", "mountain", "mountain", "mountain"],
+      "water":    ["water", "water", "water", "water", "swamp", "plain"]
+    },
+    "cold_climate": {
+      "plain":    ["water", "glacier", "mountain", "forest", "tundra", "plain"],
+      "mountain": ["tundra", "mountain", "mountain", "forest", "forest", "plain"],
+      "forest":   ["water", "glacier", "water", "forest", "forest", "plain"],
+      "glacier":  ["water", "water", "water", "glacier", "glacier", "glacier"],
+      "tundra":   ["water", "tundra", "tundra", "tundra", "mountain", "mountain"],
+      "water":    ["water", "water", "water", "water", "glacier", "plain"]
+    }
+  },
+
+  "terrain_travel_cost": {
+    "_note": "Days of travel (and provisions consumed) to enter this terrain type.",
+    "plain":    1,
+    "mountain": 3,
+    "forest":   2,
+    "swamp":    2,
+    "desert":   2,
+    "water":    null,
+    "glacier":  2,
+    "tundra":   2
+  },
+
+  "location_table": {
+    "_note": "Roll 1d6 when entering a hex. On a 6, there is a location. Then roll 1d6 on the sub-table for that terrain. Index = die result - 1.",
+    "hot_climate": {
+      "plain":    ["Orc City", "Goblin City", "Ruins", "Human City", "Human City", "Human Fortress"],
+      "mountain": ["Orc Fortress", "Orc City", "Ruins", "Volcano", "Dwarven City", "Dwarven Fortress"],
+      "forest":   ["Goblin City", "Goblin City", "Ruins", "Gnome City", "Elven City", "Elven Fortress"],
+      "water":    ["Rocks", "Rocks", null, null, "Reef", "Reef"],
+      "swamp":    ["Orc City", "Goblin City", "Portal", "Portal", "Portal", "Human City"],
+      "desert":   ["Orc City", "Oasis", "Oasis", "Oasis", "Portal", "Human City"]
+    },
+    "cold_climate": {
+      "plain":    ["Orc City", "Goblin City", "Ruins", "Ruins", "Human City", "Human City"],
+      "mountain": ["Orc Fortress", "Orc City", "Ruins", "Ruins", "Dwarven City", "Dwarven Fortress"],
+      "forest":   ["Goblin City", "Goblin City", "Ruins", "Ruins", "Elven City", "Elven Fortress"],
+      "glacier":  ["Thin Ice", "Thin Ice", "Thin Ice", "Thin Ice", "Portal", "Portal"],
+      "tundra":   ["Orc City", "Ruins", "Ruins", "Ruins", "Portal", "Human City"],
+      "water":    [null, null, null, null, null, null]
+    }
+  },
+
+  "travel_events": {
+    "_note": "Roll 2d6 when entering a hex with no location. On 7+, nothing happens. On 6 or less, an event occurs.",
+    "_roll_rule": "Roll 2d6. If result >= 7: nothing happens. If result <= 6: check result against terrain event table.",
+    "water":    {
+      "2":   {"event": "Kraken",    "hp": 50, "dmg": 10, "traits": []},
+      "3-4": {"event": "4 pirates", "hp": 5,  "dmg": 2,  "traits": ["Loot"]},
+      "5-6": {"event": "Storm",     "effect": "Move to a random hex"}
+    },
+    "plain":    {
+      "2":   {"event": "Wyvern",      "hp": 12, "dmg": 6, "traits": ["Firebreath"]},
+      "3-4": {"event": "Orc",         "hp": 6,  "dmg": 3, "traits": ["Loot"]},
+      "5-6": {"event": "Heavy rain",  "effect": "Lose 1 provision"}
+    },
+    "mountain": {
+      "2":   {"event": "Dragon",     "hp": 30, "dmg": 7, "traits": ["Firebreath"]},
+      "3-4": {"event": "2 Orcs",     "hp": 6,  "dmg": 3, "traits": ["Loot"]},
+      "5-6": {"event": "Avalanche",  "effect": "Lose 2 HP"}
+    },
+    "forest":   {
+      "2":   {"event": "Troll",       "hp": 10, "dmg": 6, "traits": ["Regeneration"]},
+      "3-4": {"event": "1d6 Goblins", "hp": 3,  "dmg": 1, "traits": ["Explosive"]},
+      "5-6": {"event": "Heavy rain",  "effect": "Lose 1 provision"}
+    },
+    "swamp":    {
+      "2":   {"event": "Moss Giant",  "hp": 20, "dmg": 2, "traits": []},
+      "3-4": {"event": "Heavy rain",  "effect": "Lose 1 provision"},
+      "5-6": {"event": "Storm",       "effect": "Move to a random hex"}
+    },
+    "desert":   {
+      "2":   {"event": "Giant Worm",  "hp": 30, "dmg": 10, "traits": []},
+      "3-4": {"event": "Sand Storm",  "effect": "Lose 2 provisions"},
+      "5-6": {"event": "Sand Storm",  "effect": "Lose 2 provisions"}
+    },
+    "tundra":   {
+      "2":   {"event": "Yeti",       "hp": 20, "dmg": 5, "traits": []},
+      "3-4": {"event": "Blizzard",   "effect": "Lose 2 provisions"},
+      "5-6": {"event": "Blizzard",   "effect": "Lose 2 provisions"}
+    },
+    "glacier":  {
+      "2":   {"event": "Cracked Ice", "effect": "You died!"},
+      "3-4": {"event": "Cracked Ice", "effect": "You died!"},
+      "5-6": {"event": "Blizzard",    "effect": "Lose 2 provisions"}
+    }
+  },
+
+  "dungeon_type_by_terrain": {
+    "_note": "Roll 1d6. Index = die result - 1. Used when asking about dungeons near a city.",
+    "plain":    ["Palace", "Crypt", "Tomb", "Sanctuary", "Temple", "Prison"],
+    "mountain": ["Crypt", "Sanctuary", "Prison", "Citadel", "Mine", "Cave"],
+    "forest":   ["Tomb", "Temple", "Palace", "Ziggurat", "Laboratory", "Cave"],
+    "swamp":    ["Crypt", "Tomb", "Sanctuary", "Temple", "Prison", "Necropolis"],
+    "desert":   ["Prison", "Palace", "Sanctuary", "Temple", "Pyramid", "Pyramid"],
+    "tundra":   ["Prison", "Palace", "Crypt", "Tomb", "Ziggurat", "Ziggurat"]
+  },
+
+  "ruins_dungeon_type": {
+    "_note": "Roll 2d6 when entering Ruins hex. Key = terrain of the ruins.",
+    "plain":    {"2-4": "Cave", "5-7": "Palace",   "8-9": "Laboratory", "10-11": "Pyramid",    "12": "Entrails (unique)"},
+    "mountain": {"2-4": "Cave", "5-7": "Crypt",    "8-9": "Citadel",    "10-11": "Mine",        "12": "Mega Dungeon (unique)"},
+    "forest":   {"2-4": "Cave", "5-7": "Tomb",     "8-9": "Laboratory", "10-11": "Ziggurat",    "12": "Entrails (unique)"},
+    "tundra":   {"2-4": "Cave", "5-7": "Prison",   "8-9": "Ziggurat",   "10-11": "Necropolis",  "12": "Mega Dungeon (unique)"}
+  },
+
+  "city_actions": {
+    "_note": "Actions available in any city or fortress.",
+    "common": [
+      {"action": "休息",     "cost": "1金币",  "effect": "恢复全部HP和已消耗的法术"},
+      {"action": "修复护甲", "cost": "1金币",  "effect": "恢复一件护甲的全部HP"},
+      {"action": "购买",     "cost": "1金币",  "effect": "获得1支火把或1份口粮（火把上限10，口粮上限20）"},
+      {"action": "出售",     "cost": null,      "effect": "出售任意物品得1金币。魔法物品得1d6-1金币。要塞价格翻倍。"},
+      {"action": "打听",     "cost": null,      "effect": "得知最近地牢的位置"},
+      {"action": "租船",     "cost": "1金币",   "effect": "可在水域移动（需城市/要塞毗邻水域）"}
+    ],
+    "by_race": {
+      "Human":       {"action": "解除诅咒",       "cost": "200金币", "effect": "消除一个诅咒或诅咒物品"},
+      "Dwarf":       {"action": "购买矿灯",       "cost": "40金币",  "effect": "可在战斗中双手持械"},
+      "Elf":         {"action": "购买精灵靴",     "cost": "60金币",  "effect": "2HP护甲；在森林只消耗1份口粮"},
+      "Gnome":       {"action": "学习基础魔法",   "cost": "80金币",  "effect": "随机学习一个基础法术"},
+      "Goblin":      {"action": "购买绿药水",     "cost": "30金币",  "effect": "掷d6：3+恢复全部HP，否则痒一天"},
+      "Orc":         {"action": "购买兽人剑",     "cost": "70金币",  "effect": "兽人剑（伤害1d6+1）"}
+    }
+  },
+
+  "race_table": {
+    "_note": "Roll 2d6. Index = die result - 2 (result 2 = index 0, result 12 = index 10).",
+    "races": [
+      {"roll": 2,  "name": "Slimemen",     "hp": 10, "ability": "如果你吞噬敌人的尸体，可以恢复全部HP。"},
+      {"roll": 3,  "name": "Lightbugster", "hp": 16, "ability": "游戏开始时携带3次光明法术使用次数。"},
+      {"roll": 4,  "name": "Pixie",        "hp": 8,  "ability": "游戏开始时随机获得5个基础法术。"},
+      {"roll": 5,  "name": "Gnome",        "hp": 14, "ability": "游戏开始时随机获得3个基础法术。"},
+      {"roll": 6,  "name": "Elf",          "hp": 16, "ability": "游戏开始时随机获得1个基础法术。"},
+      {"roll": 7,  "name": "Human",        "hp": 20, "ability": "无特殊能力。"},
+      {"roll": 8,  "name": "Dwarf",        "hp": 18, "ability": "寻找密道时，掷两颗骰子取低值。"},
+      {"roll": 9,  "name": "Halfling",     "hp": 14, "ability": "潜行移动时，掷两颗骰子取低值（Boss房间除外）。"},
+      {"roll": 10, "name": "Cat-Person",   "hp": 19, "ability": "可以以双倍价格在城镇出售装备。"},
+      {"roll": 11, "name": "Rinoceroid",   "hp": 24, "ability": "可以用角攻击（伤害1d6）。"},
+      {"roll": 12, "name": "Dragonkin",    "hp": 30, "ability": "游戏开始时携带3次火球法术使用次数。"}
+    ]
+  },
+
+  "class_table": {
+    "_note": "Roll 2d6. Index = die result - 2.",
+    "classes": [
+      {"roll": 2,  "name": "Hobo",        "hp_bonus": 4, "ability": "无特殊能力。",                                   "starting_weapon": "木棍（伤害1d6-2）"},
+      {"roll": 3,  "name": "Grave Digger","hp_bonus": 2, "ability": "对亡灵造成+2伤害。",                            "starting_weapon": "铲子（伤害1d6-1）"},
+      {"roll": 4,  "name": "Noble",       "hp_bonus": 0, "ability": "游戏开始时随机获得1个基础法术。",                "starting_weapon": "细剑（伤害1d6+1）"},
+      {"roll": 5,  "name": "Schoolar",    "hp_bonus": 0, "ability": "游戏开始时随机获得3个基础法术。",                "starting_weapon": "匕首（伤害1d6-1）"},
+      {"roll": 6,  "name": "Blacksmith",  "hp_bonus": 4, "ability": "可以消耗1支火把修复一件护甲。",                  "starting_weapon": "锤子（伤害1d6）"},
+      {"roll": 7,  "name": "Guard",       "hp_bonus": 4, "ability": "无特殊能力。",                                   "starting_weapon": "短剑（伤害1d6）"},
+      {"roll": 8,  "name": "Cook",        "hp_bonus": 2, "ability": "每击杀一只怪物（亡灵除外）获得1金币。",          "starting_weapon": "菜刀（伤害1d6）"},
+      {"roll": 9,  "name": "Locksmith",   "hp_bonus": 2, "ability": "可以在不消耗火把的情况下打开任意门。",           "starting_weapon": "匕首（伤害1d6-1）"},
+      {"roll": 10, "name": "Lumberjack",  "hp_bonus": 4, "ability": "破门时掷骰，结果6则获得1支火把。",               "starting_weapon": "伐木斧（伤害1d6）"},
+      {"roll": 11, "name": "Miner",       "hp_bonus": 4, "ability": "火把用尽时可以离开地牢。",                       "starting_weapon": "镐（伤害1d6-1）"},
+      {"roll": 12, "name": "Gladiator",   "hp_bonus": 6, "ability": "无特殊能力。",                                   "starting_weapon": "短剑（伤害1d6）"}
+    ]
+  },
+
+  "basic_spells": {
+    "_note": "Roll 1d6. Index = die result - 1.",
+    "spells": [
+      {"roll": 1, "name": "治愈",   "effect": "恢复5HP。"},
+      {"roll": 2, "name": "光明",   "effect": "制造一个光球相当于一支火把的效果（不占用手）。"},
+      {"roll": 3, "name": "传送",   "effect": "瞬移到任意空房间。可在战斗中使用以逃跑。"},
+      {"roll": 4, "name": "寒冰射线","effect": "对一只怪物造成4点伤害，且该怪物下回合无法攻击。"},
+      {"roll": 5, "name": "闪电",   "effect": "对一只怪物造成6点伤害。"},
+      {"roll": 6, "name": "火球",   "effect": "对同一房间内所有怪物各造成5点伤害。"}
+    ]
+  },
+
+  "character_starting_resources": {
+    "torches": 10,
+    "coins": 0,
+    "provisions": 20,
+    "max_torches": 10,
+    "max_items_in_backpack": 10,
+    "max_provisions": 20
+  },
+
+  "armor_pieces": {
+    "_note": "Each piece is independent. Cannot equip two of the same piece.",
+    "pieces": [
+      {"name": "Ring",         "name_zh": "戒指",   "hp": 0},
+      {"name": "Bracelets",    "name_zh": "护腕",   "hp": 2},
+      {"name": "Boots",        "name_zh": "靴子",   "hp": 3},
+      {"name": "Shoulderpads", "name_zh": "肩甲",   "hp": 3},
+      {"name": "Helmet",       "name_zh": "头盔",   "hp": 4},
+      {"name": "Breastplate",  "name_zh": "胸甲",   "hp": 10}
+    ]
+  },
+
+  "race_affinity": {
+    "_note": "Ok = can enter and trade. Not allowed = banned.",
+    "your_race": {
+      "Human":        {"Human": true, "Dwarven": true,  "Elven": true,  "Gnome": true, "Goblin": true,  "Orc": false},
+      "Dwarf":        {"Human": true, "Dwarven": true,  "Elven": false, "Gnome": true, "Goblin": false, "Orc": false},
+      "Elf":          {"Human": true, "Dwarven": false, "Elven": true,  "Gnome": true, "Goblin": false, "Orc": false},
+      "Gnome":        {"Human": true, "Dwarven": true,  "Elven": true,  "Gnome": true, "Goblin": true,  "Orc": false},
+      "Halfling":     {"Human": true, "Dwarven": true,  "Elven": true,  "Gnome": true, "Goblin": true,  "Orc": true},
+      "Pixie":        {"Human": true, "Dwarven": false, "Elven": true,  "Gnome": true, "Goblin": true,  "Orc": false},
+      "Cat-Person":   {"Human": true, "Dwarven": true,  "Elven": true,  "Gnome": true, "Goblin": true,  "Orc": false},
+      "Rinoceroid":   {"Human": true, "Dwarven": true,  "Elven": true,  "Gnome": true, "Goblin": true,  "Orc": false},
+      "Lightbugster": {"Human": true, "Dwarven": true,  "Elven": true,  "Gnome": true, "Goblin": true,  "Orc": false},
+      "Slimemen":     {"Human": true, "Dwarven": true,  "Elven": true,  "Gnome": true, "Goblin": true,  "Orc": true},
+      "Dragonkin":    {"Human": true, "Dwarven": false, "Elven": false, "Gnome": true, "Goblin": true,  "Orc": true},
+      "Goblin":       {"Human": true, "Dwarven": false, "Elven": false, "Gnome": true, "Goblin": true,  "Orc": true},
+      "Orc/Ogre":     {"Human": false,"Dwarven": false, "Elven": false, "Gnome": false,"Goblin": true,  "Orc": true},
+      "Other":        {"Human": true, "Dwarven": true,  "Elven": true,  "Gnome": true, "Goblin": true,  "Orc": false}
+    }
+  },
+
+  "special_location_rules": {
+    "Thin Ice": "进入时掷1d6。结果1：掉入冰冷的水中，角色死亡。",
+    "Oasis":    "进入时掷1d6。结果4或更低：这是海市蜃楼。结果5或6：恢复全部HP。",
+    "Reef":     "进入时掷1d6。结果1：船搁浅（损失1份口粮）。结果3或更高：发现水下洞穴。",
+    "Rocks":    "此处无法通行。",
+    "Volcano":  "内有火山洞穴。",
+    "Portal":   "进入传送门后无法返回。在传送门表上掷3d6决定目的地。",
+    "Ruins":    "可以像地牢一样探索废墟。在废墟地牢类型表上掷2d6。"
+  },
+
+  "portal_table": {
+    "_note": "Roll 3d6 when entering a portal.",
+    "results": [
+      {"roll": 3,     "effect": "你的角色从这个世界消失了。"},
+      {"roll": 4,     "effect": "你去了地狱。"},
+      {"roll": 5,     "effect": "你去了梦魇之地。"},
+      {"roll": 6,     "effect": "你去了未来，所有城市都变成了废墟。"},
+      {"roll": 7,     "effect": "你出现在一个新地牢的入口，但没有出口的门。Boss房间里会有一个传送门。"},
+      {"roll": 8,     "effect": "你去了地下世界。"},
+      {"roll": 9,     "effect": "你出现在最近的城镇中央（即使是敌对城镇）。"},
+      {"roll": 10,    "effect": "你出现在最近的人类城市中央。"},
+      {"roll": 11,    "effect": "你可以去任何你想去的格子（甚至另一个世界）。"},
+      {"roll": 12,    "effect": "你去了另一个现实。从头创建一张新地图。"},
+      {"roll": 13,    "effect": "你仍在原地，但此后每次揭开平原格时会变成水域。"},
+      {"roll": 14,    "effect": "你出现在史莱姆人居住的云城。他们非常友好，如果你愿意，他们会开启新传送门送你回去。"},
+      {"roll": 15,    "effect": "你出现在一间没有门的黄金房间。中央有300金币，后壁有另一个传送门。"},
+      {"roll": 16,    "effect": "你去了梦魇之地。"},
+      {"roll": 17,    "effect": "你去了糖果世界。"},
+      {"roll": 18,    "effect": "你去了地狱。"}
+    ]
+  },
+
+  "provisions_rules": {
+    "starting_provisions": 20,
+    "max_provisions": 20,
+    "cost_to_buy": "1金币可在任意城市或要塞购买1份口粮",
+    "consumption": "每天旅行消耗1份口粮",
+    "out_of_provisions": "若需移动但口粮为0，每缺少1份口粮就损失1HP"
+  }
+}
