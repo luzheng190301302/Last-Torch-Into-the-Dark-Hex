@@ -81,7 +81,7 @@ func _draw() -> void:
 	if _hovered and state != "unknown":
 		fill_color = fill_color.lightened(0.15)
 
-	draw_colored_polygon(verts, [fill_color])
+	draw_colored_polygon(verts, PackedColorArray([fill_color]))
 
 	# Border
 	var border_color = Color.WHITE if is_character_here else Color(0.1, 0.1, 0.1, 0.8)
