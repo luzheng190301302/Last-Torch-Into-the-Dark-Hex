@@ -28,6 +28,7 @@ func _build_scene_tree() -> void:
 	bg.color = Color("#0D0D1A")
 	bg.set_anchors_preset(Control.PRESET_FULL_RECT)
 	bg.z_index = -10
+	bg.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	add_child(bg)
 
 	# --- HexMap (full screen background layer) ---
@@ -44,6 +45,7 @@ func _build_scene_tree() -> void:
 
 	var ui_root = Control.new()
 	ui_root.set_anchors_preset(Control.PRESET_FULL_RECT)
+	ui_root.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	ui_layer.add_child(ui_root)
 
 	# Top bar

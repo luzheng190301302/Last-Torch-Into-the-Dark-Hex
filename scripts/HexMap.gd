@@ -207,7 +207,7 @@ func _handle_mouse_button(event: InputEventMouseButton) -> void:
 				_click_moved = false
 			else:
 				_is_dragging = false
-				# If mouse barely moved, treat as click — handled by HexCell signals
+				# _click_moved stays until next press so _on_hex_clicked can read it
 		MOUSE_BUTTON_WHEEL_UP:
 			if event.pressed:
 				var new_zoom = clamp(_camera.zoom.x + ZOOM_STEP, ZOOM_MIN, ZOOM_MAX)
