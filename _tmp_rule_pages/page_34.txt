@@ -1,0 +1,48 @@
+34
+- New Races -  
+Instead of rolling a race on the base table, you can choose one of these tables below:
+Table : uncommon  R aces  
+1d6 Race HP Ability
+1 Lightbugster 16 You start with 3 uses of the Light spell.
+2 Pixie 8 You start the game with 5 random Basic Spells.
+3 Slimemen 10 If you engulf the body of an enemy, you regain all HP.
+4 Pumpkinkin 16 You start with 3 uses of the Vimes spell.
+5 Cat-person 19 You can sell equipment in the town for twice the price.
+6 Half-Human 20 Roll a new race and use the advantage of that.
+Table : exo Tic R aces
+1d6 Race HP Ability
+1 Rinoceroid 24 You can attack with your horn (Damage 1d6).
+2 Samambro 10 When you die, roll a die. If results 3 or more you will come back to life with 1 HP.
+3 Corvino 14 You start the game with 5 random Advanced Spells. You can skip travel events
+4 Patovsky 15 You can walk in water territories and can skip travel events.
+5 Pandakhan 30 Spend twice as much provisions.
+6 Sharkin 18 You can walk in water territories.
+Table : m ons TR ous  R aces
+1d6 Race HP Ability
+1 Goblin 3 If you roll 1 on the damage die, you explode. Dealing 5 damage to everyone in the room.
+2 Orc 21 None.
+3 Centaur 19 Spend half of your provisions when moving around the map.
+4 Fungoid 10 At any time, spend 1 provision and heal 1d6 HP.
+5 Ogre 40 Cannot use potions, scrolls or wear armor. Deals +2 damage.
+6 Dragonkin 30 You start with 3 uses of the Fireball spell.
+Uncommon Races
+These are beings who live on the same continent 
+but have no cities or empires. They live among humans 
+and other common races. You start in any human city 
+on the map.
+Lightbugster: The original lightbugster lived in 
+large forests until they were exterminated by centaurs, 
+their archrivals. Today the lightbugsters are mixed 
+among humans just waiting for the end of their species.
+Pixie: Pixies live hidden in forests. Some of them 
+end up getting pretty bored and decide to have suicidal 
+adventures.
+Slimemen: A legend tells that they live in big cities 
+in the clouds, but one day there was such a heavy rain 
+that they rained on the land. No slimeman remembers 
+any of this and doesn't know where they came from.
+Pumpkinkin: These beings are born every time a 
+swallow lays an egg on top of a pumpkin patch. They 
+are clumsy and live up to 5 years.
+Cat-person: These nomadic people usually live in 
+small communities and camp in isolated places.

@@ -1,0 +1,74 @@
+8
+The Final Room
+Each staircase you descend will be taken to a new 
+level in the dungeon. As soon as you are entering the 
+third level (that is, there are 2 floors between you and 
+the entrance to the dungeon), you will have found the 
+Final Room.
+If the dungeon was completed without any stairs 
+to the third level, the last open room will be the Final 
+Room.
+The Final Room is a large room with no doors where 
+the Boss of the dungeon will be waiting in the center. 
+Roll only the Dungeon Boss table on the dungeon 
+page and nothing else (no Content or Monsters). After 
+defeating the Dungeon Boss you will find 2d6 Treasures 
+with him.
+The Darkness
+The most important thing to understand when 
+playing NoteQuest is the Darkness. This is your adven-
+turer's greatest enemy. If at any time you are in the 
+middle of the dungeon without a torch, the darkness 
+will devour you. You lose your character and must 
+make a new one. When the new character arrives 
+where his old one was, he will find only his backpack 
+and clothes on the floor. Monsters are unaffected by 
+darkness.
+Each torch spend reflects an action that took 
+time. If you are running out of torches, you can go into 
+town to buy more. Each Torch costs 1 coin, but you 
+can only carry a maximum of 10 torches at a time.
+Spending Torches
+The most important resource for dungeon 
+exploration is the Torches. Every character starts with 
+10 torches. When entering a dungeon you will consume 
+1 torch to light the way. Some actions, such as Open 
+Lock and Find Secret Passages, take time and may 
+consume more torches.
+Dungeon Actions
+Inside the dungeon, you will be walking from 
+segment to segment. If you enter a segment with 
+monsters, you need to face them before anything else. 
+If there are no monsters (or if they have been defeated) 
+you can open any doors or chests that exist there. 
+In addition to these simple actions, we have special 
+actions that the player can choose to do:
+Open Lock: You can open any locked door. To do 
+this, spend 1 torch and you will be able to unlock it.
+Breaking the Door: A locked door can be opened 
+by breaking. It is a simple action and does not require 
+time or torch, however, if you do this, in addition to the 
+door can no longer be closed, you alert all monsters of 
+that segment that will attack you first.
+Move Silently: If you opened a door without 
+breaking it or activating a trap, you can choose to 
+Move Silently. Spend 1 torch and roll a dice for each 
+monster inside the room, and if any die results in a 1, 
+the monsters will see you and will attack you first. But 
+if successful, you can go through the room undetected, 
+picking up treasures and opening doors. If in hiding you 
+set a trap or make a noise, the monsters in the room 
+attack you. You cannot move silently in the Dungeon 
+Boss's room.
+Disarm Traps: In a room you can choose to 
+Disarm Trap. Spend 1 torch and prevent any trap inside 
+this room from taking effect.
+Find Secret Passage: If you are on a segment 
+that may have Secret Passage, spend 1 torch and roll 
+on the Secret Passage table.
+Open a Chest: If you find a Chest, roll two dice. 
+The die with the highest result indicates how many 
+coins were in the chest, and the die with the lowest 
+result indicates how many Treasures were in the chest. 
+However, if both dice fall to number 1, the chest was 
+empty and activated a Trap!

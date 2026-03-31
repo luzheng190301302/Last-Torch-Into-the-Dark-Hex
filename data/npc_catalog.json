@@ -1,0 +1,195 @@
+{
+  "definitions": [
+    {
+      "id": "human_loremaster",
+      "name": "Town Loremaster",
+      "role": "loremaster",
+      "faction_id": "human",
+      "location_type": "city",
+      "dialogue_pool": ["ask_old_seals", "ask_rumors", "ask_hazards"],
+      "trade_pool": [],
+      "intel_pool": ["sigil_rumor", "hazard_warning"],
+      "flags": { "unique_per_city": true }
+    },
+    {
+      "id": "traveling_adventurer",
+      "name": "Traveling Adventurer",
+      "role": "adventurer",
+      "faction_id": "adventurers_guild",
+      "location_type": "travel",
+      "dialogue_pool": ["ask_rumors", "ask_extra_dungeons", "trade_supplies"],
+      "trade_pool": ["basic_supplies", "used_gear"],
+      "intel_pool": ["extra_dungeon", "hazard_warning"],
+      "flags": {}
+    },
+    {
+      "id": "wandering_merchant",
+      "name": "Wandering Merchant",
+      "role": "merchant",
+      "faction_id": "adventurers_guild",
+      "location_type": "travel",
+      "dialogue_pool": ["trade_supplies", "ask_rumors"],
+      "trade_pool": ["basic_supplies", "rare_supplies"],
+      "intel_pool": [],
+      "flags": {}
+    }
+  ],
+  "city_loremaster_variants": {
+    "human": [
+      {
+        "variant_id": "human_archivist",
+        "name": "Magister Hale",
+        "display_role": "Archivist Of Civic Records",
+        "persona": "measured_archivist",
+        "tone": "formal",
+        "description": "Measured, official, and exacting."
+      },
+      {
+        "variant_id": "human_chronicler",
+        "name": "Mother Ilyne",
+        "display_role": "Parish Chronicler",
+        "persona": "kindly_chronicler",
+        "tone": "warm",
+        "description": "Gentle, observant, and quietly protective."
+      },
+      {
+        "variant_id": "human_retired_clerk",
+        "name": "Old Vercett",
+        "display_role": "Retired Court Clerk",
+        "persona": "dry_clerk",
+        "tone": "dry",
+        "description": "Dry, skeptical, and unimpressed by bravado."
+      }
+    ],
+    "dwarven": [
+      {
+        "variant_id": "dwarven_ledgerkeeper",
+        "name": "Bromm Granite-Index",
+        "display_role": "Ledger-Keeper Of Deep Stone",
+        "persona": "stone_ledgerkeeper",
+        "tone": "stony",
+        "description": "Precise, weighty, and tradition-minded."
+      },
+      {
+        "variant_id": "dwarven_engine_scribe",
+        "name": "Sella Gearvein",
+        "display_role": "Engineer-Scribe",
+        "persona": "engineer_scribe",
+        "tone": "technical",
+        "description": "Mechanical, analytical, and practical."
+      },
+      {
+        "variant_id": "dwarven_grudge_reader",
+        "name": "Tharn Oathscar",
+        "display_role": "Reader Of Grudges",
+        "persona": "grudge_reader",
+        "tone": "grim",
+        "description": "Grim, severe, and obsessed with old wrongs."
+      }
+    ],
+    "elven": [
+      {
+        "variant_id": "elven_songkeeper",
+        "name": "Lethir Of The Seventh Reed",
+        "display_role": "Songkeeper",
+        "persona": "songkeeper",
+        "tone": "lyrical",
+        "description": "Poetic, composed, and ceremonial."
+      },
+      {
+        "variant_id": "elven_remembrancer",
+        "name": "Arianel Veil-Bough",
+        "display_role": "Remembrancer",
+        "persona": "remembrancer",
+        "tone": "somber",
+        "description": "Soft-spoken, sorrowful, and exact."
+      },
+      {
+        "variant_id": "elven_leaf_reader",
+        "name": "Sael Thorn-Quiet",
+        "display_role": "Reader Of Leaves",
+        "persona": "leaf_reader",
+        "tone": "distant",
+        "description": "Distant, watchful, and elegantly cutting."
+      }
+    ],
+    "gnome": [
+      {
+        "variant_id": "gnome_pattern_scribe",
+        "name": "Pip Quillspring",
+        "display_role": "Pattern Scribe",
+        "persona": "pattern_scribe",
+        "tone": "quick",
+        "description": "Fast, clever, and delighted by patterns."
+      },
+      {
+        "variant_id": "gnome_curio_auditor",
+        "name": "Merta Ticktock",
+        "display_role": "Curio Auditor",
+        "persona": "curio_auditor",
+        "tone": "fussy",
+        "description": "Fussy, thorough, and faintly amused."
+      },
+      {
+        "variant_id": "gnome_absent_professor",
+        "name": "Professor Nim Vale",
+        "display_role": "Absent Professor",
+        "persona": "absent_professor",
+        "tone": "wandering",
+        "description": "Brilliant, distracted, and full of leaps."
+      }
+    ],
+    "goblin": [
+      {
+        "variant_id": "goblin_whisper_broker",
+        "name": "Rattle-Smile",
+        "display_role": "Whisper Broker",
+        "persona": "whisper_broker",
+        "tone": "hushed",
+        "description": "Quiet, sly, and always two layers deep."
+      },
+      {
+        "variant_id": "goblin_tally_keeper",
+        "name": "Ink-Tooth",
+        "display_role": "Tally Keeper",
+        "persona": "tally_keeper",
+        "tone": "sharp",
+        "description": "Sharp, transactional, and ruthlessly practical."
+      },
+      {
+        "variant_id": "goblin_gutter_annalist",
+        "name": "Moss-Ear",
+        "display_role": "Gutter Annalist",
+        "persona": "gutter_annalist",
+        "tone": "streetwise",
+        "description": "Streetwise, vivid, and fond of ugly truths."
+      }
+    ],
+    "orc": [
+      {
+        "variant_id": "orc_war_chronicler",
+        "name": "Varra Red-Memory",
+        "display_role": "War Chronicler",
+        "persona": "war_chronicler",
+        "tone": "blunt",
+        "description": "Blunt, proud, and intolerant of fluff."
+      },
+      {
+        "variant_id": "orc_scar_reader",
+        "name": "Drok Stone-Sinew",
+        "display_role": "Reader Of Scars",
+        "persona": "scar_reader",
+        "tone": "grave",
+        "description": "Grave, patient, and rooted in hard-earned lessons."
+      },
+      {
+        "variant_id": "orc_oath_recorder",
+        "name": "Kesha Banner-Ash",
+        "display_role": "Oath Recorder",
+        "persona": "oath_recorder",
+        "tone": "solemn",
+        "description": "Solemn, disciplined, and heavy with duty."
+      }
+    ]
+  }
+}

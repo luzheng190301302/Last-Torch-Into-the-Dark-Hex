@@ -1,0 +1,71 @@
+22
+- Prison -  
+The entrance to this dungeon is hidden under the ruins of an old abandoned castle. Behind a pile 
+of rubble is a reinforced trap door. Upon opening it is possible to see a large staircase down. At the 
+end of the staircase there is a door.
+Table : segmen Ts
+1d6 Open from a Staircase Open from a Corridor Open from a Room
+1 Corridor with another door. Small room with another door. Small room with another door.
+2 Corridor with two other doors. Medium size room with another door. Medium size room.
+3 Corridor with two other doors. Wide room with another door. Medium size room.
+4 Corridor with two other doors. Wide room with two other doors. Wide room.
+5 Corridor with three other doors. Large room with two other doors. Large room with pillars.
+6 Corridor with three other doors. Staircase with a door in the end. Staircase with a door in the end.
+Table : sec ReT passage
+1d6 Secret Passage
+1 You have activated a Trap!
+2 There's nothing here.
+3 There's nothing here.
+4 You have found a hidden Chest!
+5 You have found a hidden Chest!
+6 A secret door to a Staircase.
+Table : R oom  c on Ten T
+2d6 Room Content
+2 A cell with the skeleton of a childhood friend. 
+It may have Secret Passage.
+3 Large table with papers and confessions signed in 
+blood.
+4 Six cages hanging in the ceil. 
+It may have Secret Passage.
+5 Shelf of belongings with 1d6 Treasures.
+6 Shackles on the walls and hanging bones.
+7 Four empty cells. 
+It may have Secret Passage.
+8 Large cell with bones on all sides.
+9 Torture bed. 
+It may have Secret Passage.
+10 Stack of coffins. 
+It may have Secret Passage.
+11 Slime covered wall. 
+It may have Secret Passage.
+12 Arsenal. 2d6 Magic Items.
+Table : T Rap
+1d6 Trap
+1 A blade falls from the ceiling. Roll the dice. On a '2' 
+you lose one of your arms and on a '1' you die.
+2 Stones collapse from the ceiling (5 Damage).
+3 You fall into a ditch (spend 1 torch to go out).
+4 A dart hits you (1 Damage).
+5 You hear a click, but nothing happens.
+6 You hear a click, but nothing happens.
+Table : m ons TeRs
+2d6 Monsters
+2 Cave Troll 
+(26 HP; 6 Damage; Regeneration)
+3 Orc Leader
+(10 HP; 3 Damage; Loot; Horde)
+4 2 Orcs 
+(6 HP; 3 Damage; Loot)
+5 1 Orc 
+(6 HP; 3 Damage; Loot)
+6 1d6 Goblins 
+(3 HP; 1 Damage; Explosive)
+7 - 8 There are no monsters in this room.
+9 2 Living Armor
+(8 HP; 3 Damage)
+10 3 Fungoid 
+(4 HP; 2 Damage; Loot; Regeneration)
+11 Golem Ossos 
+(12 HP; 5 Damage; Undead)
+12 Giant Magic Turtle 
+(30 HP; 2 Damage; Sorcery)

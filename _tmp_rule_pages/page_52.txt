@@ -1,0 +1,72 @@
+52
+- Ziggurat -  
+This dungeon is hidden beneath an immense pyramidal structure. A staircase leads to the top of 
+the pyramid. Upstairs there is a dark well that leads into darkness. There is a rope on the side. You 
+descend for more than twenty meters until you reach a large square room with four doors (one on 
+each wall).
+Table : segmen Ts
+1d6 Open from a Staircase Open from a Corridor Open from a Room
+1 Corridor with another door. Small room with another door. Large hall with pillars.
+2 Corridor with another door. Medium size room with another door. Large hall with pillars.
+3 Corridor with two other doors. Medium size room with another door. Corredor com uma porta no fundo.
+4 Corridor with two other doors. Medium size room with another door. Corredor com uma porta no fundo.
+5 Corridor with three other doors. Wide room with two other doors. Staircase with a door in the end.
+6 Corridor with three other doors. Wide room with two other doors. Staircase with a door in the end.
+Table : sec ReT passage
+1d6 Secret Passage
+1 You have activated a Trap!
+2 There's nothing here.
+3 There's nothing here.
+4 Found a hidden Chest!
+5 Found a hidden Chest!
+6 Passage to a Staircase.
+Table : R oom  c on Ten T
+2d6 Room Content
+2 Corpses of different races hung on the walls.
+3 Bone of a giant snake.
+It may have Secret Passage.
+4 Bed with a Chest beside it.
+5 Cabinets with a lot of garments made of colored 
+feathers.
+6 Altar of sacrifice.
+It may have Secret Passage.
+7 Empty room.
+8 Ceiling covered with star designs.
+9
+Two sarcophagi.
+There can be Secret Passage in every sarcopha-
+gus.
+10 Room of ornaments. Has 1d6 Treasures.
+11 Large table with a rotten banquet.
+It may have Secret Passage.
+12 Torture room with goblin bones.
+It may have Secret Passage.
+Table : T Rap
+1d6 Trap
+1 You are beheaded by a blade.
+2 Acid squirts from the ceiling destroying a piece of 
+armor you're wearing.
+3 You fall into a hole with stakes (3 damage).
+4 A passage opens and a Monster emerges (roll in 
+the table below).5
+6 You hear a click, but nothing happens.
+Table : m ons TeRs
+2d6 Monsters
+2 Boar Tribe Leader 
+(15 HP; 5 dmg; Loot)
+3 3 Boar Soldiers 
+(6 HP; 3 dmg; Loot)
+4 2 Boar Soldiers  
+(6 HP; 3 dmg; Loot)
+5 Goblin Assassin 
+(3 HP; 3 dmg; Explosive)
+6 1d6 Goblins (3 HP; 1 dmg; Explosive)
+7-8 There are no monsters in this room.
+9 Pantera 
+(5 HP; 4 dmg)
+10 Giant Bat 
+(10 HP; 4 dmg; Poison)
+11 Sun God Living Statue 
+(15 HP; 6 dmg; Stoneskin)
+12 Giant Feathered Serpent 
+(12 HP; 3 dmg)

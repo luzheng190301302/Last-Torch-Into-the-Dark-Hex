@@ -1,0 +1,59 @@
+13
+Table : R ewa RD
+1d6 Treasure Wonders Magic Item
+1 Ornament  
+(worth 5 Coins in the town)
+Jester Hat 
+(2 HP; Can't Move in Silence)
+[Armor] of Royalty 
+(It is very elegant)
+2 Health Potion  
+(Recovers all HP)
+Emperor's Sandals 
+(2 HP;  +1 dmg against cockroaches)
+Leprechaun's [Armor] 
+(Earn double coins in chests)
+3 Magic Scroll 
+(Random Basic Magic; Use once)
+Amulet of the Dead 
+(Ignores Undead effect)
+Centurion's [Armor] 
+(+1 HP)
+4 Valuable jewel  
+(worth 2d6 x 10 Coins in the town)
+Potion of Luck 
+(Ignores the next activated Trap)
+[Weapon] of Destruction 
+(Deals +2 damage)
+5 [Roll in the "Wonders" column] Potion of Fury 
+(Damage +2 until the end of the fight)
+[Weapon] of War 
+(Deals +2 damage to Angels)
+6 [Roll in the "Magic Item" column] Lamp 
+(No need to use hands to light)
+[Weapon] of the Dragon Slayer
+(Double damage against Dragons)
+Table : boss
+1d6 Dungeon Boss
+1 Walking back and forth is the Zombie Baron (30 HP; 4 Damage; Undead).
+2 Sitting on his old and dusty throne is the Mad King (22 HP; 2 Damage; Explosive)
+3 This was a luxurious room, now is cover in dust. There, the Ghost Lady (13 HP; 3 Damage; Intangible) awaits you.
+4 Around a throne are 2 Unholy Gargoyles (12 HP; 3 Damage; Stoneskin)
+5 Sewing a corpse on a table is the Necromancer (16 HP; 7 Damage; Necromancy).
+6 Sitting on a throne and with one foot on a dragon skull is the Orc King (24 HP; 5 Damage; Horde).
+Table : aRmo R
+1d6 Armor
+1 Ring (0 HP)
+2 Bracelets (2 HP)
+3 Boots (3 HP)
+4 Shoulderpads (3 HP)
+5 Helm (4 HP)
+6 Breastplate (10 HP)
+Table : w eapon
+1d6 Weapon
+1 Candlestick (1d6-1 Damage)
+2 Sword (1d6 Damage) 
+3 Rapier (1d6+1 Damage)
+4 Whip (1d6+1 Damage)
+5 Claw (1d6+1 Damage) 
+6 Halberd (1d6+3 Damage; Two-handed)

@@ -1,0 +1,70 @@
+50
+- Pyramid -  
+A huge stone structure in the shape of a pyramid. Some parts are covered with sand, but it is 
+possible to see a small entrance in the base. A large carved rock covers the entrance. You can move 
+the rock a bit to get through. Inside, a long staircase descends into darkness. It is only possible to see 
+a metal door at the bottom of it.
+Table : segmen Ts
+1d6 Open from a Staircase Open from a Corridor Open from a Room
+1 Corridor with another door. Small room with another door. Small room.
+2 Corridor with two other doors. Medium size room with another door. Medium size room.
+3 Corridor with two other doors. Medium size room with another door. Medium size room.
+4 Corridor with two other doors. Wide room with two other doors. Big room.
+5 Corridor with three other doors. Wide room with two other doors. Large hall with pillars.
+6 Corridor with three other doors. Staircase with a door in the end. Staircase with a door in the end.
+Table : sec ReT passage
+1d6 Secret Passage
+1 You have activated a Trap!
+2 You have activated a Trap!
+3 Found a hidden Chest!
+4 Found a hidden Chest!
+5 Found a hidden Chest!
+6 Passage to a Staircase.
+Table : R oom  c on Ten T
+2d6 Room Content
+2 Sarcophagus with 2d6 Treasures.
+3 Statues of animal gods.
+4 A well in the center of the room.
+It may have Secret Passage.
+5 Wall covered with drawings of animal gods.
+It may have Secret Passage.
+6 Broken statue of some animal god.
+7 Sarcophagus with Chest inside.
+8 Vases with drawings of animal gods.
+It may have Secret Passage.
+9 Wall covered with drawings of animal gods.
+It may have Secret Passage.
+10 Dozens of melted candles everywhere.
+It may have Secret Passage.
+11 Statue of a god with a crocodile head.
+It may have Secret Passage.
+12 Sarcophagus with 2d6 Treasures.
+Table : T Rap
+1d6 Trap
+1 A huge block of stone falls over you. You died.
+2 Raise 1d6 Mummified Soldiers
+(5 HP; 2 dmg; Undead)3
+4 Raise 1 Mummy (4 HP; 1 dmg; Undead)
+5 Gas cloud makes you pass out (spend 1 torch).
+6 You hear a click, but nothing happens.
+Table : m ons TeRs
+2d6 Monsters
+2 Mummified Priestess
+(7 HP; 2 dmg; Sorcery)
+3 3 Mummified Soldiers
+(5 HP; 2 dmg; Undead)
+4 2 Mummified Soldiers
+(5 HP; 2 dmg; Undead)
+5 2 Living Armor
+(8 HP; 3 dmg)
+6 1d6 Giant Scarabs 
+(3 HP; 2 dmg)
+7 - 8 There are no monsters in this room.
+9 1d6 Scorpions 
+(2 HP; 1 dmg; Poison)
+10 3 Living Armor
+(8 HP; 3 dmg)
+11 Jackal God Living Statue
+(10 HP; 3 dmg; Stoneskin)
+12 Giant Spider
+(10 HP; 4 dmg; Paralyze)

@@ -1,0 +1,112 @@
+29
+Finding dungeons
+Unlike the basic mode, dungeons around a city are 
+limited and you have to explore new cities or discover 
+hidden dungeons around the world. When you arrive in 
+a town, you can go to the tavern and ask about nearby 
+dungeons. If you don't already have a dungeon in any 
+adjacent hex, roll 1d6. Count each side of the hexagon 
+starting at the top clockwise. In this hexagon there will 
+be a dungeon (draw on the map). If the hex has Water 
+or another City or Ruins, go clockwise to the next hex 
+until you find land that has no location and isn't water. 
+The dungeon you will find will depend on the result 
+in the table below.
+Also, a Fortress may have an extra dungeon to be 
+explored. Roll a die, if it lands 3 or more it has Sewers 
+(page 46) under the fortress.
+Table : D ungeon  T ype  
+1d6
+Dungeon Terrain
+Plain Mountain Forest Swamp Desert Tundra
+1 Palace 
+(Page 12)
+Crypt
+(Page 14)
+Tomb 
+(Page 16)
+Crypt
+(Page 14)
+Prison
+(Page 22)
+Prison
+(Page 22)
+2 Crypt 
+(Page 14)
+Sanctuary
+(Page 18)
+Temple
+(Page 20)
+Tomb 
+(Page 16)
+Palace
+(Page 12)
+Palace
+(Page 12)
+3 Tomb 
+(page 16)
+Prison
+(Page 22)
+Palace
+(Page 12)
+Sanctuary
+(Page 18)
+Sanctuary
+(Page 18)
+Crypt
+(Page 14)
+4 Sanctuary
+(page 18)
+Citadel 
+(Page 48)
+Ziggurat
+(Page 52)
+Temple
+(Page 20)
+Temple
+(Page 20)
+Tomb 
+(Page 16)
+5 Temple 
+(Page 20)
+Mine 
+(Page 62)
+Laboratory
+(Page 54)
+Prison
+(Page 22)
+Pyramid
+(Page 50)
+Ziggurat
+(Page 52)
+6 Prison
+(Page 22)
+Cave
+(Page 62)
+Cave
+(Page 62)
+Necropolis
+(Page 56)
+Pyramid
+(Page 50)
+Ziggurat
+(Page 52)
+You can add more cool names for the dungeon. Roll 3d6 on each column and join the result with the Dungeon 
+Type to form its name. Use this combination: [Part 1] + [Dungeon Type] + [Part 3] + [Part 4].
+3d6 Part 2 Part 3 Part 4
+3 The Sacred ... ... of the Hevenly ... ... Angels
+4 The Pale ... ... of the Sacred ... ... Statues
+5 The Deceitful ... … of the Lucky ... ... Serpent
+6 The Bloody ... … of the Bloody ... … Road
+7 The Sinister ... … of the Gloomy ... … Sadness
+8 The Misty ... … of the Dark ... … Vale
+9 The Secret ... … of the Ethernal ... … Silence
+10 The Lost ... … of the Dead ... … King
+11 The Cursed ... … of the Frost ... … Queen
+12 The Abandoned ... … of the Flaming ... … Horror
+13 The Evil ... … of the Night ... … Death
+14 The Grimy ... … of the Radiant ... … Path
+15 The Ruined ... … of the Raging ... … Sorceress
+16 The Twisted ... … of the Unlucky ... ... Soldier
+17 The Stinky ... ... of the Feathered ... ... Hound
+18 The Demonic ... ... of the Demonic ... ... Hell

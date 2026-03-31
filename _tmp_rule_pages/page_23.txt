@@ -1,0 +1,53 @@
+23
+Table : R ewa RD
+1d6 Treasure Wonders Magic Item
+1 Health Potion  
+(Recovers all HP)
+Goblin Whistle 
+(Goblins flee on hearing)
+[Armor] of the Goblin Hero 
+(-2 HP)
+2 Magic Scroll 
+(Random Basic Magic; Use once)
+Potion of Luck 
+(Ignores the next activated Trap)
+[Armor] of Strength 
+(+1 Damage)
+3 Valuable jewel  
+(worth 2d6 x 10 Coins in the town)
+Potion of Fury 
+(Damage +2 until the end of the fight)
+Elven [Armor]
+(+2 HP)
+4 [Roll in the "Weapon" table] Salamander Potion 
+(Recovers lost arm)
+[Weapon] of Destruction 
+(Deals +2 damage)
+5 [Roll in the "Wonders" column] Master key 
+(Open any door)
+[Weapon] of the Dragon
+(Ignores the effect Firebreath)
+6 [Roll in the "Magic Item" column] Lamp 
+(No need to use hands to light)
+Vorpal [Weapon]  
+(Kills instantly when get '6' on the die)
+Table : boss
+1d6 Dungeon Boss
+1 All furniture is charred. In the middle of the room is the Fire Serpent (20 HP; 3 Damage; Firebreath)
+2 Goblin bodies cover the floor and in the center is the Deadly Stinger Giant Wasp (22 HP; 4 Damage; Poison)
+3 Standing in the center of the room are the 2 Hell Hounds (10 HP; 3 Damage; Firebreath)
+4 Statues everywhere. With an evil smile, the Medusa (20 HP; 4 Damage; Paralyze) was waiting for you.
+5 You see the Cursed Ogre (20 HP; 7 Damage) destroying all the furniture in the room.
+6 In the center of the room is a huge and scary Dragon (28 HP; 7 Damage; Firebreath).
+Table : w eapon
+1d6 Weapon 1d6 Weapon
+1 BBQ Stick (1d6-2 Dmg) 3-4 Spear (1d6+1 Damage)
+2 Machete (1d6 Damage) 5-6 Lance (1d6+2 Damage; Two-handed)
+Table : aRmo R
+1d6 Armor
+1 Ring (0 HP)
+2 Bracelets (2 HP)
+3 Boots (3 HP)
+4 Shoulderpads (3 HP)
+5 Helm (4 HP)
+6 Breastplate (10 HP)

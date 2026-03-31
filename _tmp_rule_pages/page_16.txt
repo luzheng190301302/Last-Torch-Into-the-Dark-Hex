@@ -1,0 +1,70 @@
+16
+- Tomb -  
+This dungeon was built inside an immense and imposing stone structure. Someone very important 
+was buried here. Pillars and statues adorn the place. In front of you is a large stone door. Behind it, a 
+long corridor with a door at the end and two other doors on the sides.
+Table : segmen Ts
+1d6 Open from a Staircase Open from a Corridor Open from a Room
+1 Corridor with another door. Small room with another door. Small room with another door.
+2 Corridor with two other doors. Medium size room with another door. Medium size room.
+3 Corridor with two other doors. Wide room with another door. Medium size room.
+4 Corridor with two other doors. Wide room with two other doors. Wide room.
+5 Corridor with three other doors. Large room with two other doors. Large room with pillars.
+6 Corridor with three other doors. Staircase with a door in the end. Staircase with a door in the end.
+Table : sec ReT passage
+1d6 Secret Passage
+1 You have activated a Trap!
+2 There's nothing here.
+3 There's nothing here.
+4 You have found a hidden Chest!
+5 You have found a hidden Chest!
+6 A secret door to a Staircase.
+Table : R oom  c on Ten T
+2d6 Room Content
+2 Empty sarcophagus with your name.
+3 Several pots with dead plants.
+4 Texts sculpted on the floor.
+It may have Secret Passage.
+5 Human bones everywhere. 
+It may have Secret Passage.
+6 Pile of bones and 1d6 coins.
+7 Sarcophagus with Chest inside.
+8 Several wooden coffins. 
+It may have Secret Passage.
+9 Walls made of skulls. 
+It may have Secret Passage.
+10 A destroyed sarcophagus. 
+It may have Secret Passage.
+11 Broken statue of a hero.
+It may have Secret Passage.
+12 Treasure Room with 2d6 Treasures
+Table : T Rap
+1d6 Trap
+1 A blade falls from the ceiling. Roll the dice. On a '2' 
+you lose one of your arms and on a '1' you die.
+2 Raise 1d6 Skeleton Soldiers
+(4 HP; 2 Damage; Undead)3
+4 Raise 1 Skeleton (3 HP; 1 Damage; Undead)
+5 You hear a click, but nothing happens.
+6 You hear a click, but nothing happens.
+Table : m ons TeRs
+2d6 Monsters
+2 Ghost of the Prince
+(6 HP; 4 Damage; Intangible)
+3 Bone Golem 
+(12 HP; 5 Damage; Undead)
+4 2 Skeleton Soldiers
+(4 HP; 2 Damage; Undead)
+5 1 Living Armor
+(8 HP; 3 Damage)
+6 1d6 Goblins 
+(3 HP; 1 Damage; Explosive)
+7 - 8 There are no monsters in this room.
+9 1d6 Scorpions 
+(2 HP; 1 Damage; Poison)
+10 2 Living Armor
+(8 HP; 3 Damage)
+11 3 Fungoid 
+(4 HP; 2 Damage; Loot; Regeneration)
+12 Giant Spider
+(10 HP; 4 Damage; Paralyze)

@@ -1,0 +1,60 @@
+10
+Combat
+The combat is quite simple. First, you need to 
+know who will start attacking. If you opened the door 
+without making a sound (that is, without destroying it or 
+activating a trap), you are the one who starts attacking. 
+If not, it will be the monsters in the room. The combat 
+then continues to rotate the attacks between you and 
+the monsters.
+When monsters attack, add everyone's damage 
+and reduce this value from your HP (or armor's HP, if 
+you're using one, it's your call). In your turn, roll the 
+damage of the Weapon you are using, choose an 
+enemy and reduce its HP value.
+If you lose all HP, your character is dead and all 
+your equipment will now be on the floor of that room to 
+be recovered by your next character. 
+Your Hands
+When your character is going to explore a dungeon, 
+he needs to use one hand to hold the torch. So he 
+cannot fight with a Two-Handed weapon without having 
+another source of light in place. Losing an arm in a trap 
+is the same case. There are a few ways to get around 
+this, like hiring someone to hold the torch for you (see 
+in the "Expanded World"), using a lamp or casting light 
+spells.
+Monsters
+Some monsters have unique characteristics, see 
+the list below:
+Stoneskin: This monster ignores any damage 
+taken that is 3 or less.
+Loot: After the fight, roll 1d6. On a '6' you found 1 
+Treasure. On a '5' you found 1 Key. And if it's 4 or less 
+you found 1 coin.
+Explosive: When you get a 1 on the damage roll, 
+this monster will destroy itself and deals damage equal 
+to its current HP.
+Firebreath: When you get a 1 on the damage roll, 
+its next attack will deal +10 damage.
+Horde: When you get a 1 on the damage roll, an 
+Orc (6 HP; Damage 3) enters the room.
+Intangible: Takes no damage if the damage is an 
+even number.
+Sorcery: When you get a 1 on the damage roll, this 
+monster will cast a spell. Roll 1 die and add up the final 
+damage value of the monster's next attack.
+Deathtouch: When you get a 1 on the damage roll, 
+this monster's next attack will kill you.
+Undead: After this monster is defeated, roll a dice. 
+If it's a 1, this monster comes back to life with 1 HP.
+Necromancy: When you get a 1 on the damage 
+roll, a Skeleton (4 HP; Damage 1; Undead) appears.
+Weakness: When you get a 6 on the damage roll, 
+this monster takes twice as much damage.
+Regeneration: When you get a 1 on the damage 
+roll, this monster recovers 6 HP.
+Paralyze: When you get a 1 on the damage roll, 
+the next attack paralyzes for 1d6 turns.
+Poison: All damage from this creature cannot be 
+absorbed by armor or other means.

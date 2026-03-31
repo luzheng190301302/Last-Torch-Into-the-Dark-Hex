@@ -1,0 +1,59 @@
+19
+Table : R ewa RD
+1d6 Treasure Wonders Magic Item
+1 Religious Object  
+(worth 3 Coins in the town)
+Protector Candle 
+(Discard and next chest will be double)
+Priest's [Armor]
+(Covered by religious symbols)
+2 Health Potion  
+(Recovers all HP)
+Blessed Potion 
+(Destroy a cursed item)
+[Armor] of the Gods 
+(ignore Deathtouch)
+3 Magic Scroll 
+(Random Basic Magic; Use once)
+Potion of Luck 
+(Ignores the next activated Trap)
+Angelic [Armor]
+(+2 HP)
+4 Valuable jewel  
+(worth 2d6 x 10 Coins)
+Potion of Fury 
+(Damage +2 until the end of the fight)
+[Weapon] of Destruction 
+(Deals +2 damage)
+5 [Roll in the "Wonders" column] Master key 
+(Open any door)
+Vampiric [Weapon]  
+(Recovers 1 HP with each attack)
+6 [Roll in the "Magic Item" column] Potion of Luminescence 
+(Worth like two torches)
+Vorpal [Weapon]  
+(Kills instantly when get '6' on the die)
+Table : boss
+1d6 Dungeon Boss
+1 At six meters high, the Rat God (30 HP; 5 Damage; Poison) is waiting for you there with his giant mace.
+2 Around a large sarcophagus covered with runes are the 2 Nether Guardians (9 HP; 3 Damage; Intangible). 
+3 Wrapped in mucus and pieces of living human bodies is the terrible Aberration (29 HP; 4 Damage; Weakness).
+4 A light from above iluminates of the room. From this light emerges the Faceless Goddess (40 HP; 7 Dmg; Sorcery). 
+5 A light from above iluminates of the room. From this light emerges the God of Destruction (40 HP; 8 Dmg).
+6 In the center of the room, surrounded by lit candles, is the Fallen Angel of Vengeance (25 HP; 8 damage; Sorcery).
+Table : aRmo R
+1d6 Armor
+1 Ring (0 HP)
+2 Bracelets (2 HP)
+3 Boots (3 HP)
+4 Shoulderpads (3 HP)
+5 Helm (4 HP)
+6 Breastplate (10 HP)
+Table : w eapon
+1d6 Weapon
+1 Pan (1d6-1 Damage)
+2 Machete (1d6 Damage) 
+3 Sword (1d6+1 Damage)
+4 Warhammer (1d6+1 Damage)
+5 Mace (1d6+1 Damage) 
+6 Scythe (1d6+3 Damage; Two-handed)

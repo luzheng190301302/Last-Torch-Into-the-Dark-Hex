@@ -1,0 +1,70 @@
+48
+- Citadel -  
+The entrance to this dungeon is an immense hall carved in stone inside a mountain. Two statues 
+of dwarfs brandishing their axes stand outside the heavy stone door. Upon entering, you find a huge, 
+long room. In the center there is a large fountain now dry, and there are 3 doors on each side (totaling 
+6 doors). All these doors lead to a short staircase with a door at the bottom.
+Table : segmen Ts
+1d6 Open from a Staircase Open from a Corridor Open from a Room
+1 Corridor with another door. Small room with another door. Small room
+2 CCorridor with two other doors. Medium size room with another door. Medium size room. 
+3 Corridor with two other doors. Medium size room with another door. Medium size room.
+4 Corridor with two other doors. Wide room with two other doors. Big room.
+5 Corridor with three other doors. Wide room with two other doors. Large hall with pillars.
+6 Corridor with three other doors. Staircase with a door in the end. Staircase with a door in the end.
+Table : sec ReT passage
+1d6 Secret Passage
+1 You have activated a Trap!
+2 There's nothing here.
+3 There's nothing here.
+4 Found a hidden Chest!
+5 Found a hidden Chest!
+6 Passage to a Staircase.
+Table : R oom  c on Ten T
+2d6 Room Content
+2 Underground Monster Hunting Trophies
+3 Destroyed kitchen and 1d6 coins.
+It may have Secret Passage.
+4 Bed with a Chest beside it.
+It may have Secret Passage.
+5 Wardrobe with 2 Treasures
+6 Desk with a Chest below
+7 Dusted war banners.
+It may have Secret Passage.
+8 Training Room with a Treasure.
+9 Trash deposit.
+It may have Secret Passage.
+10 Arsenal. 2d6 Treasures
+11 Large table with papers and maps.
+It may have Secret Passage.
+12 Torture room with bones of orcs.
+It may have Secret Passage.
+Table : T Rap
+1d6 Trap
+1 You are beheaded by a blade.
+2 A giant hammer comes out of the ceiling (5 dmg).
+3 You fall into a hole with stakes (3 damage).
+4 A dart hits you (1 damage).
+5 A dart hits you (1 damage).
+6 You hear a click, but nothing happens.
+Table : m ons TeRs
+2d6 Monsters
+2 Orc Leader  
+(12 HP; 5 damage; Loot; Horde)
+3 3 Orcs  
+(6 HP; 3 damage; Loot)
+4 2 Orcs  
+(6 HP; 3 damage; Loot)
+5 1 Orc  
+(6 HP; 3 damage; Loot)
+6 1d6 Goblins (3 HP; 1 damage; Explosive)
+7 There are no monsters in this room.
+8 There are no monsters in this room.
+9 2 Dwarf Skeletons  
+(4 HP; 3 damage; Undead)
+10 Dwarf Ghost  
+(6 HP; 4 damage; Intangible)
+11 Golem Bones and Stone 
+(15 HP; 6 damage; Undead)
+12 Walking Slime 
+(10 HP; 1 Damage; Loot; Regeneration)

@@ -1,0 +1,57 @@
+51
+Table : R ewa RD
+1d6 Treasure Wonders Magic Item
+1 Golden statuette
+(worth 3d6 Coins in the town)
+Mummified Cat
+(Can reroll Traps once)
+Jackal God's [Armor]  
+(Cursed; Cannot recover HP)
+2 Health Potion  
+(Recovers all HP)
+Old King's Necklace
+(Mummies deal -1 damage)
+Owl God's [Armor] 
+(Gain an Advanced Spell)
+3 Magic Scroll 
+(Random Basic Magic; Use once)
+Scarab amulet
+(Ignores traps in chests)
+Desert King's [Armor] 
+(+2 HP)
+4 Valuable jewel  
+(worth 2d6 x 10 Coins in the town)
+Sacred Sun Hat  
+(Gain 1 torch every killed 1 scorpion)
+Beltramic Belt
+(Drives away scorpions)
+5 [Roll in the "Wonders" column] [Roll in the "Armor" table] Desert King's [Weapon] 
+(Deals +4 against Stoneskin)
+6 [Roll in the "Magic Item" column] [Roll in the "Weapon" table]
+Seventy Nights [Weapon]
+(Paralyzes the target for 2 turns on 
+the '6')
+Table : D ungeon  boss
+1d6 Dungeon Boss
+1 Greenish cloud covers the room. Lying on an altar is the Emperor Scorpio (30 HP; 3 dmg; Poison).
+2 From inside a sarcophagus comes the Desert King (20 HP; 7 dmg; Undead).
+3 There is the Eternal Queen (12 HP; 1 dmg; Sorcery) and her 10 Mummified Soldiers (5 HP; 2 dmg; Undead).
+4 A monstrous image appears in the middle of the room. This is the Evil Mirage (12 HP; 5 dmg; Intangible).
+5 There is the scary Giant Winged Scarab (60 HP; 3 dmg; Firebreath).
+6 Standing in the middle of the room, holding his two kopesh is the Jackal God (50 HP; 7 dmg; Necromancy).
+Table : w eapon
+1d6 Weapon
+1 Scepter (1d6-1 Damage)
+2 Kukri (1d6 Damage) 
+3 Katar (1d6 Damage)
+4 Kopesh (1d6+1 Damage)
+5 Scythe (1d6+1 Damage) 
+6 Staff (1d6+1 Damage; Two-handed)
+Table : aRmo R
+1d6 Armor
+1 Death mask (3 HP)
+2 Bracelets (2 HP)
+3 Boots (3 HP)
+4 Shoulderpads (3 HP)
+5 Helm (4 HP)
+6 Breastplate (10 HP)

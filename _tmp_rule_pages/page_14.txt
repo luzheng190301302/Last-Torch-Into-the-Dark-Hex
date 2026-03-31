@@ -1,0 +1,70 @@
+14
+- Crypt -  
+This dungeon is hidden inside a small isolated mausoleum in the middle of nowhere. It is covered 
+by cobwebs and inscriptions of names long forgotten. Inside there is a staircase that leads down. At 
+the end of the staircase there is a door.
+Table : segmen Ts
+1d6 Open from a Staircase Open from a Corridor Open from a Room
+1 Corridor with another door. Small room with another door. Small room with another door.
+2 Corridor with two other doors. Medium size room with another door. Medium size room.
+3 Corridor with two other doors. Wide room with another door. Medium size room.
+4 Corridor with two other doors. Wide room with two other doors. Wide room.
+5 Corridor with three other doors. Large room with two other doors. Large room with pillars.
+6 Corridor with three other doors. Staircase with a door in the end. Staircase with a door in the end.
+Table : sec ReT passage
+1d6 Secret Passage
+1 You have activated a Trap!
+2 There's nothing here.
+3 There's nothing here.
+4 You have found a hidden Chest!
+5 You have found a hidden Chest!
+6 A secret door to a Staircase.
+Table : R oom  c on Ten T
+2d6 Room Content
+2 Tombstone carved with your name.
+3 Several pots with dead plants.
+4 Texts sculpted on the floor.
+It may have Secret Passage.
+5 Human bones everywhere 
+It may have Secret Passage.
+6 A pile of bones and 1d6 coins.
+7 Casket with Chest inside.
+8 Various wooden coffins. 
+It may have Secret Passage.
+9 Walls made of skulls. 
+It may have Secret Passage.
+10 Dozens of burned candles everywhere. 
+It may have Secret Passage.
+11 Broken statue of a forgotten person. 
+It may have Secret Passage.
+12 Treasure room with 2d6 Treasures
+Table : T Rap
+1d6 Trap
+1 A blade falls from the ceiling. Roll the dice. On a '2' 
+you lose one of your arms and on a '1' you die.
+2 Acid Spout (5 Damage).
+3 Appears 1d6 Bats (1 HP; 1 Damage; Poison)
+4 You hear a click, but nothing happens.
+5 You hear a click, but nothing happens.
+6 You hear a click, but nothing happens.
+Table : m ons TeRs
+2d6 Monsters
+2 Vampire Servant
+(9 HP; 4 Damage; Regeneration)
+3 Giant Leech 
+(12 HP; 5 Damage)
+4 3 Skeletons 
+(4 HP; 1 Damage; Undead)
+5 Ghoul
+(6 HP; 3 Damage; Regeneration)
+6 1d6 Goblins 
+(3 HP; 1 Damage; Explosive)
+7 - 8 There are no monsters in this room.
+9 1d6 Bats 
+(1 HP; 1 Damage; Poison)
+10 Giant Spider
+(10 HP; 4 Damage; Paralyze)
+11 3 Fungoid 
+(4 HP; 2 Damage; Loot; Regeneration)
+12 2 Giant Spiders
+(10 HP; 4 Damage; Paralyze)

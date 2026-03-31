@@ -1,0 +1,49 @@
+36
+- Prohibited Races -  
+These races were ideas of users of the facebook group and have no description other than their own name. 
+Use them at your own risk. 
+Roll two dice in order and compare the results in the first two columns:
+Table : R aces  TH aT sHoul Dn 'T exisT
+1d6 1d6 Race HP Ability
+1
+1 Steambot 18 No need to consume Provisions. 
+2 Capivoraz 16 Start the game with 20 coins.
+3 Blankin 20 It has two uses of the Lightning spell.
+4 Lobisoide 20 When you destroy doors, you can attack first.
+5 Tri-kri-kri 12 It has 4 arms and consumes only 1 provision in deserts.
+6 Gnoblin 5 You can say it's a gnome or a goblin.
+2
+1 Sandboy 7 It can pass through locked or trapped doors without activating it.
+2 Dolphmen 11 Can move on water terrain.
+3 Geckoid 10 When Silent Move, roll two dice and discard the smaller one.
+4 Smart Zombie 8 You can play dead and run away from combat.
+5 Half-god 30 Lose 3 HP whenever 1 on your damage die.
+6 Minotaurion 24 Can attack with its horn (1d6 damage).
+3
+1 Fire-folk 10 It is immune to Firebreath.
+2 Water-folk 10 Can pass through locked doors.
+3 Earth-folk 20 None.
+4 Air-folk 10 Ignore all traps.
+5 Frogoid 20 You can hold torch with your tongue.
+6 Doggo 18 Cannot wear armor.
+4
+1 Vampirim 18 Restores HP when killing monsters (gains 1 HP per dead monster).
+2 Doggie 8 You can only pick things up with your mouth.
+3 Ponão 21 Only get along with Centaurs and Dwarves.
+4 Martian 4 Starts with a Laser Gun (1d6+5 damage).
+5 Half-Goat 18 Spend only 1 provision to move in Mountains.
+6 Shapeshifter 16 You can gain the Ability of a race you have encountered in play.
+5
+1 Keyroz 17 If you land 1 on the damage die, you teleport to the militia lawyer's farm.
+2 Olavoides 17 See everything in red color. Hates the color red.
+3 Mimiminion 17 You can only wear yellow armor. Obey any soldier or guard (and be happy).
+4 Sereia reversa 20 Smells like fish.
+5 Jenypher 16 It has 4 arms, is bald and can pass for a goblin or gnome.
+6 Coutim 18 Can ignore combat with creatures with Loot, and still keep them.
+6
+1 Levent 15 You can skip travel events.
+2 Aesir 20 It is immune to weather effects
+3 Fira 16 Can use its own light instead of torch, but spends 2 HP for each use.
+4 Mahok 28 Cannot wear armor.
+5 Tailox 16 When you roll to Find Secret Passages, roll two dice and discard the lowest.
+6 Juban 21 They cannot move in silence.

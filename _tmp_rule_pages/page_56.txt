@@ -1,0 +1,71 @@
+56
+- Necropolis -  
+The place smells death and decay. Here is a large fenced-in area that appears to have been a large 
+cemetery. Covered by headstones and mausoleums. In the center is a stone structure with the name 
+of the place carved above the heavy metal double doors. When you open it, the smell is stronger and 
+a long, dark staircase leads straight down. At the end of this staircase is a metal door.
+Table : segmen Ts
+1d6 Open from a Staircase Open from a Corridor Open from a Room
+1 Corridor with another door. Small room with another door. Small room with another door.
+2 Corridor with two other doors. Medium size room with another door. Medium size room.
+3 Corridor with two other doors. Wide room with two other doors. Big room.
+4 Corridor with three other doors. Wide room with two other doors. Large hall with pillars.
+5 Corridor with three other doors. Staircase with a door in the end. Staircase with a door in the end.
+6 Corridor with three other doors. Staircase with a door in the end. Staircase with a door in the end.
+Table : sec ReT passage
+1d6 Secret Passage
+1 You have activated a Trap!
+2 You have activated a Trap!
+3 Found a hidden Chest!
+4 Found a hidden Chest!
+5 Passage to a Staircase.
+6 Passage to a Staircase.
+Table : R oom  c on Ten T
+2d6 Room Content
+2 Empty sarcophagus with your name on it.
+3 Several pots with dead plants.
+4 Texts carved across the floor.
+It may have Secret Passage.
+5 Human bones everywhere
+It may have Secret Passage.
+6 Bone pile and 1d6 coins.
+7 Sarcophagus with Chest inside.
+8 Various wooden coffins.
+It may have Secret Passage.
+9 Skulls walls.
+It may have Secret Passage.
+10 Dozens of melted candles everywhere.
+It may have Secret Passage.
+11 Broken statue of a person.
+It may have Secret Passage.
+12 Treasure Room with 2d6 Treasures
+Table : T Rap
+1d6 Trap
+1 A blade descends from the ceiling and cut off your 
+head.
+2 Raise 1d6 Skeleton Soldiers
+(4 HP; 2 dmg; Undead)3
+4 A cage falls on you. You are trapped and need to 
+spend 1d6 torches to get out.
+5 A dart hits you (damage 1)
+6 You hear a click, but nothing happens.
+Table : m ons TeRs
+2d6 Monsters
+2 Lich
+(22 HP; 6 dmg; Necromancy, Undead)
+3 Ghost King
+(10 HP; 4 dmg; Intangible)
+4 Bone Golem 
+(20 HP; 5 dmg; Undead)
+5 2 Living Armor
+(8 HP; 3 dmg)
+6 2 Skeleton Soldiers (4 HP; 2 dmg; Undead)
+7 - 8 There are no monsters in this room.
+9 2 Living Armor
+(8 HP; 3 dmg)
+10 Giant Spider
+(10 HP; 4 dmg; Paralyze)
+11 2 Giant Spiders
+(10 HP; 4 dmg; Paralyze)
+12 Queen of the Blade Hands
+(18 HP; 10 dmg)

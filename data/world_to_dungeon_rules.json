@@ -1,0 +1,12 @@
+{
+  "_source": "NoteQuest Expanded World (standardization work in progress)",
+  "_scope": "Rules connecting world locations and discovered dungeon entrances.",
+  "entry_rules": {
+    "default_entry_cost": {
+      "torches": 1
+    }
+  },
+  "location_entry_points": {},
+  "discovery_rules": {},
+  "resume_rules": {}
+}

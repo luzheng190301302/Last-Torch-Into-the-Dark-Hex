@@ -1,0 +1,77 @@
+61
+Table : R ewa RD
+1d6 Treasure Wonders Magic Item
+1 Mana Potion  
+(Recovers all Spells)
+Foot fungus 
+(Cursed; cannot wear boots)
+Goblin Ring 
+(Cursed; intensified flatulence)
+2 Health Potion  
+(Recovers all HP)
+Orc Helmet
+(6 HP)
+Elf Lord's Saber
+(1d6 dmg; +2 against Goblins)
+3 Magic Scroll 
+(Random Basic Magic; Use once)
+Fire Cristal 
+(Break it and light it like 1 torch)
+General Orc's gladius 
+(1d6 Damage; +2 against Elf or Dwarf)
+4 Valuable jewel  
+(worth 2d6 x 10 Coins in the town)
+Meal Mushroom
+(Eat and ignore 2 provisions)
+Draconic Breastplate 
+(10 HP; Imune to Firebreath)
+5 [Roll in the "Wonders" column] Durability Ruby 
+(Attach to an armor for +2 HP)
+Staff of the God of Death 
+(1d6 Damage; +3 against Undead)
+6 [Roll in the "Magic Item" column] Enchantment Ruby 
+(Attach to Armor for +1 Damage)
+Last Hero's Greatsword 
+(1d6+4 Damage; Two-handed)
+Special Rules
+This dungeon does not have an Final Room or Dungeon Boss. It goes on for infinite levels. Each 
+level is dominated by a faction. Whenever you reach a new level, roll in the table below to determine 
+which Faction dominates the place. Changing the monsters you can find.
+Table : fac Tions
+1d6 Faction Common Monster Unusual Monster Rare Monster
+1 The Bloody Court 3 Cursed Elves 
+(5 HP; 2 dmg; Loot)
+2 Hell Hounds 
+(15 HP; 4 dmg; Firebreath)
+Vampire Elven King 
+(23 HP; 4 dmg; Regen)
+2 The Flatulents 1d6 Goblins 
+(3 HP; 1 dmg; Explosivo)
+Troll 
+(20 HP; 4 dmg; Regen)
+Goblin King
+(20 HP; 1 dmg; Explosivo)
+3 Green Legion 2 Orc Soldiers 
+(7 HP; 3 dmg; Loot)
+Orc General
+(9 HP; 5 dmg; Horda)
+Orc War Hero
+(19 HP; 5 dmg; Horda)
+4 Fungi Kingdom 3 Fungoid 
+(4 HP; 2 dmg; Regeneration)
+Fungomaster 
+(20 HP; 2 dmg; Regen) 
+Giant Mushroom 
+(100 HP; 6 dmg; Paralyze)
+5 Devotees of Death 1d6 skeletons 
+(4 HP; 1 dmg; Undead)
+Cleric of Death 
+(10 HP; 5 dmg; Necrom.)
+Avatar of Death 
+(50 HP; 6 dmg; Deathtouch)
+6 Cult of the Dragon 3 Dragon Cultists 
+(5 HP; 2 dmg; Loot)
+Dragon 
+(30 HP; 7 dmg; Firebreath)
+Ancient Dragon
+(70 HP; 8 dmg; Firebreath)

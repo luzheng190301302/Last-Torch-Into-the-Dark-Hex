@@ -1,0 +1,12 @@
+{
+  "name": "The World Heart Vault",
+  "wings": [
+    { "id": "iron_wing", "label": "Iron Wing" },
+    { "id": "grave_wing", "label": "Grave Wing" },
+    { "id": "rift_wing", "label": "Rift Wing" }
+  ],
+  "final_boss": {
+    "id": "heartbound_sovereign",
+    "label": "The Heartbound Sovereign"
+  }
+}

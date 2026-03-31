@@ -1,0 +1,39 @@
+31
+- Ruins -
+Upon reaching a Ruins hex, you must roll 2d6 and refer to the table below according to the Ruins terrain. The 
+result will be a kind of dungeon found there.
+Table : D ungeon  T ype  
+2d6
+Ruins Terrain
+Plains Mountain Forest Tundra
+2-4 Cave (Page 62) Cave (Page 62) Cave (Page 62) Cave (Page 62)
+5-7 Palace (Page 12) Crypt (Page 14) Tomb (Page 16) Prison (Page 22)
+8-9 Laboratory (Page 54) Citadel (Page 48) Laboratory (Page 54) Ziggurat (Page 52)
+10-11 Pyramid (Page 50) Mine (Page 62) Ziggurat (Page 52) Necropolis (Page 56)
+12 Entrails* (Page 58) Mega Dungeon* (Page 60) Entrails* (Page 58) Mega Dungeon* (Page 60)
+Dungeons marked with an asterisk (*) are unique dungeons. Once you put it on your map it can't appear again. 
+If so, roll the dice again.
+- Portals -
+During exploration you can find portals all over the world. When going through a portal there is no turning back 
+and you will never know where you will end up. 
+When entering a portal, roll 3d6 on the table below. Once you've established where the portal leads, you don't 
+need to roll again.
+Table : g oing  THR oug H TH e po RT al 
+3d6 What happened?
+3 Your character has disappeared from existence.
+4 You went to Hell (see below).
+5 You went to Pesadelum (see below).
+6 You went to the future, and all cities are destroyed (Ruins).
+7 You appeared at the beginning of a new Dungeon but no door to exit. In the Boss's room there will be a Portal.
+8 You went to Underworld (see below).
+9 You appeared in the middle of the nearest town (even if it's an enemy town).
+10 You appeared in the middle of the nearest human city.
+11 You go to whatever hexagon you want (even from another world).
+12 You went to another reality. Create a new map from scratch.
+13 You are still in the same place but now whenever you reviel a Plain you find Water.
+14 You appeared in a city in the clouds where the Slimemen live. They are very nice and hospitable. If you want, they 
+open a new portal to send you back wherever you want.
+15 You appeared in a golden room with no doors. In the center there are 300 coins and on the back wall another Portal.
+16 You went to Pesadelum (see below).
+17 You went to Candy World (see below).
+18 You went to Hell (see below).

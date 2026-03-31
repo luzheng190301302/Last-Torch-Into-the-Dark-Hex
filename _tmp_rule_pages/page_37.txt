@@ -1,0 +1,42 @@
+37
+- Advanced Classes -  
+After exploring some dungeons, your character is no longer the same. And with all the money 
+accumulated, it's time for him to become someone more important. Below you will find a list of 
+Advanced Classes that your character can acquire. All require a cost of money, which reflects the 
+work and disposition of teachers and resources for their training. Some Classes require some other 
+requirement that you must follow. You can acquire as many classes as you like, you just cannot acquire 
+the same class more than once.
+Table : aDvance D c lasses
+Class Cost Requirement HP Ability
+Avenger 10 Having avenged the death of a relative +2 None.
+Ruthless 20 Have killed 10 Imps +1 None.
+Goblinator 20 Have killed 20 goblins +0 Take -2 damage per Explosion.
+Miner 20 Have survived two dungeons. +1 If run out of torches, can leave the dungeon.
+Gravedigger 30 Having lost another character. +0 Deals +2 damage to Undead.
+Gladiator 30 Having fought in an Arena. +3 None.
+Janitor 30 Killed all creatures from a Sewer +1 None.
+Collector 30 Find all pieces of an armor +0 Sell a piece of armor for 5 coins.
+Hotep 30 Have killed 3 mummies +1 None.
+Bugcatcher 30 Have killed 10 insects or arachnids +0 +1 damage against insects and arachnids.
+Orcslayer 40 Having killed an Orc King or Leader +2 None.
+Dragonslayer 50 have slain a dragon +3 None.
+Guard 50 Have killed at least 3 monsters. +1 None.
+Helsing 50 have killed 2 vampires +0 +1 damage against Vampires and Ghouls.
+Schoolar 70 Have used a spell or scroll. +0 Earn 3 random Basic Spells.
+Lumberjack 70 Having traveled through two forests. +1 None.
+Ghostbuster 80 Have killed 10 intangible beings +0 Can ignore Intangible on first turn.
+Cook 100 Have spent 20 provisions on the road. +0 Gain 1 Provision per defeated monster.
+Blacksmith 100 Ter tido uma armadura destruida. +1 Can recover an armor by spending 1 Torch.
+Ambidextrous 100 Have killed 2 dungeon bosses +0 Can attack with 2 weapons (one in each hand).
+Mage 100 Know 3 basic spells. +0 Earn 4 random Basic Spells.
+Warrior 100 Have killed 1 dungeon boss +2 None.
+Merchant 100 Have sold an item. +0 Can sell items for double the value.
+Pirate 100 Have sailed through 5 territories. +1 Ignores Poison.
+Survivor 100 Having walked through two deserts. +4 None.
+Thief 120 Have opened at least 4 locks. +0 Does not waste torches when Opening Locks.
+Multidextrous 200 Be Ambidextrous +0 Can attack with every weapon you are using
+Noble 200 Talk to the King of a Fortress. +0 Can build a castle in an empty region. 
+Cleric 200 Having faced an undead. +1 Get 2 uses of the Heal spell.
+Druid 200 Have passed through 6 forests. +0 Earn 4 random Nature Spells.
+Necromancer 200 Have used Cold Ray spell +0 Earn 4 random Death Spells.
+Bard 200 Have passed through 3 cities. +1 Gain 3 uses of Paralyze advanced spell.

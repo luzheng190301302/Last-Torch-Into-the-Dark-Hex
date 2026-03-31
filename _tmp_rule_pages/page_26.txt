@@ -1,0 +1,57 @@
+26
+These rules allow you to play a new game mode. We 
+recommend playing the basic mode before venturing 
+out into the world.
+Provisions
+Your character starts with 20 provisions and can 
+buy more in any city by paying 1 coin per Provision, up 
+to a maximum of 20. No one can carry more than 20 
+provisions. Every day of travel consumes 1 Provision, 
+so this is also a resource that measures travel time. If 
+you run out of provisions and you have to move, lose 1 
+HP for each provision needed.
+Drawing the Map
+To play this mode you will need a sheet with a 
+hexagonal grid. You will make drawings and paint the 
+hexagons to demarcate the locations and terrain types 
+there. 
+Choose a hex to start with (we recommend starting 
+with the center hex) and draw a symbol to represent 
+your first city. It will be a human city on a plain. Then 
+finally, roll to see what the 6 neighboring lands will be 
+(see table below).
+walking around
+You move hexagon by hexagon. Travel time 
+depends on the type of terrain you are entering. In Plains 
+it takes 1 day (consumes 1 provision) and in Mountains 
+3 days (consumes 3 provisions). Any other land type 
+takes 2 days (consumes 2 provisions). It is not possible 
+to move on water without a boat (see below).
+When entering a hex, the first thing to do is 
+determine the neighboring hexes. Roll one die in the 
+Terrain table for each hex. After that, roll one more die 
+for each hex to see if there is any location. If it lands on 
+6, there is a location and roll in the Location table on 
+the next page.
+- Hexploring the World -
+Table : T eRR ain (H o T clima Te)
+1d6
+Current terrain
+Plain Mountain Forest Swamp Desert Water
+1 Water Desert Water Water Desert Water
+2 Mountain Mountain Swamp Water Desert Water
+3 Forest Mountain Mountain Forest Desert Water
+4 Plain Forest Forest Swamp Mountain Water
+5 Plain Forest Forest Swamp Mountain Swamp
+6 Plain Plain Plain Swamp Mountain Plain
+If your continent is in a cold or glacial zone, use the table below:
+Table : T eRR ain ( c ol D clima Te)
+1d6
+Current terrain
+Plain Mountain Forest Glacier Tundra Water
+1 Water Tundra Water Water Water Water
+2 Glacier Mountain Glacier Water Tundra Water
+3 Mountain Mountain Mountain Water Tundra Water
+4 Forest Forest Forest Glacier Tundra Water
+5 Tundra Forest Forest Glacier Mountain Glacier
+6 Plain Plain Plain Glacier Mountain Plain

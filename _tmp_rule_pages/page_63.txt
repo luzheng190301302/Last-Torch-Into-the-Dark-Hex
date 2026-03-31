@@ -1,0 +1,67 @@
+63
+Table : R ewa RD
+1d6 Treasure Wonders Magic Item
+1 [Roll in the "Weapon" table] Fragrant Mushroom
+(Eat and recover 2 HP) 
+[Armor] of Laughter 
+(Cursed; Cannot Move Silently) 
+2 Health Potion  
+(Recovers all HP)
+Special moldy bread
+(Same as 3 provisions)
+[Armor] of bad luck 
+(Cursed; Roll the ‘6’ on attacks)
+3 Magic Scroll 
+(Random Basic Magic; Use once)
+Goblin Whistle 
+(Goblins flee on hearing)
+Magic Wood Puppet 
+(Like a Torchbearer)
+4 Lost jewel  
+(worth 2d6 Coins in the town)
+Master key 
+(Open any door)
+Folding Boat
+(can move in water)
+5 [Roll in the "Wonders" column] Rusty Glaive
+(Two-handed; 1d6+3 Damage)
+[Weapon] of the Nameless Wizard
+(Has an Advanced Magic)
+6 [Roll in the "Magic Item" column] Escape Dust
+(Spend and flee a battle)
+[Weapon] of the Last Sigh
+(+4 damage if you have 1 HP)
+Table : w eapon
+1d6 Weapon
+1 Club (1d6-1 Damage)
+2 Pickaxe (1d6 Damage) 
+3 Cleaver (1d6 Damage)
+4 Rapier (1d6+1 Damage)
+5 Mace (1d6+1 Damage) 
+6 Heavy Ax (1d6+2; Two-handed)
+Special Rules
+This dungeon does not have an Final Room or Dungeon Boss. 
+Tunnels: The Tunnels work like corridors but you can't see the rest of it. Each tunnel segment 
+continues the previous. 
+There are two types of Tunnels (narrow and wide) and must be treated differently (according to 
+each column of Segment). In a Wide Tunnel you must roll to add Monster but not Content. Narrow 
+Tunnels have nothing.
+Grotto: Grotto is the name for a place in the cave where there is more room to the sides and up. 
+It works like rooms in the basic dungeons. You will need to roll to add Monster as well as Content.
+Mine: If it is a "Mine" type, consider that there is a railroad that goes down the entire Wide Tunnel. 
+You can drive down the track with a cart, making an attack of 1d6+3 damage to any monsters in the 
+way (stop the cart if the monster hasn't died).
+Underwater Cave: If it is a "Underwater Cave" type and have rolled 9 or more on the Monster 
+table, you have found an Killer Octopus (50 HP; 5 damage; Paralyze). If you defeat him you will find a 
+Chest. All Magic Items found here should be rolled on the Mega Dungeon table (Page 61).
+Vulcanic Cave: If it is a "Vulcanic Cave" type and have rolled 9 or more on the Monster table, you 
+have found a Magma Monster (30 HP; 3 damage; Firebreath). If you defeat him you will find a Chest. 
+All Magic Items found here should be rolled on the Mega Dungeon table (Page 61).
+Table : aRmo R
+1d6 Armadura
+1 Ring (0 HP)
+2 Bracelets (2 HP)
+3 Boots (3 HP)
+4 Shoulderpads (3 HP)
+5 Helm (4 HP)
+6 Breastplate (10 HP)

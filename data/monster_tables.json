@@ -1,0 +1,9 @@
+{
+  "_source": "NoteQuest Expanded World (standardization work in progress)",
+  "_scope": "Dungeon monster tables, boss monsters, and reusable monster definitions.",
+  "monster_definitions": {},
+  "boss_definitions": {},
+  "monster_tables_by_dungeon": {},
+  "boss_tables_by_dungeon": {},
+  "summons": {}
+}

@@ -1,0 +1,56 @@
+{
+  "_scope": "Runtime room-content generation and non-combat dungeon actions.",
+  "tables": {
+    "room_like": {
+      "2": { "type": "chest", "hidden": false },
+      "3": { "type": "trap", "hidden": false },
+      "4": { "type": "cache", "hidden": false },
+      "5": { "type": "lore", "hidden": false },
+      "6": { "type": "none", "hidden": false },
+      "7": { "type": "none", "hidden": false },
+      "8": { "type": "secret", "hidden": true },
+      "9": { "type": "cache", "hidden": true },
+      "10": { "type": "chest", "hidden": true },
+      "11": { "type": "shrine", "hidden": false },
+      "12": { "type": "trap_chest", "hidden": false }
+    },
+    "passage": {
+      "2": { "type": "trap", "hidden": false },
+      "3": { "type": "secret", "hidden": true },
+      "4": { "type": "cache", "hidden": true },
+      "5": { "type": "none", "hidden": false },
+      "6": { "type": "none", "hidden": false },
+      "7": { "type": "none", "hidden": false },
+      "8": { "type": "none", "hidden": false },
+      "9": { "type": "cache", "hidden": false },
+      "10": { "type": "trap", "hidden": false },
+      "11": { "type": "secret", "hidden": true },
+      "12": { "type": "cache", "hidden": false }
+    }
+  },
+  "trap_damage": {
+    "default": { "hp": 3, "torches": 1 },
+    "chest": { "hp": 2, "torches": 0 }
+  },
+  "cache_rewards": {
+    "coins": [1, 2, 3],
+    "provisions": [1, 2],
+    "torches": [1, 2]
+  },
+  "search": {
+    "torch_cost": 1,
+    "success_on": 4
+  },
+  "disarm": {
+    "torch_cost": 1,
+    "success_on": 4
+  },
+  "secret": {
+    "torch_cost": 1,
+    "success_on": 5
+  },
+  "shrine": {
+    "heal": 4,
+    "reputation": 1
+  }
+}

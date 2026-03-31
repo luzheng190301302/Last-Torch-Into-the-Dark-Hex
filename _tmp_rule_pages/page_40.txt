@@ -1,0 +1,37 @@
+40
+- Hireling -  
+A Hireling is anyone who is willing to help you in exchange for money. Here we have a list of them with their 
+functions. You can only hire Hirelings in one city or fortress. You will pay your cost to face just one dungeon (you 
+can go back if necessary). In addition, you will have to pay for Provisions for each of them during the trip!
+Hirelings can carry up to 20 provisions and 10 torches, but you will have to pay for them. You can give a 
+hireling equipment and weapons, but he won't give you back. Most can fight and hold the torch for you. Also, some 
+may provide different services during your journey.
+The following tables show the hireling options depending on the city or fortress you are in.
+Table : H iReling  - H uman  c iTy  o R fo RTR ess
+Hireling Cost HP Extra Service Equipment
+Torchbearer 10 10 None and doesn't know how to fight. None
+Mercenary 30 14 None. Club (1d6-2 damage)
+Table : H iReling  - H uman  fo RTR ess
+Hireling Cost HP Extra Service Equipment
+Jester 30 17 Can clown. None
+Burglar 40 14 Open locks without wasting torches. Dagger  (1d6-1 damage)
+Bodyguard 60 16 None. Shortsword (1d6 damage) 
+Minstrel 60 16 Can play music in combat (+2 damage). Mandolin (Two-handed)
+Rent Wizard 80 14 Can cast 4 random Basic Spells. Staff (1d6-1 damage)
+War Veteran 100 20 None. Longsword (1d6+1 damage) 
+Table : H iReling  - elven  c iTy
+Hireling Cost HP Extra Service Equipment
+Elf Ranger 30 11 Ignores Travel Events. Saber (1d6 damage)
+Elf Soldier 60 13 Can cast 3 random Basic Spells. Staff (1d6-2 damage)
+Table : H iReling  - D wa Rf c iTy  o R fo RTR ess
+Hireling Cost HP Extra Service Equipment
+Dwarf Miner 40 15 To Find Secret Passages, roll two dice. Pickaxe (1d6-1 damage)
+Dwarf Soldier 50 16 Deals +1 damage against Orcs and Goblins. Axe (1d6+1 damage)
+Table : H iReling  - g nome  c iTy
+Hireling Cost HP Extra Service Equipment
+Gnome Helper 30 7 Can cast 4 random Basic Spells. None
+Table : H iReling  - o Rc  o R g oblin  c iTy  o R fo RTR ess  
+Hireling Cost HP Extra Service Equipment
+Goblin Helper 10 1 It can explode at any time, dealing 5 damage. None
+Orc Soldier 50 17 None. Gladio (1d6 damage) 
+Cargo Ogre 80 40 Can carry 40 items (return it to you at the end) can't use anything

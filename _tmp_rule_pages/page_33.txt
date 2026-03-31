@@ -1,0 +1,75 @@
+33
+Pesadelum
+Make a new map, but just use the table below to 
+generate the terrain. You start on a Plain. Also use the 
+Location and Events tables below.
+Table : T eRR ain 
+1d6 Terrain
+1 Sea of Blood
+2 Forest of Impaled
+3 Plain of Thorns
+4 Plain of Thorns
+5 Mountain
+6 Mountain 
+Sea of Blood: If you land here you will take 3 
+damage and move to a random adjacent hex.
+Forest of Impaled: Horrifying. If you enter here, 
+roll a die. If it's 1 you are catatonic.
+Plain of Thorns: Take 1 damage when entering 
+this terrain.
+Table : loca Tion 
+1d6 Location
+1 Goblin Fortress
+2 Goblin City
+3 Ruins
+4 Abandoned House (find 1d6-1 coins)
+5 Portal
+6 Survivors City (Like human city)
+Table : even T 
+2d6 Event
+2 Dracolich (30 HP; D 8; Necro)
+3 Tentacle (20 HP; D 6; Regen)
+4 1d6 Goblins (3 HP; D 1; Explo.)
+5 Temporal distortion (move to random 1 hex)
+6 Temporal distortion (move to random 1 hex)
+7+ Nothing happens...
+If you defeat the Tentacle, you will find a Dream 
+Potion (If you drink it you can reverse your HP number, 
+trading the Ten value with the Unit).
+Candy World
+Make a new map, but just use the table below to 
+generate the terrain. You start on a Caramel Plain. Also 
+use the Location and Events tables below.
+Table : T eRR ain
+1d6 Terrain
+1 Milk Shake Sea
+2 Milk Shake Sea
+3 Lollipop Forest
+4 Marshmallow Mountain
+5 Caramel Plain
+6 Caramel Plain 
+Table : loca Tion 
+1d6 Location
+1 Fortress of King Mandolate (enemy)
+2 Chocolate City (enemy)
+3 Chocolate City (enemy)
+4 Nothing. Just peanuts on the floor.
+5 Nothing. Just peanuts on the floor.
+6 Portal
+Table : even T 
+2d6 Event
+2 Caking (10 HP; 4 dmg; Regen)
+3 Candy apple Soldier (10 HP; 2 dmg)
+4 Marshminion (4 HP; 2 dmg)
+5 Marshminion (4 HP; 2 dmg)
+6 Icing Rain (miss 1 provi.)
+7+ Nothing happens...
+If you defeat a monster, roll a treasure:
+Table : T Reasu Re 
+2d6 Treasure
+1 100 chocolate coins (worth 1 coin)
+2 Strawberry Flavor Life Potion (recovers all HP)
+3 Easter Egg (Roll a treasure from a Palace)
+4 Marshmellow Boots (5 HP)
+5 Gum Bullet Helmet (9 HP)
+6 Giant Lollipop (Weapon; 1d6+2 damage)

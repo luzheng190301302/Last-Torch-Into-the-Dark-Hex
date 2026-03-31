@@ -1,0 +1,54 @@
+53
+Table : R ewa RD
+1d6 Treasure Wonders Magic Item
+1 Strange Fruit 
+(If eating, recover 1 use of a spell)
+Addictive Sweet Drink  
+(Recovers 1 HP)
+Crocodile Ring
+(Cursed; You get scales)
+2 Health Potion  
+(Recovers all HP)
+Feathered Breastplate 
+(8 HP)
+Feathered Ring
+(Cursed; Hairs become feathers)
+3 Magic Scroll 
+(Random Basic Magic; Use once)
+Feathered Boots
+(3 HP; Spend 1 provision on swamps)
+Owl Mask  
+(1 HP; Ignore Intangible)
+4 Gold Ornament and Jewelry
+(worth 100 coins in the town)
+Crocodile Helmet  
+(5 HP)
+Sun God's Sacrifice Dagger 
+(1d6 dmg; +2 inside Sanctuaries) 
+5 [Roll in the "Wonders" column] Star Stone  
+(Spend 1 Provision to Reroll an Event)
+Crocodile Sword  
+(1d6+2 Damage)
+6 [Roll in the "Magic Item" column] Purification Potion
+(Removes a Cursed)
+Helmet of the Sun God  
+(10 HP)
+Table : boss
+1d6 Dungeon Boss
+1 Behind a stone altar is Medusa (20 HP; 7 damage; Paralyze) waiting for you.
+2 The floor is covered in greenish mucus. Inside the mucus comes the Sacred Skull (20 HP; 6 damage; Regen).
+3 Inside the room is Hagork, God of Orcs (30 HP; 7 damage; Horde). 
+4 A smell of hate comes from this room. The Mysterious Peacock (17 HP; 5 dmg; Sorcery) awaits you with his tricks.
+5 Holding the skull of a tiger, the Feathered Priestess (50 HP; 2 damage; Sorcery) try to do a ritual.
+6 Strong light comes from the room. Inside is the Sun God of the Feathered Spear (80 HP; 8 damage; Weakness).
+Special Rules
+When you are in the hexagon of this dungeon (but outside the dungeon), you can spend 1 provision 
+and roll a die in the table below.
+Table : effec T of  TH e fo Rgo TT en  g o Ds
+1d6 Effect of the Forgotten Gods
+1 A big storm hits and lightning strikes you for 1d6 points of damage.
+2 Nothing happens...
+3 An owl follows you (use the rule on page 41). It doesn't count towards the limit of animals you can have.
+4 A divine light illuminates you and you gain +1 damage on all attacks on the next dungeon exploration you make. 
+5 A divine light illuminates you and you gain +1 damage on all attacks on the next dungeon exploration you make. 
+6 A light descends from the sky and you permanently gain +4 HP.

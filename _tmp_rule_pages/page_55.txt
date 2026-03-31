@@ -1,0 +1,61 @@
+55
+Table : R ewa RD
+1d6 Treasure Wonders Potions
+1 Mana Potion  
+(Recovers all Spells)
+Distant Place Potion 
+(You appears anywhere in the world)
+Mutation Potion 
+(roll in the Mutation table)
+2 Health Potion  
+(Recovers all HP)
+Purification Potion 
+(remove a Cursed item)
+Goblin Potion 
+(visually transforms into goblin)
+3 Magic Scroll 
+(Random Basic Magic; Use once)
+Leather breastplate
+(6 HP; Load up to 3 potions)
+Zombie Potion 
+(if dies, returns with 1 HP max)
+4 Bottle with Gold Powder
+(worth 20 coins in the town)
+Alchemist's Mask 
+(3 HP)
+Luminescence Potion 
+(equal to 2 torches)
+5 [Roll in the "Wonders" column] Alchemist King's Sword 
+(1d6 Damage; +3 if it has Poison)
+Extra Hand Potion 
+(Create a new arm)
+6 [Roll in the "Potions" column] Philosophical Stone 
+(Talking Stone; don't shut up)
+Fool's Potion 
+(Learn 3 Random Basic Spells)
+Table : boss
+1d6 Dungeon Boss
+1 Making mixtures in bottles, the Undead Alchemist King (20 HP; 5 damage; Undead, Poison) is desperate.
+2 Made from parts of different creatures, this is the Alchemical Abomination (50 HP; 3 damage; Poison, Paralyze).
+3 Born of a great reaction, the Explosive Blob (60 HP; 2 damage; Poison, Explosivo) expands into the room. 
+4 The former alchemist here drank a lot of potions and became the Toxic Beast (40 HP; 3 damage; Poison).
+5 He was a little thief until he came in here. Now he is the Flammable Monster (35 HP; 4 damage; Firebreath).
+6 Making mixtures in bottles, the Undead Alchemist King (30 HP; 5 damage; Undead, Poison) is desperate.
+Special Rules
+Any hero or creature that leaves this dungeon will mutate. Roll a die and compare with the "Common 
+Mutation" column.
+Table : m uTaTion
+1d6 Common Mutation Rare Mutation Fatal Mutation
+1 [Roll a Fatal Mutation] A poodle's tail appears. You melt into a goo and die.
+2 All hairs on your body fall out. An eye sprouts in your navel. You explode into thousands of pieces.
+3 A huge beard grows on his face. Your skin becomes thick as stone 
+(+4 HP).
+Your skin rots and you become a 
+zombie. *
+4 Your hair and fur change color. Horns sprout from the head (1d6 
+Damage). You get very weak (-6 HP).
+5 You change sex. Blood turns green (Immune to Poison). Bubbles sprout all over the body 
+(cannot wear armor).
+6 [Roll a Rare Mutation] Sprouts an extra arm on a shoulder. One more toe sprouts (cannot wear 
+boots)
+* You come back to life with half your maximum hit points. If you die again, you come back with half of that, and so on.

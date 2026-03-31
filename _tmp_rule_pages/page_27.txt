@@ -1,0 +1,52 @@
+27
+When revealing a hexagon, roll a die. If it's the number 6, there is a Location there. Then roll a die on the table 
+below.
+Table : loca Tion
+1d6
+Land of the Location
+Plain Mountain Forest Water
+1 Orc City Orc Fortress Goblin City Rocks
+2 Goblin City Orc City Goblin City Rocks
+3 Ruins Ruins Ruins It was nothing...
+4 Human City Volcano Gnome City It was nothing...
+5 Human City Dwarven City Elven City Reef
+6 Human Fortress Dwarven Fortress Elven Fortress Reef
+1d6
+Land of the Location
+Swamp Desert Glacier Tundra
+1 Orc City Orc City Thin Ice Orc City
+2 Goblin City Oasis Thin Ice Ruins
+3 Portal Oasis Thin Ice Ruins
+4 Portal Oasis Thin Ice Ruins
+5 Portal Portal Portal Portal
+6 Human City Human City Portal Human City
+City: In the city you can discover dungeons and 
+perform various actions (see below).
+Fortress: Like the city but with more options.
+Ruins: You can explore the ruins as if it were a 
+dungeon (see below).
+Reef: Upon entering, roll 1d6. If it's 1 your ship has 
+run aground (lose 1 provision). If it's 3 or more you have 
+found an Underwater Cave (page 62).
+Thin Ice: Upon entering this hex, roll 1d6. If it's 1 
+you fell into the freezing water and died.
+Volcano: It has a Volcanic Cave (Page 62). 
+Oasis: If you enter here, roll 1d6. If it's 4 or less, it 
+was a mirage. But if it's 5 or 6, you've found an Oasis 
+(recover all lost HP).
+Portal: You can enter the portal (see below).
+Rocks: It is not possible to pass here.
+Events on Travel
+Whenever you enter a hex that doesn't have a location, roll 2d6. If it's 7 or more, nothing happened. If not, you 
+have found an Event. Check the result below:
+Table : even Tos
+Terrain Result 2 Result 3 or 4 Result 5 or 6
+Water Kraken (50 HP; 10 dmg) 4 pirates (5 HP; 2 dmg; Loot) Storm (Move to a random hex)
+Plain Wyvern (12 HP; 6 dmg; Firebreath) Orc (6 HP; 3 dmg; Loot) Heavy rain (loses 1 provisions)
+Mountain Dragon (30 HP; 7 dmg; Firebreath) 2 Orcs (6 HP; 3 dmg; Loot) Avalanche (perde 2 HP)
+Forest Troll (10 HP; 6 dmg; Regen) 1d6 Goblins (3 HP; 1 dmg; Explo.) Heavy rain (loses 1 provisions)
+Swamp Moss Giant (20 HP; 2 dmg) Heavy rain (loses 1 provisions) Storm (Move to a random hex)
+Desert Giant Worm (30 HP; 10 dmg) Sand Storm (loses 2 prov.) Sand Storm (loses 2 prov.)
+Tundra Yeti (20 HP; 5 dmg) Blizzard (lose 2 provisions) Blizzard (lose 2 provisions)
+Glacier Cracked Ice (You died!) Cracked Ice (You died!) Blizzard (lose 2 provisions)
+* Creatures with Loot will have 1d6-1 coins.

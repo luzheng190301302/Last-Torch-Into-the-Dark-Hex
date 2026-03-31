@@ -1,0 +1,69 @@
+60
+- Mega Dungeon -  
+Hidden amidst the ruins of an ancient castle is a huge and imposing staircase that leads down to 
+the earth. Plants and slime cover each step. At the end of this staircase is a large, heavy metal door 
+that is completely rusted. Even very old, it seems that many creatures have passed through this door 
+recently.
+Table : segmen Ts
+1d6 Open from a Staircase Open from a Corridor Open from a Room
+1 Corridor with another door. Small room with another door. Corridor with another door.
+2 Corridor with another door. Medium size room with another door. Medium size room with another door.
+3 Corridor with two other doors. Sala mediana com duas portas. Medium size room with another door.
+4 Corridor with two other doors. Wide room with two other doors. Wide room with another door.
+5 Corridor with three other doors. Wide room with two other doors. Big room with another door.
+6 Corridor with three other doors. Staircase with a door in the end. Staircase with a door in the end.
+Table : sec ReT passage
+1d6 Secret Passage
+1 You have activated a Trap!
+2 There's nothing here.
+3 There's nothing here.
+4 Found a hidden Chest!
+5 Found a hidden Chest!
+6 Passage to a Staircase.
+Table : R oom  c on Ten T
+2d6 Room Content
+2 A Portal
+3 Crates with food (1d6 Provisions).
+It may have Secret Passage.
+4
+Stacked bodies of common monsters from another 
+faction. When entering, roll a die. If it's 1, one of 
+these monsters was still alive and will attack you.
+5 Room with Faction banners and trophies.
+It may have Secret Passage.
+6 Marks of a battle. 1d6 Treasures.
+7 Empty room.
+It may have Secret Passage.
+8 A large faction banner on a wall.
+It may have Secret Passage.
+9 Crate with 1d6 Treasures.
+10 Table and two chairs.
+It may have Secret Passage.
+11 Adventurer corpse with 2 Treasures.
+12 Room with a crown under the bed and a Chest.
+Table : T Rap
+1d6 Trap
+1 A blade cuts off your head.
+2 A blade cuts off one of your hands.
+3 Acid squirts from the ceiling destroying a piece of 
+armor you're wearing.
+4 Acid squirts from the ceiling destroying a piece of 
+armor you're wearing.
+5 Spears come out of the ground (Damage 8)
+6 You hear a click, but nothing happens.
+Table : m ons TeRs
+2d6 Monsters
+2 Faction Mercenary Ogre 
+(40 HP; 3 dmg; Weakness)
+3 [Rare Monster]
+4 [Unusual Monster]
+5 Floating Evil Eye 
+(20 HP; 2 dmg; Paralyze)
+6 [Common Monster]
+7 There are no monsters in this room.
+8 There are no monsters in this room.
+9 [Common Monster]
+10 Giant Spider
+(10 HP; 4 dmg; Paralyze)
+11 [Unusual Monster]
+12 [Rare Monster]

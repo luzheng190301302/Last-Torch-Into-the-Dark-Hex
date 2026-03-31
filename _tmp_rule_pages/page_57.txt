@@ -1,0 +1,56 @@
+57
+Table : R ewa RD
+1d6 Treasure Wonders Magic Item
+1 Mana Potion  
+(Recovers all Spells)
+Crown of the Beheaded Prince 
+(Don't die in blade traps)
+Fool's Potion 
+(Learn 3 Random Basic Spells)
+2 Health Potion  
+(Recovers all HP)
+Luck Potion 
+(Ignore the next activated Trap)
+Dwarf King's Helm 
+(11 HP)
+3 Magic Scroll 
+(Random Basic Magic; Use once)
+Fury Potion 
+(+2 damage until end of combat)
+Breastplate of the Little Ones
+(13 HP)
+4 Valuable jewel  
+(worth 2d6 x 10 Coins in the town)
+Sapphire of Magic 
+(Learn a Random Basic Spell)
+Scythe of Destruction 
+(1d6+2 Damage)
+5 [Roll in the "Wonders" column] Durability Ruby 
+(Attach to an armor for +2 HP)
+Vampiric Trident 
+(1d6+2 Damage; Two-handed; 
+Restores 1 HP with each attack)
+6 [Roll in the "Magic Item" column] Enchantment Ruby 
+(Attach to Armor for +1 Damage)
+Vorpal Battle Ax 
+(1d6+1 Damage; Kills instantly in a '6')
+Table : boss
+To generate the Dungeon Boss, roll three dice and compare each column:
+1d6 Part 1 Part 2 Part 3
+1 Colossal (+30 HP) Animal (20 HP; 3 dmg) of Death (Deathtouch)
+2 Giant (+15 HP) Skeleton (12 HP; 4 dmg; Undead) of the Blades (damage +2)
+3 Monstrous (Damage +2) Zombie (15 HP; 5 dmg; Undead) from Hell (Firebreath)
+4 Poisonous (Poison) Ghost (12 HP; 4 dmg; Intangible) from the Ice (Paralyze)
+5 Dying (-5 HP) Necromancer (20 HP; 4 dmg; Necromancy) of Ancient Times (+30 HP)
+6 Stone (Stoneskin) Lich (25 HP; 6 dmg; Necromancy, Undead) Forgotten by the Gods (+40 HP)
+Special Rules
+Once you defeat the Dungeon Boss, in addition to the 2d6 Treasures, you've found one of the 
+Forgotten Hallows (roll below).
+Table : fo Rgo TT en  H allows
+1d6 Forgotten Hallows
+1 Magic Stone Dog (Will always follow you; 4 HP and deals +2 damage).
+2 Dagger of Souls (1d6-1 Damage; If killing an Intangible creature, it increases its damage by +1)
+3 Giant King's Shoulderpads (10 HP)
+4 Monster Tamer Boots (6 HP; Gain +1 on animal tame rolls)
+5 Halberd of the Infernal Soldiers (1d6+4 Damage; Two-handed; +3 against creatures with Firebreath) 
+6 Sword of the Nameless Gods (1d6+4 Damage; Restores 1 HP for each Undead destroyed)

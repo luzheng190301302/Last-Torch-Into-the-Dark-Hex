@@ -1,61 +1,100 @@
 extends Area2D
-## HexCell — represents a single hexagonal tile on the map.
-## Handles its own drawing and emits a signal when clicked.
+## HexCell - represents a single hex tile on the map.
+
+const UIModeTheme = preload("res://scripts/core/UIModeTheme.gd")
 
 signal clicked(coord: Vector2i, state: String)
+signal hover_changed(coord: Vector2i, entered: bool)
 
 const HEX_SIZE: float = 50.0
+const HEX_HALF_HEIGHT: float = HEX_SIZE * 0.8660254
 
-# Terrain fill colors
 const TERRAIN_COLORS: Dictionary = {
-	"unknown":  Color("#1E1E2E"),
-	"plain":    Color("#7CB87C"),
+	"unknown": Color("#1E1E2E"),
+	"plain": Color("#7CB87C"),
 	"mountain": Color("#909090"),
-	"forest":   Color("#2D6A2D"),
-	"swamp":    Color("#4A6741"),
-	"desert":   Color("#D4A855"),
-	"water":    Color("#4472CA"),
-	"glacier":  Color("#A8D8EA"),
-	"tundra":   Color("#D8D4B8"),
+	"forest": Color("#2D6A2D"),
+	"swamp": Color("#4A6741"),
+	"desert": Color("#D4A855"),
+	"water": Color("#4472CA"),
+	"glacier": Color("#A8D8EA"),
+	"tundra": Color("#D8D4B8"),
 }
 
-# Terrain text icons (drawn at center)
 const TERRAIN_ICONS: Dictionary = {
-	"unknown":  "?",
-	"plain":    "草",
-	"mountain": "山",
-	"forest":   "林",
-	"swamp":    "沼",
-	"desert":   "漠",
-	"water":    "水",
-	"glacier":  "冰",
-	"tundra":   "原",
+	"unknown": "?",
+	"plain": "PLN",
+	"mountain": "MTN",
+	"forest": "FOR",
+	"swamp": "SWP",
+	"desert": "DES",
+	"water": "SEA",
+	"glacier": "ICE",
+	"tundra": "TUN",
 }
 
-# Location short icons
 const LOCATION_ICONS: Dictionary = {
-	"Human City": "城", "Human Fortress": "堡",
-	"Orc City": "兽城", "Orc Fortress": "兽堡",
-	"Goblin City": "妖城", "Dwarven City": "矮城",
-	"Dwarven Fortress": "矮堡", "Elven City": "精城",
-	"Elven Fortress": "精堡", "Gnome City": "侏城",
-	"Ruins": "废", "Portal": "门", "Oasis": "绿",
-	"Volcano": "火", "Thin Ice": "冰", "Reef": "礁", "Rocks": "石",
+	"Human City": "HC",
+	"Human Fortress": "HF",
+	"Orc City": "OC",
+	"Orc Fortress": "OF",
+	"Goblin City": "GC",
+	"Dwarven City": "DC",
+	"Dwarven Fortress": "DF",
+	"Elven City": "EC",
+	"Elven Fortress": "EF",
+	"Gnome City": "GN",
+	"Ruins": "RU",
+	"Portal": "PT",
+	"Oasis": "OA",
+	"Volcano": "VO",
+	"Thin Ice": "TI",
+	"Reef": "RF",
+	"Rocks": "RK",
+}
+
+const STATUS_TEXTS: Dictionary = {
+	"": "",
+	"todo": "TODO",
+	"cleared": "CLR",
+	"danger": "!",
+	"loot": "$",
+	"revisit": "REV",
+}
+
+const STATUS_COLORS: Dictionary = {
+	"todo": UIModeTheme.COLOR_INFO,
+	"cleared": UIModeTheme.COLOR_SUCCESS,
+	"danger": UIModeTheme.COLOR_DANGER,
+	"loot": UIModeTheme.COLOR_WARNING,
+	"revisit": UIModeTheme.COLOR_INFO,
 }
 
 var coord: Vector2i = Vector2i.ZERO
 var terrain: String = "unknown"
-var location: String = ""   # empty string means no location
-var state: String = "unknown"  # "unknown" | "revealed"
+var location: String = ""
+var dungeon_id: String = ""
+var dungeon_name: String = ""
+var dungeon_type: String = ""
+var state: String = "unknown"
+var status_tag: String = ""
 var is_character_here: bool = false
+var is_selected_target: bool = false
+var path_prev_offset: Variant = null
+var path_next_offset: Variant = null
+var path_cost_text: String = ""
+var is_path_target: bool = false
 
 var _hovered: bool = false
+var _overlay_node: Node2D
 
 func _ready() -> void:
 	mouse_entered.connect(_on_mouse_entered)
 	mouse_exited.connect(_on_mouse_exited)
 	input_event.connect(_on_input_event)
 	_build_collision()
+	_build_overlay_node()
+	_update_overlay_node()
 
 func _build_collision() -> void:
 	var cp = CollisionPolygon2D.new()
@@ -70,68 +109,63 @@ func _get_hex_vertices(center: Vector2) -> PackedVector2Array:
 	return pts
 
 func refresh() -> void:
+	_update_overlay_node()
+	queue_redraw()
+
+func clear_path_overlay() -> void:
+	path_prev_offset = null
+	path_next_offset = null
+	path_cost_text = ""
+	is_path_target = false
+	_update_overlay_node()
+	queue_redraw()
+
+func set_path_overlay(prev_world: Variant, next_world: Variant, cost_text: String, target: bool) -> void:
+	path_prev_offset = prev_world - position if prev_world != null else null
+	path_next_offset = next_world - position if next_world != null else null
+	path_cost_text = cost_text
+	is_path_target = target
+	_update_overlay_node()
 	queue_redraw()
 
 func _draw() -> void:
 	var verts = _get_hex_vertices(Vector2.ZERO)
-
-	# Fill color
-	var fill_color = TERRAIN_COLORS.get(terrain if state == "revealed" else "unknown",
-	                                    Color("#1E1E2E"))
+	var fill_key = terrain if state == "revealed" else "unknown"
+	var fill_color = TERRAIN_COLORS.get(fill_key, Color("#1E1E2E"))
 	if _hovered and state != "unknown":
 		fill_color = fill_color.lightened(0.15)
 
-	draw_colored_polygon(verts, PackedColorArray([fill_color]))
-
-	# Border
-	var border_color = Color.WHITE if is_character_here else Color(0.1, 0.1, 0.1, 0.8)
-	var border_width = 3.0 if is_character_here else 1.5
-	# Close the polygon
+	draw_colored_polygon(verts, fill_color)
 	var border_pts = PackedVector2Array(verts)
 	border_pts.append(verts[0])
-	draw_polyline(border_pts, border_color, border_width)
+	draw_polyline(border_pts, Color(0.1, 0.1, 0.1, 0.82), 1.5)
 
-	# Character highlight ring
-	if is_character_here:
-		draw_arc(Vector2.ZERO, HEX_SIZE * 0.55, 0, TAU, 32, Color("#FFD700"), 3.0)
+func _build_overlay_node() -> void:
+	var OverlayScript = load("res://scripts/HexCellOverlay.gd")
+	_overlay_node = Node2D.new()
+	_overlay_node.set_script(OverlayScript)
+	_overlay_node.top_level = true
+	_overlay_node.z_as_relative = false
+	_overlay_node.cell = self
+	add_child(_overlay_node)
 
-	if state == "revealed":
-		_draw_revealed_content()
-
-func _draw_revealed_content() -> void:
-	# Terrain icon (center)
-	var icon = TERRAIN_ICONS.get(terrain, terrain)
-	var font = ThemeDB.fallback_font
-	var font_size = 20
-	var text_size = font.get_string_size(icon, HORIZONTAL_ALIGNMENT_CENTER, -1, font_size)
-	draw_string(font, Vector2(-text_size.x * 0.5, text_size.y * 0.35), icon,
-	            HORIZONTAL_ALIGNMENT_LEFT, -1, font_size, Color.WHITE)
-
-	# Location icon (top area)
-	if location != "":
-		var loc_icon = LOCATION_ICONS.get(location, "★")
-		var lf_size = 14
-		var lt_size = font.get_string_size(loc_icon, HORIZONTAL_ALIGNMENT_CENTER, -1, lf_size)
-		draw_string(font, Vector2(-lt_size.x * 0.5, -HEX_SIZE * 0.5 + 2),
-		            loc_icon, HORIZONTAL_ALIGNMENT_LEFT, -1, lf_size, Color("#FFD700"))
-
-	# Character marker
-	if is_character_here:
-		var marker = "★"
-		var mf_size = 18
-		var mt_size = font.get_string_size(marker, HORIZONTAL_ALIGNMENT_CENTER, -1, mf_size)
-		draw_string(font, Vector2(-mt_size.x * 0.5, HEX_SIZE * 0.5 - 4),
-		            marker, HORIZONTAL_ALIGNMENT_LEFT, -1, mf_size, Color("#FF4444"))
+func _update_overlay_node() -> void:
+	if _overlay_node == null:
+		return
+	_overlay_node.global_position = global_position
+	_overlay_node.z_index = 1000000 + z_index
+	_overlay_node.queue_redraw()
 
 func _on_mouse_entered() -> void:
 	_hovered = true
+	hover_changed.emit(coord, true)
 	queue_redraw()
 
 func _on_mouse_exited() -> void:
 	_hovered = false
+	hover_changed.emit(coord, false)
 	queue_redraw()
 
 func _on_input_event(_viewport, event, _shape_idx) -> void:
-	if event is InputEventMouseButton:
-		if event.button_index == MOUSE_BUTTON_LEFT and event.pressed:
-			clicked.emit(coord, state)
+	if event is InputEventMouseButton and event.button_index == MOUSE_BUTTON_LEFT and event.pressed:
+		clicked.emit(coord, state)

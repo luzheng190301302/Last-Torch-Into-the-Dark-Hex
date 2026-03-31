@@ -1,0 +1,55 @@
+49
+Table : R ewa RD
+1d6 Treasure Wonders Magic Item
+1 Dwarf Statuette
+(6 coins)
+Dwarven Bracelets  
+(3 HP)
+Ring of the Dead Man  
+(Cursed; Cannot wear Armor)
+2 Dwarf Beer Barrel
+(Recovers 5 HP)
+Dwarven Shoulderpads  
+(4 HP)
+Dwarven Hammer  
+(1d6 dmg; +2 against orcs)
+3 Valuable jewel  
+(worth 2d6 x 10 Coins in the town)
+Torch Helmet 
+(3 HP; Fits torches)
+Dwarven Battle Axe  
+(1d6+1 dmg; +2 against orcs)
+4 Jóia muito valiosa  
+(150 Moedas)
+Orc Machete  
+(1d6+1 Damage)
+Dwarf Guard Cloak  
+(+1 damage against orcs) 
+5 [Roll in the "Wonders" column] Horn of War  
+(Increase your damage +1)
+Dwarf War Pick 
+(1d6+2 Damage)
+6 [Roll in the "Magic Item" column] Beheaded Head of the Orc Prince  
+(Orcs deal -1 damage)
+Dwarven breastplate  
+(10 HP; ignore Poison)
+Table : boss
+1d6 Dungeon Boss
+1 Grim Reaper (50 HP; 3 dmg; Deathtouch) was waiting for you.
+2 From inside a huge hole opened in the ground a Bolrag (40 HP; 6 dmg; Firebreath) demon appears.
+3 The Minotaur (30 HP; 7; Horde) is leaning on a huge ax and sitting on a throne of dwarf bones.
+4 The room is very cold. In the background, sitting on a stone throne is the Ghost of the Dwarf King (20 HP; 5 dmg; 
+Intangible).
+5 The Orc Shaman Leader (20 HP; 2 dmg; Sorcery, Horda) is surrounded by 3 Orcs (6 HP; 3 dmg).
+6 The former dwarf king was corrupted by death and now he is the Cursed King (30 HP; 7 dmg; Necromancy).
+Special Rules
+Once you defeat the Dungeon Boss, in addition to the 2d6 Treasures, you've found one of the 
+Dwarf Hallows (scroll below).
+Table : D wa Rf H allows
+1d6 Dwarf Hallows
+1 Standard of the Dwarf Empire (If attachment to a breastplate, +1 damage)
+2 Annihilation Pick (1d6+2 Damage; If you kill a creature, it deals +2 to the next creature of the same type)
+3 Heavy Axe of the Deeps (1d6+4 Damage; Two-handed; +3 against demons)
+4 Dwarf God's Sledgehammer (1d6+5 damage; Two-handed)
+5 Dwarf King's Helm (11 HP)
+6 Dwarf King's Ax (1d6+3 Damage; +1 against Orcs)

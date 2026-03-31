@@ -1,0 +1,46 @@
+9
+City Actions
+When you need to leave the dungeon, either 
+because your torches are running low or because you 
+are low on health, just make sure the segments up to 
+the entrance to the dungeon are empty. In the city you 
+can do any of these actions:
+Rest: Spend 1 coin and recover your HP and 
+spells consumed.
+Fix Armor: Spend 1 coin to recover HP of an 
+armor.
+Buy Torches: Spend 1 coin and add 1 torch. You 
+can only carry 10 torches at a time.
+Sell Itens: You can sell any item in any city for 1 
+coin. Magic items can be sold for 1d6-1 coins.
+Special conditions
+Spells: Each spell has a different effect and can 
+be used outside or inside combat. In combat they 
+consume an attack turn. After you use it, this spell is 
+worn out and you can only use it again if you recover 
+in the city. Note that you can have the same spell more 
+than once. This means that you have more uses of this 
+spell.
+Load Limit: You can only carry up to 10 torches, 
+and up to 10 items in your backpack.
+Armor: The armor is separated into 5 pieces: 
+Shoulderpads, Bracelets, Boots, Helmet and 
+Breastplate. You can use any pieces as you like, you 
+just can't use more than one identical piece. Each has 
+a HP value and if a piece of armor loses all HP, it is 
+destroyed.
+Broken Doors: Whenever you have a broken door 
+in a segment, you will have communication from the 
+monsters between the segments. This means that if 
+monsters in one segment are alerted, those in the other 
+segment will also be and will attack the adventurer.
+Keys and Doors: If you find a key, you can open 
+any door in the dungeon. Keys found in one dungeon do 
+not open doors in another. The Master Key opens any 
+door in any dungeon.
+Returning to a Dungeon: If you leave the 
+dungeon to rest in the city, when you return you will 
+have to roll on the Monster table for each empty room 
+you enter. This is also true if you die and venture out 
+with another character in the same dungeon. If a room 
+still has monsters, they recover all of their health.

@@ -1,0 +1,70 @@
+12
+- Palace -  
+This dungeon is inside a large building with a beautiful entrance door. In the past this was the home 
+of some nobleman. When you open the door you will find a giant hall with two doors on each side and 
+a staircase in the center. At the end of the staircase there is a wooden door.
+Table : segmen Ts
+1d6 Open from a Staircase Open from a Corridor Open from a Room
+1 Corridor with another door. Small room with another door. Small room with another door.
+2 Corridor with two other doors. Medium size room with another door. Medium size room.
+3 Corridor with two other doors. Wide room with another door. Medium size room.
+4 Corridor with two other doors. Wide room with two other doors. Wide room.
+5 Corridor with three other doors. Large room with two other doors. Large room with pillars.
+6 Corridor with three other doors. Staircase with a door in the end. Staircase with a door in the end.
+Table : sec ReT passage
+1d6 Secret Passage
+1 You have activated a Trap!
+2 There's nothing here.
+3 There's nothing here.
+4 You have found a hidden Chest!
+5 You have found a hidden Chest!
+6 A secret door to a Staircase.
+Table : R oom  c on Ten T
+2d6 Room Content
+2 Dust-filled library. 
+It may have Secret Passage.
+3 Destroyed kitchen with 1d6 coins on the floor.
+4 Large table with a few chairs. 
+It may have Secret Passage.
+5 Bookshelf with 1d6 Magic Scrolls.
+6 Desk with a Chest.
+7 Dirt everywhere. 
+It may have Secret Passage.
+8 Bed with a Chest on the side.
+9 Garden covered by plants. 
+It may have Secret Passage.
+10 Trash deposit. 
+It may have Secret Passage.
+11 Large table with papers and maps. 
+It may have Secret Passage.
+12 Armory. 2d6 Magic Items.
+Table : T Rap
+1d6 Trap
+1 A blade falls from the ceiling. Roll the dice. On a '2' 
+you lose one of your arms and on a '1' you die.
+2 Acid Spout (5 Damage).
+3 You fall into a ditch (spend 1 torch to go out).
+4 A dart hits you (1 Damage).
+5 You hear a click, but nothing happens.
+6 You hear a click, but nothing happens.
+Table : m ons TeRs
+2d6 Monsters
+2 Minotaur
+(14 HP; 7 Damage)
+3 2 Orcs 
+(6 HP; 3 Damage; Loot)
+4 1 Orc 
+(6 HP; 3 Damage; Loot)
+5 1d6 Giant Rats 
+(2 HP; 1 Damage)
+6 1d6 Goblins 
+(3 HP; 1 Damage; Explosive)
+7 - 8 There are no monsters in this room.
+9 2 Living Armor
+(8 HP; 3 Damage)
+10 3 Fungoid 
+(4 HP; 2 Damage; Loot; Regeneration)
+11 Bone Golem 
+(12 HP; 5 Damage; Undead)
+12 Walking Slime 
+(10 HP; 1 Damage; Loot; Regeneration)

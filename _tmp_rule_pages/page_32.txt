@@ -1,0 +1,74 @@
+32
+Hell
+Make a new map, but just use the table below to 
+generate the terrain. You start on a Plain. Also use the 
+Location and Events tables below.
+Table : T eRR ain 
+1d6 Terrain
+1 Magma
+2 Magma
+3 Mountain
+4 Plain
+5 Plain
+6 Plain 
+Magma: If you enter this hex, you take 6d6 
+damage. There are no locations here.
+Table : loca Tion 
+1d6 Location
+1 Demon City (like the Orc City)
+2 Demon City (like the Orc City)
+3 Demon City (like the Orc City)
+4 Portal
+5 Portal
+6 City of Survivors (Like Human City)
+Table : even T 
+2d6 Event
+2 Infernal Baron (60 HP; 9 dmg)
+3 Demon Lord (30 HP; 8 dmg)
+4 Demon (10 HP; 3 dmg)
+5 2d6 Imps (2 HP; 1 dmg)
+6 Fire rain (lose 3 HP)
+7+ Nothing happens...
+If you defeat Demon Lord or Infernal Baron, you'll 
+encounter 1d6 Magic Items (roll on the table on page 
+23).
+With the death of the Infernal Baron, a Portal is 
+opened in place of his body.
+Underworld
+Make a new map, but just use the table below to 
+generate the terrain. You start on a Swamp. Also use 
+the Location and Events tables below.
+Table : T eRR ain
+1d6 Terrain
+1 Water
+2 Water
+3 Mountain
+4 Swamp
+5 Swamp
+6 Swamp 
+Table : loca Tion 
+1d6 Location
+1 Dense fog (cannot pass through)
+2 Dense fog (cannot pass through)
+3 Dense fog (cannot pass through)
+4 Dense fog (cannot pass through)
+5 Portal
+6 Portal
+If you encounter a land with Mist, you can spend 1 
+provision to wait for it to dissipate.
+Table : even T 
+2d6 Event
+2 The Death (30 HP; 3 dmg; Deathtouch)
+3 Ghost (4 HP; 3 dmg; Intangible)
+4 Ghost (2 HP; 2 dmg; Intangible)
+5 Ominous fog (lose 1 provision)
+6
+You have found the soul of an ancient dead adven-
+turer. If you want to help him, roll 1d6. If its 6 his 
+soul will follow you and resurrect when he returns 
+to the world of the living. But if it's 5 or less his 
+soul will go to hell.
+7+ Nothing happens...
+If you defeat Death you can go back to any world 
+you like (in any hex you like).
+- Other worlds -

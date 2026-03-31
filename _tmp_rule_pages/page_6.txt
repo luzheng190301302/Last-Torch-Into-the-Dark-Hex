@@ -1,0 +1,39 @@
+6
+- Creating Your Adventurer -  
+To create your adventurer you will need to roll a Race and Class in the tables below. Each of these 
+will indicate Hit Points (HP), an Ability and your Starting Weapon. You start with 10 Torches and no 
+coins. If you have spells, roll to the Basic Spells table for each spell.
+Table : R ace  
+2d6 Race HP Ability
+2 Slimemen 10 If you engulf the body of an enemy, you regain all HP.
+3 Lightbugster 16 You start with 3 uses of the Light spell.
+4 Pixie 8 You start the game with 5 random Basic Spells.
+5 Gnome 14 You start the game with 3 random Basic Spells.
+6 Elf 16 You start the game with 1 random Basic Spell.
+7 Human 20 None.
+8 Dwarf 18 When you roll to Find Secret Passages, roll two dice and discard the lowest.
+9 Halfling 14 When you roll to Move Silently, roll two dice and discard the lowest. (except in the Boss!).
+10 Cat-Person 19 You can sell equipment in the town for twice the price.
+11 Rinoceroid 24 You can attack with your horn (Damage 1d6).
+12 Dragonkin 30 You start with 3 uses of the Fireball spell.
+Table : c lasses
+2d6 Class HP Ability Starting Weapon
+2 Hobo +4 None. Wood Stick (1d6-2 damage)
+3 Grave Digger +2 Deal +2 damage to Undead. Shovel (1d6-1 damage)
+4 Noble +0 You start the game with 1 random Basic Spell. Rapier (1d6+1 damage)
+5 Schoolar +0 You start the game with 3 random Basic Spells. Dagger (1d6-1 damage)
+6 Blacksmith +4 You can repair an armor by spending 1 Torch. Hammer (1d6 damage)
+7 Guard +4 None. Short Sword (1d6 damage) 
+8 Cook +2 Gain 1 coin for every monster killed (except Undead) Cleaver (1d6 damage)
+9 Locksmith +2 You can open any door without consuming torches. Dagger  (1d6-1 damage)
+10 Lumberjack +4 When destroying doors, roll the dice. On a 6 you get 1 torch. Lumberjack Ax (1d6 dmg)
+11 Miner +4 If you run out of torches, you can leave the dungeon. Pickaxe (1d6-1 damage)
+12 Gladiator +6 None. Short Sword (1d6 damage) 
+Table : spells
+1d6 Spell Effect
+1 Heal Heals 5 HP.
+2 Light Creates a globe of light that is worth a torch (but does not use a hand).
+3 Teleport You teleport to any empty room. You can use it to escape from combat.
+4 Cold Ray Deals 4 damage to one monster and it cannot attack next turn.
+5 Lightning Deals 6 damage to one monster.
+6 Fireball Deals 5 damage to all monsters in the same room.

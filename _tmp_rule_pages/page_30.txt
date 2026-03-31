@@ -1,0 +1,58 @@
+30
+Getting money
+It may happen that you end up with no money, 
+torches or provisions. In this case you can try to get 
+money in the city in different ways.
+Hard work: In a city you can spend a few years 
+working hard to get more money than your daily bread. 
+Permanently lose 1 HP and gain 1d6+1 coins.
+Gamble: In some corner there may be people 
+to bet more than bread crumbs. In a city or fortress 
+spend 1 coin and roll a die. If you drop 6 you get 5 
+coins, but if you drop less you get nothing. If you don't 
+have money, you can bet your life. If you drop less 
+than 6 someone kills you or sends you to work as a 
+slave in some lost mine, but if you drop 6 you stay 
+alive and earn 5 coins.
+Thug Life: You can steal money from travelers. In 
+a city roll 2d6 and in a fortress roll 3d6. Compare the 
+result with the table below.
+Table : sTealing  fRom  T Ravele Rs
+Xd6 What happened...
+2-4 You went to rob an adventurer but he saw you 
+and killed you right away!
+5-7
+You got caught by the guard and ended up in 
+jail. To try to escape you will lose 1d6 HP in the 
+process. If you are still alive, you have fled (and 
+will no longer be able to enter this city). 
+8 You managed to steal 2 coins.
+9 You managed to steal 5 coins.
+10 You managed to steal 7 coins.
+11-12 You managed to steal 10 coins.
+13-14 You managed to steal 20 coins.
+15 You managed to steal 1 Crypt Treasure!
+16 You managed to steal 1 Sanctuary Treasure!
+17-18 You managed to steal 1 Palace Treasure!
+Fighting in The Arena: The great sport in 
+fortresses is the Arena! If you are in a Fortress you can 
+choose to fight in the gladiator arena. You never know 
+who your opponent will be when you decide to enter 
+the arena. If you win you get 20 coins, if you lose your 
+character died. 
+Table : aRena  c Hampion
+3d6 Arena Champion
+3 The Reaper (30 HP; 6 dmg; Deathtouch)
+4 The Rock (50 HP; 4 dmg; Stoneskin)
+5 Giant Worm (30 HP; 10 dmg)
+6 Green Ogre (23 HP; 11 dmg)
+7 War spider (18 HP; 5 dmg; Poison)
+8 Barbarian in loincloth (16 HP; 7 dmg)
+9 Ogre & Goblin (30 HP; 6 dmg; Weakness) 
+10 Gladiator Orc (7 HP; 4 dmg)
+11 Gladiator Goblin (4 HP; 2 dmg; Explosivo)
+12 Furious Dwarf (9 HP; 4 dmg)
+13 Berserker Elf (8 HP; 3 dmg)
+14 Bronze Sentry (20 HP; 6 dmg)
+15 The Masked Warrior (20 HP; 9 dmg)
+16-18 Ogre in thong (22 HP; 7 dmg)

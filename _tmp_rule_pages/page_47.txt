@@ -1,0 +1,48 @@
+47
+Table : R ewa RD
+1d6 Treasure Wonders Magic Item
+1 1d6 Torches Perfume
+(It won't stink anymore)
+Tetanus [Armor]  
+(Cursed; -2 HP) 
+2 Health Potion  
+(Recovers all HP)
+Potty
+(It's like a Helm; 3HP)
+Ring of Bad Luck 
+(Cursed; Reroll the ‘6’ on attacks)
+3 Magic Scroll 
+(Random Basic Magic; Use once)
+Bell
+(Makes monsters open the door)
+Hamelin flute 
+(Rats, worms and insects flee)
+4 Lost jewel  
+(worth 2d6 Coins in the town)
+Goblin Whistle
+(Goblins flee on hearing)
+[Armor] of the Rat Swarm
+ (+1 HP, but it stinks)
+5 [Roll in the "Wonders" column] Master key 
+(Open any door)
+[Weapon] of the Fly
+ (+1 against Swarms)
+6 [Roll in the "Magic Item" column] Rusty Glaive
+(Two-handed; 1d6+3 Damage)
+Tetanus [Weapon]  
+(+3 against humanoids)
+Table : w eapons  an D aRmo R
+1d6 Weapon Armor
+1 Broken Pipe (1d6-1 Damage) Ring (0 HP)
+2 Sword (1d6 Damage) Bracelets (2 HP)
+3 Wrench (1d6 Damage) Boots (3 HP)
+4 Long Fork (1d6 Damage) Shoulderpads (3 HP)
+5 Spear (1d6+1 Damage; Two-handed) Helm (4 HP)
+6 Maul (1d6+2 Damage; Two-handed) Breastplate (10 HP)
+Special Rules
+This dungeon does not have an Final Room or Dungeon Boss. 
+Floodgate: It works like normal doors but cannot be destroyed, have no traps and will always be 
+locked.
+Tunnels: The Tunnels work like corridors but you can't see the rest of it. Each tunnel segment 
+continues the previous. In a tunnel you must roll to add Monster but not Content.
+If you try to move silently in a tunnel, monsters will detect you if you land 1 or 2 on the die.

@@ -1,0 +1,401 @@
+{
+  "_source": "NoteQuest Expanded World (English), pages 8, 12-23, 29, 31, 46-62",
+  "_scope": "Standardized dungeon-discovery and dungeon-generation rules for implementation.",
+  "core_generation": {
+    "final_room_rule": {
+      "default": "As soon as you enter the third level of a dungeon, you have found the Final Room. If the dungeon ends before a stair to the third level appears, the last open room becomes the Final Room.",
+      "boss_room": "The Final Room is a large room with no doors. Roll only the Dungeon Boss table. No room content or regular monster roll. After defeating the Dungeon Boss, gain 2d6 Reputation."
+    },
+    "darkness_rule": "If you are inside a dungeon without a torch, the darkness devours you and the character dies.",
+    "entry_cost": {
+      "torches": 1
+    }
+  },
+  "world_discovery": {
+    "ask_about_dungeon": {
+      "source_page": 29,
+      "procedure": [
+        "If there is no known dungeon in any adjacent hex to the city or fortress, roll 1d6.",
+        "Count hex sides starting at the top and moving clockwise.",
+        "The rolled side is the target hex for the dungeon.",
+        "If that hex is Water, another City, or Ruins, continue clockwise until you find a land hex with no location.",
+        "Roll the Dungeon Type table using the terrain of that final hex."
+      ]
+    },
+    "fortress_extra_dungeon": {
+      "source_page": 29,
+      "procedure": "A Fortress may have Sewers beneath it. Roll 1d6; on 3+ it has Sewers.",
+      "dungeon_type": "Sewers"
+    },
+    "ruins_generation": {
+      "source_page": 31,
+      "unique_dungeons_do_not_repeat": true,
+      "terrain_tables": {
+        "plain": {
+          "2-4": "Cave",
+          "5-7": "Palace",
+          "8-9": "Laboratory",
+          "10-11": "Pyramid",
+          "12": "Entrails"
+        },
+        "mountain": {
+          "2-4": "Cave",
+          "5-7": "Crypt",
+          "8-9": "Citadel",
+          "10-11": "Mine",
+          "12": "Mega Dungeon"
+        },
+        "forest": {
+          "2-4": "Cave",
+          "5-7": "Tomb",
+          "8-9": "Laboratory",
+          "10-11": "Ziggurat",
+          "12": "Entrails"
+        },
+        "tundra": {
+          "2-4": "Cave",
+          "5-7": "Prison",
+          "8-9": "Ziggurat",
+          "10-11": "Necropolis",
+          "12": "Mega Dungeon"
+        }
+      },
+      "unique_types": ["Entrails", "Mega Dungeon"]
+    },
+    "dungeon_type_by_terrain": {
+      "plain": ["Palace", "Crypt", "Tomb", "Sanctuary", "Temple", "Prison"],
+      "mountain": ["Crypt", "Sanctuary", "Prison", "Citadel", "Mine", "Cave"],
+      "forest": ["Tomb", "Temple", "Palace", "Ziggurat", "Laboratory", "Cave"],
+      "swamp": ["Crypt", "Tomb", "Sanctuary", "Temple", "Prison", "Necropolis"],
+      "desert": ["Prison", "Palace", "Sanctuary", "Temple", "Pyramid", "Pyramid"],
+      "tundra": ["Prison", "Palace", "Crypt", "Tomb", "Ziggurat", "Ziggurat"]
+    },
+    "name_generator": {
+      "composition": ["part_1", "dungeon_type", "part_3", "part_4"],
+      "roll": "3d6 on each column",
+      "part_1": {
+        "3": "The Sacred",
+        "4": "The Pale",
+        "5": "The Deceitful",
+        "6": "The Bloody",
+        "7": "The Sinister",
+        "8": "The Misty",
+        "9": "The Secret",
+        "10": "The Lost",
+        "11": "The Cursed",
+        "12": "The Abandoned",
+        "13": "The Evil",
+        "14": "The Grimy",
+        "15": "The Ruined",
+        "16": "The Twisted",
+        "17": "The Stinky",
+        "18": "The Demonic"
+      },
+      "part_3": {
+        "3": "of the Heavenly",
+        "4": "of the Sacred",
+        "5": "of the Lucky",
+        "6": "of the Bloody",
+        "7": "of the Gloomy",
+        "8": "of the Dark",
+        "9": "of the Eternal",
+        "10": "of the Dead",
+        "11": "of the Frost",
+        "12": "of the Flaming",
+        "13": "of the Night",
+        "14": "of the Radiant",
+        "15": "of the Raging",
+        "16": "of the Unlucky",
+        "17": "of the Feathered",
+        "18": "of the Demonic"
+      },
+      "part_4": {
+        "3": "Angels",
+        "4": "Statues",
+        "5": "Serpent",
+        "6": "Road",
+        "7": "Sadness",
+        "8": "Vale",
+        "9": "Silence",
+        "10": "King",
+        "11": "Queen",
+        "12": "Horror",
+        "13": "Death",
+        "14": "Path",
+        "15": "Sorceress",
+        "16": "Soldier",
+        "17": "Hound",
+        "18": "Hell"
+      }
+    }
+  },
+  "generation_families": {
+    "classic_dungeon_v1": {
+      "used_by": ["Palace", "Crypt", "Tomb", "Sanctuary", "Temple", "Prison"],
+      "segment_table": {
+        "open_from_staircase": {
+          "1": "Corridor with another door.",
+          "2-4": "Corridor with two other doors.",
+          "5-6": "Corridor with three other doors."
+        },
+        "open_from_corridor": {
+          "1": "Small room with another door.",
+          "2": "Medium size room with another door.",
+          "3": "Wide room with another door.",
+          "4": "Wide room with two other doors.",
+          "5": "Large room with two other doors.",
+          "6": "Staircase with a door in the end."
+        },
+        "open_from_room": {
+          "1": "Small room with another door.",
+          "2-3": "Medium size room.",
+          "4": "Wide room.",
+          "5": "Large room with pillars.",
+          "6": "Staircase with a door in the end."
+        }
+      },
+      "secret_passage_table": {
+        "1": "Activate a Trap.",
+        "2-3": "Nothing here.",
+        "4-5": "Hidden Chest.",
+        "6": "Secret door to a Staircase."
+      }
+    },
+    "classic_dungeon_v2": {
+      "used_by": ["Citadel", "Pyramid", "Necropolis"],
+      "notes": "Same overall room/corridor logic as classic dungeons, but with slightly more aggressive secret passages or slightly larger room spreads depending on template."
+    },
+    "branching_room_family": {
+      "used_by": ["Ziggurat", "Laboratory", "Mega Dungeon"],
+      "notes": "Corridor-to-room transitions are less symmetrical. Rooms often loop back into corridors or staircases, making denser branching structures."
+    },
+    "tunnel_family": {
+      "used_by": ["Sewers", "Cave", "Entrails"],
+      "notes": "Uses tunnel-first exploration instead of corridor-room-corridor flow. Some tunnel variants do not roll room content.",
+      "special_movement": [
+        "Wide tunnels usually continue the complex and can spawn monsters.",
+        "Narrow tunnels often act like side branches and may terminate in organs or grottos.",
+        "Special passage outcomes often connect to ladders, floodgates, lower cave levels, or hidden tunnels."
+      ]
+    },
+    "infinite_faction_family": {
+      "used_by": ["Mega Dungeon"],
+      "notes": "No fixed final room. Levels continue indefinitely and each level is dominated by a faction that rewrites the monster table."
+    }
+  },
+  "dungeon_templates": {
+    "Palace": {
+      "page": 12,
+      "family": "classic_dungeon_v1",
+      "entrance": "A noble palace with a giant entrance hall, four side doors, a central staircase, and a wooden door at the end.",
+      "room_theme": ["library", "kitchen", "garden", "armory", "desk", "trash deposit"],
+      "trap_theme": ["blade ceiling", "acid", "ditch", "dart"],
+      "monster_theme": ["orcs", "goblins", "rats", "living armor", "fungoid", "bone golem", "slime"],
+      "reward_page": 13,
+      "boss_page": 13
+    },
+    "Crypt": {
+      "page": 14,
+      "family": "classic_dungeon_v1",
+      "entrance": "A small isolated mausoleum with a staircase down and a door at the bottom.",
+      "room_theme": ["coffins", "candles", "skulls", "broken statues", "treasure room"],
+      "trap_theme": ["blade ceiling", "acid", "bat swarm", "false clicks"],
+      "monster_theme": ["vampire servant", "leech", "skeletons", "ghoul", "bats", "spiders", "fungoid"],
+      "reward_page": 15,
+      "boss_page": 15
+    },
+    "Tomb": {
+      "page": 16,
+      "family": "classic_dungeon_v1",
+      "entrance": "An imposing stone structure with a large stone door and a corridor already visible beyond it.",
+      "room_theme": ["sarcophagi", "hero statues", "skulls", "bones", "treasure room"],
+      "trap_theme": ["blade ceiling", "raise skeleton soldiers", "false clicks"],
+      "monster_theme": ["ghost", "bone golem", "skeleton soldiers", "living armor", "scorpions", "fungoid", "spiders"],
+      "reward_page": 17,
+      "boss_page": 17
+    },
+    "Sanctuary": {
+      "page": 18,
+      "family": "classic_dungeon_v1",
+      "entrance": "An abandoned chapel with a broken trapdoor leading to a dark staircase.",
+      "room_theme": ["altars", "god paintings", "fountains", "candles", "chairs", "torture room"],
+      "trap_theme": ["blade ceiling", "ground spears", "ditch", "dart"],
+      "monster_theme": ["wisp", "fungoid", "warrior angels", "sentinel angel", "orcs", "giant angel statue", "fallen angel"],
+      "reward_page": 19,
+      "boss_page": 19
+    },
+    "Temple": {
+      "page": 20,
+      "family": "classic_dungeon_v1",
+      "entrance": "A beautiful forest temple with a large stone door leading to a corridor with four more doors.",
+      "room_theme": ["demon paintings", "altars", "pit", "snake carcasses", "dry fountain", "desk"],
+      "trap_theme": ["blade ceiling", "hammer ceiling", "ditch", "dart"],
+      "monster_theme": ["imps", "fungoid", "cultists", "serpents", "goblins", "orcs", "serpent golem", "gargoyle"],
+      "reward_page": 21,
+      "boss_page": 21
+    },
+    "Prison": {
+      "page": 22,
+      "family": "classic_dungeon_v1",
+      "entrance": "A hidden trapdoor beneath an old castle ruin, leading to a large staircase down.",
+      "room_theme": ["cells", "cages", "shackles", "torture bed", "arsenal", "slime walls"],
+      "trap_theme": ["blade ceiling", "stone collapse", "ditch", "dart"],
+      "monster_theme": ["cave troll", "orc leader", "orcs", "goblins", "living armor", "fungoid", "magic turtle"],
+      "reward_page": 23,
+      "boss_page": 23
+    },
+    "Sewers": {
+      "page": 46,
+      "family": "tunnel_family",
+      "entrance": "A fortress sewer accessed by manhole, ladder, and a four-way dirty tunnel intersection.",
+      "special_rules": [
+        "No Final Room or Dungeon Boss.",
+        "Floodgates act like doors but cannot be destroyed, have no traps, and are always locked.",
+        "Tunnels behave like corridors but their full length is not visible.",
+        "In tunnels, roll Monsters but not Room Content.",
+        "When moving silently in a tunnel, monsters detect you on 1 or 2."
+      ],
+      "room_theme": ["flooded rooms", "trash piles", "destroyed furniture", "surface ladders", "lab trapdoor"],
+      "monster_theme": ["rat swarm", "cockroaches", "goblins", "sewer worm", "giant rats", "trash golem", "bandits", "crocodile"],
+      "reward_page": 47
+    },
+    "Citadel": {
+      "page": 48,
+      "family": "classic_dungeon_v2",
+      "entrance": "A massive carved stone hall in a mountain with six side doors leading to staircases.",
+      "special_rules": [
+        "After defeating the Dungeon Boss, also roll the Dwarf Hallows table."
+      ],
+      "room_theme": ["hunting trophies", "barracks", "maps", "training room", "arsenal", "orc torture room"],
+      "monster_theme": ["orcs", "goblins", "dwarf skeletons", "dwarf ghost", "stone-bone golem", "slime"],
+      "reward_page": 49,
+      "boss_page": 49
+    },
+    "Pyramid": {
+      "page": 50,
+      "family": "classic_dungeon_v2",
+      "entrance": "A desert pyramid with a hidden base entrance and a long staircase to a metal door.",
+      "special_rules": [
+        "Secret passage table is more generous and trap-heavy than classic dungeons."
+      ],
+      "room_theme": ["animal-god statues", "wells", "vases", "sarcophagi", "crocodile-headed gods"],
+      "monster_theme": ["mummified priestess", "mummified soldiers", "living armor", "scarabs", "scorpions", "jackal god statue", "spider"],
+      "reward_page": 51,
+      "boss_page": 51
+    },
+    "Ziggurat": {
+      "page": 52,
+      "family": "branching_room_family",
+      "entrance": "A huge stepped pyramid with a dark well and rope descent into a square chamber with four doors.",
+      "special_rules": [
+        "Outside the dungeon but within the same hex, you may spend 1 provision to roll the Forgotten Gods effect table."
+      ],
+      "room_theme": ["feather garments", "sarcophagi", "sacrifice altar", "star ceilings", "rotten banquet"],
+      "monster_theme": ["boar tribe leader", "boar soldiers", "goblin assassin", "goblins", "panther", "giant bat", "sun god statue", "feathered serpent"],
+      "reward_page": 53,
+      "boss_page": 53
+    },
+    "Laboratory": {
+      "page": 54,
+      "family": "branching_room_family",
+      "entrance": "A ruined tower with an already-open trapdoor and a slime-covered stair to a rusty metal door.",
+      "special_rules": [
+        "Any hero or creature leaving this dungeon mutates. Roll on the Mutation table."
+      ],
+      "room_theme": ["alchemy books", "dead creatures in jars", "cauldrons", "cells", "garbage wells", "crowns under beds"],
+      "monster_theme": ["sewn ogre", "evil eye", "toxic zombies", "living chairs", "killer blob", "mutant rats", "toxic hounds", "aberration"],
+      "reward_page": 55,
+      "boss_page": 55
+    },
+    "Necropolis": {
+      "page": 56,
+      "family": "classic_dungeon_v2",
+      "entrance": "A large fenced cemetery with a central mausoleum and heavy metal double doors.",
+      "special_rules": [
+        "Secret passage table favors more stairs and more trap results than normal."
+      ],
+      "room_theme": ["coffins", "candles", "skull walls", "broken statues", "sarcophagi", "bone piles"],
+      "monster_theme": ["lich", "ghost king", "bone golem", "living armor", "skeleton soldiers", "spiders", "blade-hand queen"],
+      "reward_page": 57,
+      "boss_page": 57
+    },
+    "Entrails": {
+      "page": 58,
+      "family": "tunnel_family",
+      "entrance": "A gigantic flesh-beast with a mouth-like entrance leading into disgusting biological tunnels.",
+      "special_rules": [
+        "No Final Room or Dungeon Boss.",
+        "Wide and narrow tunnels are generated separately.",
+        "Organs behave like rooms and roll both monsters and room content.",
+        "Every 4 torches spent, roll on the Backflow table."
+      ],
+      "room_theme": ["organs full of mucus", "gray goo", "camp sites inside flesh", "sticky tissues", "bones inside ooze"],
+      "monster_theme": ["birthday cake horror", "giant tick", "gut cleaner orc", "carrion worm", "hemogoblins", "roundworms"],
+      "reward_page": 59
+    },
+    "Mega Dungeon": {
+      "page": 60,
+      "family": "infinite_faction_family",
+      "entrance": "A massive stair beneath ancient mountain ruins leading to a rusted metal gate used by many factions.",
+      "special_rules": [
+        "No Final Room or Dungeon Boss.",
+        "The dungeon has infinite levels.",
+        "Each level is dominated by a faction.",
+        "Whenever you reach a new level, roll the Factions table and replace Common/Unusual/Rare monster placeholders."
+      ],
+      "room_theme": ["faction banners", "battle marks", "adventurer corpses", "food crates", "portals", "treasure crates"],
+      "monster_theme": ["faction placeholder monsters", "evil eye", "giant spider"],
+      "reward_page": 61
+    },
+    "Cave": {
+      "page": 62,
+      "family": "tunnel_family",
+      "entrance": "A rock-covered cave mouth leading into a wide tunnel with stalactites and stalagmites.",
+      "special_rules": [
+        "Secret passages can connect to a Prison or a deeper cave complex.",
+        "Wide tunnels and narrow tunnels form vertical cave chains."
+      ],
+      "room_theme": ["waterfalls", "small rivers", "buried chests", "abandoned camps", "rock mazes", "lower cave shafts"],
+      "monster_theme": ["fungomaster", "fungoid", "goblins", "bats", "brown bear", "spiders", "bandits"],
+      "reward_page": 61
+    },
+    "Mine": {
+      "page": 63,
+      "family": "tunnel_family",
+      "base_template": "Cave",
+      "entrance": "A cave-style tunnel complex with a rail line running down the entire wide tunnel.",
+      "special_rules": [
+        "Uses the Cave tunnel/grotto generation rules.",
+        "A rail track runs through the entire Wide Tunnel.",
+        "You may drive a cart down the track, dealing 1d6+3 damage to monsters in the way. The cart stops if the monster survives."
+      ],
+      "reward_page": 63
+    },
+    "Underwater Cave": {
+      "page": 63,
+      "family": "tunnel_family",
+      "base_template": "Cave",
+      "entrance": "A submerged cave complex reached from a Reef or other underwater entrance.",
+      "special_rules": [
+        "Uses the Cave tunnel/grotto generation rules.",
+        "If you roll 9 or more on the Monster table, replace the result with a Killer Octopus (50 HP; 5 damage; Paralyze).",
+        "If the Killer Octopus is defeated, you find a Chest.",
+        "All Magic Items found here are rolled on the Mega Dungeon reward table."
+      ],
+      "reward_page": 63
+    },
+    "Volcanic Cave": {
+      "page": 63,
+      "family": "tunnel_family",
+      "base_template": "Cave",
+      "entrance": "A cave network inside a volcano or beneath volcanic rock.",
+      "special_rules": [
+        "Uses the Cave tunnel/grotto generation rules.",
+        "If you roll 9 or more on the Monster table, replace the result with a Magma Monster (30 HP; 3 damage; Firebreath).",
+        "If the Magma Monster is defeated, you find a Chest.",
+        "All Magic Items found here are rolled on the Mega Dungeon reward table."
+      ],
+      "reward_page": 63
+    }
+  }
+}

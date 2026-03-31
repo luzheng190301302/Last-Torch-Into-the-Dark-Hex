@@ -1,0 +1,70 @@
+20
+- Temple -  
+A beautiful structure stands among the plants and trees of the place. Its architecture is incredible 
+and its walls are covered with strange inscriptions. The entrance is a large stone door. Behind it, a 
+empty corridor with four more doors (two on each side).
+Table : segmen Ts
+1d6 Open from a Staircase Open from a Corridor Open from a Room
+1 Corridor with another door. Small room with another door. Small room with another door.
+2 Corridor with two other doors. Medium size room with another door. Medium size room.
+3 Corridor with two other doors. Wide room with another door. Medium size room.
+4 Corridor with two other doors. Wide room with two other doors. Wide room.
+5 Corridor with three other doors. Large room with two other doors. Large room with pillars.
+6 Corridor with three other doors. Staircase with a door in the end. Staircase with a door in the end.
+Table : sec ReT passage
+1d6 Secret Passage
+1 You have activated a Trap!
+2 There's nothing here.
+3 There's nothing here.
+4 You have found a hidden Chest!
+5 You have found a hidden Chest!
+6 A secret door to a Staircase.
+Table : R oom  c on Ten T
+2d6 Room Content
+2 A magic circle on the floor.
+(works as a Portal; see in the expansion).
+3 Bottomless pit.
+4 Torture Room with 1d6 Treasures
+5 Unknown creature statues. 
+It may have Secret Passage.
+6 Corpse with 1 Treasure.
+7 Chest surrounded by melted candles.
+8 Small altar with 1d6 coins. 
+It may have Secret Passage.
+9 2d6 paintings of demons (1 coin each) 
+It may have Secret Passage.
+10 Carcasses of giant snakes. 
+It may have Secret Passage.
+11 Dry fountain. 
+It may have Secret Passage.
+12 Desk with 1d6 Treasures in the drawers.
+Table : T Rap
+1d6 Trap
+1 A blade falls from the ceiling. Roll the dice. On a '2' 
+you lose one of your arms and on a '1' you die.
+2 A giant hammer comes out of the ceiling (5 Dmg).
+3 You fall into a ditch (spend 1 torch to go out).
+4 A dart hits you (1 Damage).
+5 You hear a click, but nothing happens.
+6 You hear a click, but nothing happens.
+Table : m ons TeRs
+2d6 Monsters
+2 2d6 Imps 
+(2 HP; 1 Damage)
+3 3 Fungoid 
+(4 HP; 2 Damage; Loot; Regeneration)
+4 1d6 Cultists 
+(4 HP; 1 Damage)
+5 1d6 Serpents 
+(2 HP; 1 Damage; Poison)
+6 1d6 Goblins 
+(3 HP; 1 Damage; Explosive)
+7 - 8 There are no monsters in this room.
+9 2 Orcs 
+(6 HP; 3 Damage; Loot)
+10 Serpent Golem  
+(10 HP; 5 Damage; Poison)
+11 Giant Serpent 
+(17 HP; 3 Damage; Paralyze)
+12 Gargoyle 
+(12 HP; 3 Damage; Stoneskin)

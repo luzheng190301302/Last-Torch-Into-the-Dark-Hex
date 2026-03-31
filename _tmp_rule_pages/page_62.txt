@@ -1,0 +1,70 @@
+62
+- Cave -  
+Entering through the large rock-covered opening, the cave extends into darkness. The walls were 
+molded by time and creeping creatures. Stalactites and stalagmites become more frequent as the air 
+gets colder and the darkness more frightening. Your only way is by following the Wide Tunnel.
+Table : segmen Ts
+1d6 Following a Wide Tunnel Following a Narrow Tunnel
+1 The tunnel narrows. It ends up in a small Grotto.
+2 Wide tunnel follows. There is a narrow tunnel on the side. It ends up in a big Grotto.
+3 Wide tunnel follows. There is a narrow tunnel on the side. A small Grotto. Narrow tunnel goes on.
+4 A big Grotto. Wide tunnel goes forward. A big Grotto. Narrow tunnel goes on.
+5 Wide tunnel goes forward. Narrow tunnel goes on.
+6 Wide tunnel goes forward. Narrow tunnel goes on.
+Table : sec ReT passage
+1d6 Secret Passage
+1 You have activated a Trap!
+2 There's nothing here.
+3 A buried Chest!
+4 A buried Chest!
+5 A door that leads to a Prison.
+6 A hole to a new cave complex below (Wide Tunnel).
+Table : R oom  c on Ten T
+2d6 Room Content
+2 It's all flooded. Spend 1 torch to get out of this 
+cave.
+3 A Chest hidden behind some rocks.
+4
+A small waterfall falls from the ceiling and descends 
+through the floor towards the tunnel beyond. 
+It may have Secret Passage.
+5 A river runs through this cave, but it is small.
+It may have Secret Passage.
+6 High ceiling dripping water
+7 Pointed stalagmites in the ceiling.
+It may have Secret Passage.
+8 A Treasure hidden behind some rocks.
+9 An abandoned camp with a Treasure.
+10 Many rocks on the way.
+11 A hole in the ground appears to lead to a Wide 
+Tunnel in a new complex below.
+12 A Chest strangely left on a rock.
+Table : T Rap
+1d6 Trap
+1 Collapse (10 damage).
+2 Collapse (9 damage).
+3 Collapse (8 damage).
+4 A stalactite hits you (5 damage).
+5 A tremor, but nothing happens.
+6 A tremor, but nothing happens.
+Table : m ons TeRs
+2d6 Monsters
+2 Fungomaster 
+(20 HP; 2 damage; Loot, Regeneration)
+3 5 Fungoid 
+(4 HP; 2 damage; Loot, Regeneration)
+4 3 Fungoid 
+(4 HP; 2 damage; Loot, Regeneration)
+5 1d6 Goblins 
+(3 HP; 1 damage; Explosive)
+6 1d6 Bats 
+(1 HP; 1 damage)
+7 - 8 There are no monsters in this room.
+9 Brown bear
+(13 HP; 4 damage)
+10 Giant Spider 
+(10 HP; 4 damage; Paralyze)
+11 3 Bandids 
+(5 HP; 2 damage; Loot)
+12 3 Giant Spiders
+(10 HP; 4 damage; Paralyze)

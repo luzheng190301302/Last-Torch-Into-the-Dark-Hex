@@ -1,0 +1,59 @@
+21
+Table : R ewa RD
+1d6 Treasure Wonders Magic Item
+1 Sinister Idol 
+(worth 3 Coins in the town)
+Potion of the Color That Came from 
+Beyond (Hair gets a random color)
+Cultist's [Armor] 
+(Discard to ignore a Trap)
+2 Health Potion  
+(Recovers all HP)
+Potion of Luck 
+(Ignores the next activated Trap)
+Scaled [Armor] 
+(+1 Damage against Snakes)
+3 Magic Scroll 
+(Random Basic Magic; Use once)
+Potion of Fury 
+(Damage +2 until the end of the fight)
+Infernal [Armor] 
+(+3 HP)
+4 Valuable jewel  
+(worth 2d6 x 10 Coins in the town)
+Potion of the Helping hand
+(Creates a new arm)
+[Weapon] of Destruction 
+(Deals +2 damage)
+5 [Roll in the "Wonders" column] Master key 
+(Open any door)
+Cosmic [Weapon] 
+(On a '1' it opens a Portal)
+6 [Roll in the "Magic Item" column] Sapphire of Magic 
+(Learn a random Spell)
+Vorpal [Weapon]  
+(Kills instantly when get '6' on the die)
+Table : boss
+1d6 Dungeon Boss
+1 From a large gap in the center of the room, comes the great Tentacle God (20 HP; 6 Damage; Regeneration).
+2 The pile of cultists' bodies ends up welding and forming the Bloody Beast (23 HP; 4 Damage; Weakness).
+3 Inside the empty room is just a small kitten. But make no mistake, this is the Meow Horror (40 HP; 2 Dmg). 
+4 There are three giant statues. Their eyes open and reveal themselves as the Three Watchers (10 HP; 3 Damage).
+5 Arising from the fires of hell, the Demon Lord (30 HP; 6 Damage; Firebreath) want to take your soul. 
+6 Covering the room with its snake-like body, the Serpent God (30 HP; 3 Damage; Poison) was waiting for you.
+Table : aRmo R
+1d6 Armor
+1 Ring (0 HP)
+2 Bracelets (2 HP)
+3 Boots (3 HP)
+4 Shoulderpads (3 HP)
+5 Helm (4 HP)
+6 Breastplate (10 HP)
+Table : w eapon
+1d6 Weapon
+1 Hacksaw (1d6-1 Dmg)
+2 Saber (1d6 Dmg) 
+3 Kukri (1d6 Dmg)
+4 Scimitar (1d6+1 Dmg)
+5 Mace (1d6+1 Dmg) 
+6 Sword (1d6+1 Dmg)

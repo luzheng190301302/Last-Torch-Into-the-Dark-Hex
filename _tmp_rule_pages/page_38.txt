@@ -1,0 +1,16 @@
+38
+Table : aDvance D c lasses  ( con T.)
+Class Cost Requirement HP Ability
+Paladin 200 Be a Knight or a Cleric. +3 Gain 3 uses of the Heal spell.
+Anti-Paladin 200 Be a Paladin +3 Gains 4 Death Spells but loses all Healing spells.
+Elementalist 300 Have a Fire and an Ice spells. +2 Gain 4 random Elemental Spells.
+Champion 300 Have cleaned 4 dungeons. +6 You don't need to spend money to recover.
+Knight 400 Be Noble. +2 Gain a Horse.
+Necromaster 400 Be Necromancer and killed a Lich. +4 Gain 4 random Death Spells.
+Assassin 400 Be a Thief and having killed a boss. +3 Deals 3 times damage on your first attack.
+Alchemist 400 Know 4 any spells. +2 Spending 50 coins makes 1 Health Potion.
+Arcane 500 Know 6 different Spells. +3 Gain 4 random Advanced Spells.
+Lich 500 Be Necromaster and having died. +6 Gain 4 random Death Spells.
+Lord 600 Having built a castle. +0 You can build a City.
+King 1000 Having built a city. +0 You can build a fortress.
+Emperor 6000 Have 1 fortress and 3 vassals. +0 Rule the world.

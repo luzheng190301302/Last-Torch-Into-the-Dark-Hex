@@ -3,18 +3,19 @@ extends Node
 ## Handles saving and loading game state to/from user://save.json
 
 const SAVE_PATH = "user://save.json"
-const SAVE_VERSION = 1
+const SAVE_VERSION = 3
 
 func has_save() -> bool:
 	return FileAccess.file_exists(SAVE_PATH)
 
 ## Save game state. hex_data keys are Vector2i; character.position is Vector2i.
-func save(hex_data: Dictionary, character: Dictionary, climate: String) -> void:
+func save(hex_data: Dictionary, character: Dictionary, climate: String, session_state: Dictionary = {}) -> void:
 	var save_dict = {
 		"version": SAVE_VERSION,
 		"climate": climate,
 		"hex_data": _serialize_hex_data(hex_data),
-		"character": _serialize_character(character)
+		"character": _serialize_character(character),
+		"session_state": _serialize_value(session_state)
 	}
 	var file = FileAccess.open(SAVE_PATH, FileAccess.WRITE)
 	if file == null:
@@ -39,11 +40,37 @@ func load_game():
 		return null
 	if data.get("version", 0) != SAVE_VERSION:
 		push_warning("SaveSystem: save version mismatch, may be incompatible")
+	var session_state = _deserialize_value(data.get("session_state", {}))
+	var climate = data.get("climate", "hot")
+	if climate == null or climate == "":
+		climate = str(session_state.get("world", {}).get("climate", "hot"))
+	var hex_data = _deserialize_hex_data(data.get("hex_data", {}))
+	if hex_data.is_empty():
+		hex_data = session_state.get("world", {}).get("hex_data", {}).duplicate(true)
+	var character = _deserialize_character(data.get("character", {}))
+	if character.is_empty():
+		character = session_state.get("character", {}).duplicate(true)
 	return {
-		"hex_data": _deserialize_hex_data(data.get("hex_data", {})),
-		"character": _deserialize_character(data.get("character", {})),
-		"climate": data.get("climate", "hot")
+		"hex_data": hex_data,
+		"character": character,
+		"climate": climate,
+		"session_state": session_state
 	}
+
+func save_session(session_state: Dictionary) -> void:
+	var world = session_state.get("world", {})
+	save(
+		world.get("hex_data", {}),
+		session_state.get("character", {}),
+		str(world.get("climate", "hot")),
+		session_state
+	)
+
+func load_session() -> Dictionary:
+	var save_data = load_game()
+	if save_data == null:
+		return {}
+	return save_data.get("session_state", {})
 
 func delete_save() -> void:
 	if has_save():
@@ -85,4 +112,55 @@ func _deserialize_character(raw: Dictionary) -> Dictionary:
 	# Ensure armor dict exists with correct structure
 	if not c.has("armor"):
 		c["armor"] = {}
+	if c.has("class"):
+		c["class"] = GameData.canonical_class_name(str(c["class"]))
+	if c.has("spells") and c["spells"] is Array:
+		for spell_entry in c["spells"]:
+			if spell_entry is Dictionary and spell_entry.has("name"):
+				spell_entry["name"] = GameData.canonical_spell_name(str(spell_entry["name"]))
 	return c
+
+func _serialize_value(value):
+	if value is Vector2i:
+		return {"__type": "Vector2i", "x": value.x, "y": value.y}
+	if value is Dictionary:
+		var entries: Array = []
+		for key in value:
+			entries.append({
+				"key": _serialize_value(key),
+				"value": _serialize_value(value[key])
+			})
+		return {"__type": "Dictionary", "entries": entries}
+	if value is Array:
+		var items: Array = []
+		for item in value:
+			items.append(_serialize_value(item))
+		return {"__type": "Array", "items": items}
+	return value
+
+func _deserialize_value(value):
+	if value is Dictionary and value.has("__type"):
+		match str(value.get("__type", "")):
+			"Vector2i":
+				return Vector2i(int(value.get("x", 0)), int(value.get("y", 0)))
+			"Dictionary":
+				var result := {}
+				for entry in value.get("entries", []):
+					result[_deserialize_value(entry.get("key", null))] = _deserialize_value(entry.get("value", null))
+				return result
+			"Array":
+				var items: Array = []
+				for item in value.get("items", []):
+					items.append(_deserialize_value(item))
+				return items
+	if value is Array:
+		var array_result: Array = []
+		for item in value:
+			array_result.append(_deserialize_value(item))
+		return array_result
+	if value is Dictionary:
+		var dict_result := {}
+		for key in value:
+			dict_result[key] = _deserialize_value(value[key])
+		return dict_result
+	return value

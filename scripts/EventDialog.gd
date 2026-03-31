@@ -1,100 +1,135 @@
 extends AcceptDialog
-## EventDialog — shows travel events, warnings, and special location prompts.
-## Reusable popup for all in-game notifications.
+## EventDialog - shared popup for events, warnings, and location results.
+
+const UIControlScaler = preload("res://scripts/core/UIControlScaler.gd")
 
 signal special_action_confirmed(action_type: String, data: Dictionary)
 
+var _body_label: RichTextLabel
+var _ui_scale: float = 1.0
+
 func _ready() -> void:
-	title = "事件"
-	ok_button_text = "确认"
+	title = "Event"
+	ok_button_text = "OK"
+	_build_custom_body()
+	set_ui_scale(GameData.get_ui_scale())
 
-# ---------------------------------------------------------------------------
-# Show methods
-# ---------------------------------------------------------------------------
+func set_ui_scale(scale: float) -> void:
+	_ui_scale = scale
+	UIControlScaler.apply_dialog_scale(self, _ui_scale, 12, 16)
+	if _body_label:
+		_body_label.add_theme_font_size_override("normal_font_size", UIControlScaler.scale_font_size(12, scale))
+		_body_label.custom_minimum_size = Vector2(360, 120) * scale
 
-## Show a travel event (monster or environmental effect).
 func show_travel_event(event_dict: Dictionary, terrain: String) -> void:
 	if event_dict == null or event_dict.is_empty():
 		return
-	title = "旅行事件！"
-	var terrain_zh = GameData.terrain_zh(terrain)
-	var text = "[%s地带]\n\n" % terrain_zh
 
-	var event_name = event_dict.get("event", "未知事件")
-	text += "遭遇：%s\n" % event_name
+	title = "Travel Event"
+	var combat_rules = GameData.get_combat_rules()
+	var text = "[%s]\n\n" % GameData.terrain_zh(terrain)
+	text += "Encounter: %s\n" % event_dict.get("event", "Unknown event")
 
 	if event_dict.has("hp"):
-		text += "HP：%d  伤害：%d\n" % [event_dict["hp"], event_dict.get("dmg", 0)]
+		text += "HP: %d   Damage: %d\n" % [event_dict["hp"], event_dict.get("dmg", 0)]
 		var traits = event_dict.get("traits", [])
 		if not traits.is_empty():
-			text += "特性：%s\n" % "、".join(traits)
-		text += "\n⚔ 战斗已开始（战斗逻辑在本版本中暂未实现）"
+			text += "Traits: %s\n" % ", ".join(traits)
+			text += "%s" % _format_trait_rules(traits)
+		text += "\nCombat Rules Summary:\n"
+		text += "- Initiative: %s\n" % ("You attack first only if you opened the door quietly." if combat_rules.get("initiative", {}).get("player_attacks_first_if", "") != "" else "Use standard initiative.")
+		text += "- Monster Attack: all living monster damage is added together.\n"
+		text += "- Spell Casting: casting a spell uses your attack turn.\n"
+		text += "- Combat system implementation is in progress."
 	elif event_dict.has("effect"):
-		text += "\n效果：%s" % event_dict["effect"]
+		text += "\nEffect: %s" % event_dict["effect"]
 
-	dialog_text = text
-	popup_centered(Vector2(360, 260))
+	_show_text(text, Vector2(560, 320))
 
-## Show a resource warning (food deficit, torch out, etc.).
 func show_warning(message: String) -> void:
-	title = "⚠ 警告"
-	dialog_text = message
-	popup_centered(Vector2(320, 160))
+	title = "Warning"
+	_show_text(message, Vector2(520, 220))
 
-## Show "nothing happened" travel result.
 func show_safe_travel(terrain: String) -> void:
-	title = "旅行顺利"
-	dialog_text = "在%s地带旅行，一路平安无事。" % GameData.terrain_zh(terrain)
-	popup_centered(Vector2(280, 140))
+	title = "Safe Travel"
+	_show_text("You travel through %s without incident." % GameData.terrain_zh(terrain), Vector2(480, 180))
 
-## Show special location trigger result (Thin Ice, Oasis, Reef, etc.).
-## Returns whether the player survived (false = death).
 func show_special_location(location: String, roll: int) -> bool:
-	title = "特殊地点事件"
+	title = "Special Location"
 	var survived = true
+	var text = ""
 
 	match location:
 		"Thin Ice":
 			if roll == 1:
-				dialog_text = "薄冰！掷骰结果：%d\n\n你踩破了冰面，跌入冰冷的冻水中……\n\n☠ 角色死亡！" % roll
+				text = "Thin Ice! Roll: %d\n\nThe ice breaks beneath you.\n\nYou die in freezing water." % roll
 				survived = false
 			else:
-				dialog_text = "薄冰！掷骰结果：%d\n\n小心翼翼地通过了薄冰区域。" % roll
+				text = "Thin Ice! Roll: %d\n\nYou cross the weak ice safely." % roll
 		"Oasis":
 			if roll <= 4:
-				dialog_text = "绿洲？掷骰结果：%d\n\n这只是海市蜃楼，什么也没有。" % roll
+				text = "Oasis? Roll: %d\n\nIt was only a mirage." % roll
 			else:
-				dialog_text = "绿洲！掷骰结果：%d\n\n你找到了真正的绿洲，恢复全部HP！" % roll
+				text = "Oasis! Roll: %d\n\nYou find real water and recover all HP." % roll
 		"Reef":
 			if roll == 1:
-				dialog_text = "暗礁！掷骰结果：%d\n\n船只搁浅，损失1份口粮。" % roll
+				text = "Reef! Roll: %d\n\nYour vessel runs aground. Lose 1 provision." % roll
 			elif roll >= 3:
-				dialog_text = "暗礁！掷骰结果：%d\n\n你发现了水下洞穴！（地牢探索暂未实现）" % roll
+				text = "Reef! Roll: %d\n\nYou discover an underwater cave." % roll
 			else:
-				dialog_text = "暗礁！掷骰结果：%d\n\n小心绕过了礁石。" % roll
+				text = "Reef! Roll: %d\n\nYou steer around the rocks safely." % roll
 		_:
-			dialog_text = "%s\n掷骰结果：%d" % [location, roll]
+			text = "%s\nRoll: %d" % [location, roll]
 
-	popup_centered(Vector2(360, 220))
+	_show_text(text, Vector2(560, 280))
 	return survived
 
-## Show portal result.
 func show_portal_result(roll: int, effect: String) -> void:
-	title = "传送门激活！"
-	dialog_text = "掷骰 3d6，结果：%d\n\n%s" % [roll, effect]
-	popup_centered(Vector2(380, 240))
+	title = "Portal Activated"
+	_show_text("3d6 roll: %d\n\n%s" % [roll, effect], Vector2(600, 300))
 
-## Show dungeon torch warning.
 func show_dungeon_torch_warning(torches_left: int) -> void:
-	title = "进入地牢"
+	title = "Enter Dungeon"
 	if torches_left <= 0:
-		dialog_text = "你没有火把了！\n\n在黑暗中探索极度危险。\n（地牢探索逻辑暂未在本版本中实现）"
+		_show_text("You have no torches left.\n\nDungeon exploration in the dark is extremely dangerous.\n(Full dungeon logic is not implemented yet.)", Vector2(560, 260))
 	else:
-		dialog_text = "进入地牢，消耗1支火把。\n剩余火把：%d\n\n（地牢探索逻辑暂未在本版本中实现）" % torches_left
-	popup_centered(Vector2(320, 200))
+		_show_text("Entering the dungeon costs 1 torch.\nTorches remaining: %d\n\n(Full dungeon logic is not implemented yet.)" % torches_left, Vector2(560, 260))
 
-## Show a generic message.
 func show_message(title_text: String, message: String) -> void:
 	title = title_text
-	dialog_text = message
-	popup_centered(Vector2(360, 220))
+	_show_text(message, Vector2(560, 280))
+
+func _build_custom_body() -> void:
+	dialog_text = ""
+	var content = VBoxContainer.new()
+	content.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	content.size_flags_vertical = Control.SIZE_EXPAND_FILL
+	add_child(content)
+
+	_body_label = RichTextLabel.new()
+	_body_label.bbcode_enabled = false
+	_body_label.fit_content = false
+	_body_label.scroll_active = true
+	_body_label.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	_body_label.size_flags_vertical = Control.SIZE_EXPAND_FILL
+	UIControlScaler.set_base_min_size(_body_label, Vector2(360, 120))
+	_body_label.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	UIControlScaler.set_base_font_size(_body_label, 12)
+	content.add_child(_body_label)
+
+func _show_text(text: String, base_size: Vector2) -> void:
+	if _body_label:
+		_body_label.text = text
+	set_ui_scale(GameData.get_ui_scale())
+	UIControlScaler.popup_center_scaled(self, base_size, GameData.get_ui_scale())
+
+func _format_trait_rules(traits: Array) -> String:
+	var lines: Array[String] = []
+	for trait_name in traits:
+		var trait_data = GameData.get_monster_trait(str(trait_name))
+		var rules_text = trait_data.get("rules_text", "")
+		if rules_text != "":
+			lines.append("- %s: %s" % [trait_name, rules_text])
+	if lines.is_empty():
+		return ""
+	return "\nTrait Rules:\n%s\n" % "\n".join(lines)

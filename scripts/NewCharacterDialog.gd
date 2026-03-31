@@ -1,242 +1,202 @@
 extends Window
-## NewCharacterDialog — character creation screen shown on new game.
+## NewCharacterDialog - character creation screen.
 
 signal character_created(character: Dictionary)
+
+const CharacterRules = preload("res://scripts/core/CharacterRules.gd")
+const UIControlScaler = preload("res://scripts/core/UIControlScaler.gd")
 
 var _name_edit: LineEdit
 var _race_option: OptionButton
 var _class_option: OptionButton
 var _race_info: Label
 var _class_info: Label
+var _resource_summary: Label
 var _races: Array = []
 var _classes: Array = []
+var _ui_scale: float = 1.0
 
 func _ready() -> void:
-	title = "创建新角色"
-	size = Vector2(480, 520)
+	title = "Create Character"
+	size = Vector2(560, 620)
 	unresizable = false
 	exclusive = true
 	_build_ui()
 	_load_options()
+	set_ui_scale(GameData.get_ui_scale())
+
+func set_ui_scale(scale: float) -> void:
+	_ui_scale = scale
+	size = Vector2(560, 620) * scale
+	UIControlScaler.apply_dialog_scale(self, _ui_scale, 12, 16)
+	UIControlScaler.apply_scale_recursive(self, _ui_scale)
 
 func _build_ui() -> void:
 	var vbox = VBoxContainer.new()
 	vbox.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT, Control.PRESET_MODE_MINSIZE, 12)
 	add_child(vbox)
 
-	# Title
-	var title_lbl = Label.new()
-	title_lbl.text = "创建你的冒险者"
-	title_lbl.add_theme_font_size_override("font_size", 20)
-	title_lbl.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
-	vbox.add_child(title_lbl)
-
+	var title_label = Label.new()
+	title_label.text = "Create Your Adventurer"
+	_set_font(title_label, 20)
+	title_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	vbox.add_child(title_label)
 	vbox.add_child(HSeparator.new())
 
-	# Name
 	var name_row = HBoxContainer.new()
 	vbox.add_child(name_row)
-	var name_lbl = Label.new()
-	name_lbl.text = "角色名："
-	name_lbl.custom_minimum_size = Vector2(80, 0)
-	name_row.add_child(name_lbl)
+	var name_label = Label.new()
+	name_label.text = "Name:"
+	UIControlScaler.set_base_min_size(name_label, Vector2(80, 0))
+	_set_font(name_label, 12)
+	name_row.add_child(name_label)
 	_name_edit = LineEdit.new()
-	_name_edit.placeholder_text = "输入角色名称"
+	_name_edit.placeholder_text = "Enter a character name"
+	_name_edit.text = "Adventurer"
 	_name_edit.size_flags_horizontal = Control.SIZE_EXPAND_FILL
-	_name_edit.text = "勇者"
+	_set_font(_name_edit, 12)
 	name_row.add_child(_name_edit)
 
 	vbox.add_child(HSeparator.new())
 
-	# Race selection
-	var race_header = HBoxContainer.new()
-	vbox.add_child(race_header)
-	var race_lbl = Label.new()
-	race_lbl.text = "种族："
-	race_lbl.custom_minimum_size = Vector2(80, 0)
-	race_header.add_child(race_lbl)
+	var race_row = HBoxContainer.new()
+	vbox.add_child(race_row)
+	var race_label = Label.new()
+	race_label.text = "Race:"
+	UIControlScaler.set_base_min_size(race_label, Vector2(80, 0))
+	_set_font(race_label, 12)
+	race_row.add_child(race_label)
 	_race_option = OptionButton.new()
 	_race_option.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	_race_option.item_selected.connect(_on_race_selected)
-	race_header.add_child(_race_option)
-	var roll_race_btn = Button.new()
-	roll_race_btn.text = "随机 (2d6)"
-	roll_race_btn.pressed.connect(_roll_race)
-	race_header.add_child(roll_race_btn)
+	_set_font(_race_option, 12)
+	race_row.add_child(_race_option)
+	race_row.add_child(_make_button("Roll (2d6)", _roll_race, Vector2(88, 28), 11))
 
 	_race_info = Label.new()
-	_race_info.text = ""
 	_race_info.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
-	_race_info.add_theme_font_size_override("font_size", 12)
 	_race_info.modulate = Color("#AAAAFF")
+	_set_font(_race_info, 12)
 	vbox.add_child(_race_info)
 
 	vbox.add_child(HSeparator.new())
 
-	# Class selection
-	var class_header = HBoxContainer.new()
-	vbox.add_child(class_header)
-	var class_lbl = Label.new()
-	class_lbl.text = "职业："
-	class_lbl.custom_minimum_size = Vector2(80, 0)
-	class_header.add_child(class_lbl)
+	var class_row = HBoxContainer.new()
+	vbox.add_child(class_row)
+	var class_label = Label.new()
+	class_label.text = "Class:"
+	UIControlScaler.set_base_min_size(class_label, Vector2(80, 0))
+	_set_font(class_label, 12)
+	class_row.add_child(class_label)
 	_class_option = OptionButton.new()
 	_class_option.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	_class_option.item_selected.connect(_on_class_selected)
-	class_header.add_child(_class_option)
-	var roll_class_btn = Button.new()
-	roll_class_btn.text = "随机 (2d6)"
-	roll_class_btn.pressed.connect(_roll_class)
-	class_header.add_child(roll_class_btn)
+	_set_font(_class_option, 12)
+	class_row.add_child(_class_option)
+	class_row.add_child(_make_button("Roll (2d6)", _roll_class, Vector2(88, 28), 11))
 
 	_class_info = Label.new()
-	_class_info.text = ""
 	_class_info.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
-	_class_info.add_theme_font_size_override("font_size", 12)
 	_class_info.modulate = Color("#AAFFAA")
+	_set_font(_class_info, 12)
 	vbox.add_child(_class_info)
 
 	vbox.add_child(HSeparator.new())
 
-	# Info summary
-	var summary = Label.new()
-	summary.text = "起始资源：10支火把 / 20份口粮 / 0金币"
-	summary.add_theme_font_size_override("font_size", 12)
-	summary.modulate = Color(0.8, 0.8, 0.8)
-	vbox.add_child(summary)
+	_resource_summary = Label.new()
+	_resource_summary.modulate = Color(0.82, 0.82, 0.82)
+	_resource_summary.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	_set_font(_resource_summary, 12)
+	vbox.add_child(_resource_summary)
 
-	# Spacer
 	var spacer = Control.new()
 	spacer.size_flags_vertical = Control.SIZE_EXPAND_FILL
 	vbox.add_child(spacer)
 
-	# Confirm button
-	var confirm_btn = Button.new()
-	confirm_btn.text = "开始冒险！"
-	confirm_btn.add_theme_font_size_override("font_size", 16)
-	confirm_btn.custom_minimum_size = Vector2(0, 40)
-	confirm_btn.pressed.connect(_on_confirm)
-	vbox.add_child(confirm_btn)
+	vbox.add_child(_make_button("Begin Adventure", _on_confirm, Vector2(0, 40), 15))
 
 func _load_options() -> void:
 	_races = GameData.get_races()
 	_classes = GameData.get_classes()
 
 	for race in _races:
-		var zh = GameData.race_zh(race["name"])
-		_race_option.add_item("%s (HP %d)" % [zh, race["hp"]])
+		_race_option.add_item("%s (HP %d)" % [race["name"], race["hp"]])
 
-	for cls in _classes:
-		var zh = GameData.class_zh(cls["name"])
-		_class_option.add_item("%s (+%d HP)" % [zh, cls["hp_bonus"]])
+	for char_class in _classes:
+		_class_option.add_item("%s (+%d HP)" % [char_class["name"], char_class["hp_bonus"]])
 
-	# Default to Human (index 4 in races, roll 6 = index 4)
-	var human_idx = 4  # Human is index 4 (roll 6 in 0-based)
+	var human_idx = _find_definition_index_by_name(_races, "Human")
 	_race_option.select(human_idx)
 	_on_race_selected(human_idx)
 
-	# Default to Guard (index 5 in classes, roll 7 = index 5)
-	var guard_idx = 5
+	var guard_idx = _find_definition_index_by_name(_classes, "Guard")
 	_class_option.select(guard_idx)
 	_on_class_selected(guard_idx)
+	_update_resource_summary()
 
 func _on_race_selected(idx: int) -> void:
 	if idx < 0 or idx >= _races.size():
 		return
 	var race = _races[idx]
-	var zh = GameData.race_zh(race["name"])
-	_race_info.text = "HP：%d  能力：%s" % [race["hp"], race["ability"]]
+	_race_info.text = "HP: %d   Ability: %s" % [race["hp"], race["ability"]]
 
 func _on_class_selected(idx: int) -> void:
 	if idx < 0 or idx >= _classes.size():
 		return
-	var cls = _classes[idx]
-	_class_info.text = "HP加成：+%d  初始武器：%s\n能力：%s" % [
-		cls["hp_bonus"], cls.get("starting_weapon", "—"), cls["ability"]
+	var char_class = _classes[idx]
+	_class_info.text = "HP Bonus: +%d   Starting Weapon: %s\nAbility: %s" % [
+		char_class["hp_bonus"],
+		_format_starting_weapon(char_class.get("starting_weapon", {})),
+		char_class["ability"]
 	]
 
 func _roll_race() -> void:
-	var idx = GameData.roll_2d6_index()
-	idx = clampi(idx, 0, _races.size() - 1)
+	var idx = clampi(GameData.roll_2d6_index(), 0, _races.size() - 1)
 	_race_option.select(idx)
 	_on_race_selected(idx)
 
 func _roll_class() -> void:
-	var idx = GameData.roll_2d6_index()
-	idx = clampi(idx, 0, _classes.size() - 1)
+	var idx = clampi(GameData.roll_2d6_index(), 0, _classes.size() - 1)
 	_class_option.select(idx)
 	_on_class_selected(idx)
 
 func _on_confirm() -> void:
 	var race_idx = _race_option.get_selected_id()
 	var class_idx = _class_option.get_selected_id()
-
 	if race_idx < 0 or class_idx < 0:
 		return
 
 	var race_data = _races[race_idx]
 	var class_data = _classes[class_idx]
-
-	var hp_max = race_data["hp"] + class_data["hp_bonus"]
-
-	# Build starting spells based on race/class abilities
-	var spells = _build_starting_spells(race_data["name"], class_data["name"])
-
-	# Build starting armor
-	var armor = {}
-	for piece in GameData.get_armor_pieces():
-		armor[piece["name"]] = piece["hp"]
-
-	var character = {
-		"name": _name_edit.text.strip_edges() if _name_edit.text.strip_edges() != "" else "勇者",
-		"race": race_data["name"],
-		"class": class_data["name"],
-		"hp": hp_max,
-		"hp_max": hp_max,
-		"torches": 10,
-		"coins": 0,
-		"provisions": 20,
-		"has_boat": false,
-		"position": Vector2i.ZERO,
-		"inventory": [class_data.get("starting_weapon", "短剑")],
-		"spells": spells,
-		"armor": armor
-	}
+	var character = CharacterRules.create_character(_name_edit.text, race_data, class_data)
 
 	character_created.emit(character)
 	hide()
 
-func _build_starting_spells(race: String, char_class: String) -> Array:
-	var spells = []
-	var spell_count = 0
+func _format_starting_weapon(weapon_data) -> String:
+	return CharacterRules.format_weapon_text(weapon_data)
 
-	# Race-based spells
-	match race:
-		"Pixie":        spell_count = 5
-		"Gnome":        spell_count = 3
-		"Elf":          spell_count = 1
-		"Dragonkin":
-			spells.append({"name": "火球", "uses_left": 3})
-		"Lightbugster":
-			spells.append({"name": "光明", "uses_left": 3})
+func _update_resource_summary() -> void:
+	var resources = GameData.get_starting_resources()
+	_resource_summary.text = "Starting resources: %d torches / %d provisions / %d coins" % [
+		resources.get("torches", 10),
+		resources.get("provisions", 20),
+		resources.get("coins", 0)
+	]
 
-	# Class-based spells
-	match char_class:
-		"Noble":        spell_count = max(spell_count, 1)
-		"Schoolar":     spell_count = max(spell_count, 3)
+func _make_button(text: String, callback: Callable, min_size: Vector2, base_font_size: int) -> Button:
+	var button = Button.new()
+	button.text = text
+	UIControlScaler.set_base_min_size(button, min_size)
+	_set_font(button, base_font_size)
+	button.pressed.connect(callback)
+	return button
 
-	# Roll random spells
-	var all_spells = GameData.get_basic_spells()
-	if spell_count > 0 and not all_spells.is_empty():
-		for i in spell_count:
-			var spell = all_spells[randi() % all_spells.size()]
-			var found = false
-			for s in spells:
-				if s["name"] == spell["name"]:
-					s["uses_left"] += 1
-					found = true
-					break
-			if not found:
-				spells.append({"name": spell["name"], "uses_left": 1})
+func _set_font(control: Control, size_value: int) -> void:
+	UIControlScaler.set_base_font_size(control, size_value)
 
-	return spells
+func _find_definition_index_by_name(definitions: Array, target_name: String) -> int:
+	for i in range(definitions.size()):
+		if str(definitions[i].get("name", "")) == target_name:
+			return i
+	return 0

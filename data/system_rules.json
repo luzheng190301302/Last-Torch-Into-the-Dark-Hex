@@ -1,0 +1,322 @@
+{
+  "_source": "NoteQuest Expanded World (English), Tiago Junges, Coisinha Verde, 2020",
+  "_scope": "Character creation, combat, dungeon procedures, spells, and hirelings standardized for implementation.",
+  "character_creation": {
+    "starting_resources": {
+      "torches": 10,
+      "coins": 3,
+      "provisions": 20,
+      "max_torches": 10,
+      "max_items_in_backpack": 10,
+      "max_provisions": 20
+    },
+    "load_limits": {
+      "backpack_items": 10,
+      "torches": 10
+    },
+    "races": [
+      { "roll": 2, "name": "Slimemen", "hp": 14, "ability": "If you engulf the body of an enemy, you regain all HP.", "tags": ["corpse_consume", "full_heal"] },
+      { "roll": 3, "name": "Lightbugster", "hp": 16, "ability": "You start with 3 uses of the Light spell.", "starting_spell_uses": [{ "name": "Light", "uses": 3 }] },
+      { "roll": 4, "name": "Pixie", "hp": 12, "ability": "You start the game with 3 random Basic Spells.", "starting_random_basic_spells": 3 },
+      { "roll": 5, "name": "Gnome", "hp": 14, "ability": "You start the game with 2 random Basic Spells.", "starting_random_basic_spells": 2 },
+      { "roll": 6, "name": "Elf", "hp": 16, "ability": "You start the game with 1 random Basic Spell.", "starting_random_basic_spells": 1 },
+      { "roll": 7, "name": "Human", "hp": 20, "ability": "None." },
+      { "roll": 8, "name": "Dwarf", "hp": 18, "ability": "When you roll to Find Secret Passages, roll two dice and discard the lowest.", "tags": ["secret_passage_advantage_low"] },
+      { "roll": 9, "name": "Halfling", "hp": 14, "ability": "When you roll to Move Silently, roll two dice and discard the lowest. (except in the Boss!).", "tags": ["move_silently_advantage_low_except_boss"] },
+      { "roll": 10, "name": "Cat-Person", "hp": 19, "ability": "You can sell equipment in the town for twice the price.", "tags": ["sell_equipment_double_price"] },
+      { "roll": 11, "name": "Rinoceroid", "hp": 22, "ability": "You can attack with your horn (Damage 1d6).", "natural_weapon": { "name": "Horn", "damage": "1d6", "hands": 0 } },
+      { "roll": 12, "name": "Dragonkin", "hp": 24, "ability": "You start with 2 uses of the Fireball spell.", "starting_spell_uses": [{ "name": "Fireball", "uses": 2 }] }
+    ],
+    "classes": [
+      { "roll": 2, "name": "Hobo", "hp_bonus": 6, "ability": "None.", "starting_weapon": { "name": "Wood Stick", "damage": "1d6-1", "hands": 1 } },
+      { "roll": 3, "name": "Grave Digger", "hp_bonus": 4, "ability": "Deal +2 damage to Undead.", "tags": ["damage_bonus_vs_undead"], "starting_weapon": { "name": "Shovel", "damage": "1d6-1", "hands": 1 } },
+      { "roll": 4, "name": "Noble", "hp_bonus": 0, "ability": "You start the game with 1 random Basic Spell.", "starting_random_basic_spells": 1, "starting_weapon": { "name": "Rapier", "damage": "1d6+1", "hands": 1 } },
+      { "roll": 5, "name": "Scholar", "hp_bonus": 2, "ability": "You start the game with 2 random Basic Spells.", "starting_random_basic_spells": 2, "starting_weapon": { "name": "Dagger", "damage": "1d6-1", "hands": 1 } },
+      { "roll": 6, "name": "Blacksmith", "hp_bonus": 4, "ability": "You can repair an armor by spending 1 Torch.", "tags": ["repair_armor_with_torch"], "starting_weapon": { "name": "Hammer", "damage": "1d6", "hands": 1 } },
+      { "roll": 7, "name": "Guard", "hp_bonus": 4, "ability": "None.", "starting_weapon": { "name": "Short Sword", "damage": "1d6", "hands": 1 } },
+      { "roll": 8, "name": "Cook", "hp_bonus": 2, "ability": "Gain 1 coin for every monster killed (except Undead).", "tags": ["coin_on_kill_except_undead"], "starting_weapon": { "name": "Cleaver", "damage": "1d6", "hands": 1 } },
+      { "roll": 9, "name": "Locksmith", "hp_bonus": 4, "ability": "You can open any door without consuming torches.", "tags": ["open_lock_without_torch"], "starting_weapon": { "name": "Dagger", "damage": "1d6-1", "hands": 1 } },
+      { "roll": 10, "name": "Lumberjack", "hp_bonus": 4, "ability": "When destroying doors, roll the dice. On a 6 you get 1 torch.", "tags": ["break_door_gain_torch_on_6"], "starting_weapon": { "name": "Lumberjack Axe", "damage": "1d6", "hands": 1 } },
+      { "roll": 11, "name": "Miner", "hp_bonus": 4, "ability": "If you run out of torches, you can leave the dungeon.", "tags": ["can_leave_dungeon_without_torches"], "starting_weapon": { "name": "Pickaxe", "damage": "1d6-1", "hands": 1 } },
+      { "roll": 12, "name": "Gladiator", "hp_bonus": 6, "ability": "None.", "starting_weapon": { "name": "Short Sword", "damage": "1d6", "hands": 1 } }
+    ],
+    "armor_pieces": [
+      { "name": "Ring", "hp": 0 },
+      { "name": "Bracelets", "hp": 2 },
+      { "name": "Boots", "hp": 3 },
+      { "name": "Shoulderpads", "hp": 3 },
+      { "name": "Helmet", "hp": 4 },
+      { "name": "Breastplate", "hp": 10 }
+    ]
+  },
+  "combat": {
+    "initiative": {
+      "player_attacks_first_if": "door_opened_without_making_a_sound",
+      "player_loses_initiative_if": ["door_broken", "trap_activated"],
+      "round_flow": ["initiative_side_attacks", "other_side_attacks", "repeat_until_one_side_defeated"]
+    },
+    "player_attack": {
+      "damage_source": "equipped_weapon_or_natural_weapon",
+      "targeting": "choose_one_enemy",
+      "steps": ["roll_weapon_damage", "apply_modifiers", "apply_monster_defenses", "reduce_target_hp"]
+    },
+    "monster_attack": {
+      "damage_source": "sum_of_all_alive_monster_damage",
+      "default_absorption_order": "player_choice_between_hp_and_armor",
+      "steps": ["sum_monster_damage", "apply_monster_attack_modifiers", "assign_damage_to_hp_or_armor"]
+    },
+    "spell_rule": {
+      "combat_turn_cost": "casting_a_spell_consumes_your_attack_turn",
+      "refresh_rule": "spent_spells_refresh_when_you_recover_in_a_city"
+    },
+    "death_rule": {
+      "when_hp_reaches_zero": "character_dies",
+      "death_result": "all_equipment_remains_on_the_floor_of_that_room"
+    },
+    "hand_rules": {
+      "torch_occupies_hands": 1,
+      "two_handed_weapons_blocked_without_alt_light": true,
+      "alternative_light_examples": ["hireling_holding_torch", "lamp", "light_spell"],
+      "missing_arm_counts_as_unavailable_hand": true
+    }
+  },
+  "monster_traits": {
+    "Stoneskin": {
+      "trigger": "when_taking_damage",
+      "effect_type": "ignore_damage_if_at_most",
+      "threshold": 3,
+      "rules_text": "This monster ignores any damage taken that is 3 or less."
+    },
+    "Loot": {
+      "trigger": "after_fight_if_monster_was_present",
+      "effect_type": "loot_roll",
+      "roll": "1d6",
+      "results": {
+        "6": { "type": "reputation", "amount": 1 },
+        "5": { "type": "key", "amount": 1 },
+        "1-4": { "type": "coin", "amount": 1 }
+      },
+      "rules_text": "After the fight, roll 1d6. On a 6 you gain 1 Reputation. On a 5 you found 1 Key. On 4 or less you found 1 coin."
+    },
+    "Explosive": {
+      "trigger": "when_monster_damage_roll_is_1",
+      "effect_type": "self_destruct",
+      "damage_formula": "current_hp",
+      "rules_text": "When you get a 1 on the damage roll, this monster will destroy itself and deals damage equal to its current HP."
+    },
+    "Firebreath": {
+      "trigger": "when_monster_damage_roll_is_1",
+      "effect_type": "buff_next_attack",
+      "bonus_damage": 10,
+      "rules_text": "When you get a 1 on the damage roll, its next attack will deal +10 damage."
+    },
+    "Horde": {
+      "trigger": "when_monster_damage_roll_is_1",
+      "effect_type": "summon_monster",
+      "monster": { "name": "Orc", "hp": 6, "damage": 3, "traits": ["Loot"] },
+      "rules_text": "When you get a 1 on the damage roll, an Orc (6 HP; Damage 3) enters the room."
+    },
+    "Intangible": {
+      "trigger": "when_taking_damage",
+      "effect_type": "ignore_even_damage",
+      "rules_text": "Takes no damage if the damage is an even number."
+    },
+    "Sorcery": {
+      "trigger": "when_monster_damage_roll_is_1",
+      "effect_type": "buff_next_attack_by_1d6",
+      "rules_text": "When you get a 1 on the damage roll, this monster will cast a spell. Roll 1 die and add up the final damage value of the monster's next attack."
+    },
+    "Deathtouch": {
+      "trigger": "when_monster_damage_roll_is_1",
+      "effect_type": "next_attack_kills_player",
+      "rules_text": "When you get a 1 on the damage roll, this monster's next attack will kill you."
+    },
+    "Undead": {
+      "trigger": "after_monster_defeated",
+      "effect_type": "revive_on_1",
+      "roll": "1d6",
+      "revive_on": 1,
+      "revive_hp": 1,
+      "rules_text": "After this monster is defeated, roll a dice. If it's a 1, this monster comes back to life with 1 HP."
+    },
+    "Necromancy": {
+      "trigger": "when_monster_damage_roll_is_1",
+      "effect_type": "summon_monster",
+      "monster": { "name": "Skeleton", "hp": 4, "damage": 1, "traits": ["Undead"] },
+      "rules_text": "When you get a 1 on the damage roll, a Skeleton (4 HP; Damage 1; Undead) appears."
+    },
+    "Weakness": {
+      "trigger": "when_monster_damage_roll_is_6",
+      "effect_type": "double_damage_taken",
+      "rules_text": "When you get a 6 on the damage roll, this monster takes twice as much damage."
+    },
+    "Regeneration": {
+      "trigger": "when_monster_damage_roll_is_1",
+      "effect_type": "heal_self",
+      "amount": 6,
+      "rules_text": "When you get a 1 on the damage roll, this monster recovers 6 HP."
+    },
+    "Paralyze": {
+      "trigger": "when_monster_damage_roll_is_1",
+      "effect_type": "next_attack_paralyzes",
+      "duration_roll": "1d6",
+      "rules_text": "When you get a 1 on the damage roll, the next attack paralyzes for 1d6 turns."
+    },
+    "Poison": {
+      "trigger": "on_damage_resolution",
+      "effect_type": "ignore_armor_and_absorption",
+      "rules_text": "All damage from this creature cannot be absorbed by armor or other means."
+    }
+  },
+  "spell_tables": {
+    "basic": {
+      "roll": "1d6",
+      "entries": [
+        { "roll": 1, "name": "Heal", "timing": ["combat", "non_combat"], "effects": [{ "type": "heal_self", "amount": 5 }], "rules_text": "Heals 5 HP." },
+        { "roll": 2, "name": "Light", "timing": ["non_combat", "combat"], "effects": [{ "type": "create_light_source", "torch_value": 1, "uses_hand": false }], "rules_text": "Creates a globe of light that is worth a torch (but does not use a hand)." },
+        { "roll": 3, "name": "Teleport", "timing": ["combat", "non_combat"], "effects": [{ "type": "teleport_to_empty_room" }, { "type": "escape_combat" }], "rules_text": "You teleport to any empty room. You can use it to escape from combat." },
+        { "roll": 4, "name": "Cold Ray", "timing": ["combat"], "effects": [{ "type": "damage_single", "amount": 4 }, { "type": "skip_target_next_attack", "turns": 1 }], "rules_text": "Deals 4 damage to one monster and it cannot attack next turn." },
+        { "roll": 5, "name": "Lightning", "timing": ["combat"], "effects": [{ "type": "damage_single", "amount": 6 }], "rules_text": "Deals 6 damage to one monster." },
+        { "roll": 6, "name": "Fireball", "timing": ["combat"], "effects": [{ "type": "damage_all_enemies", "amount": 5 }], "rules_text": "Deals 5 damage to all monsters in the same room." }
+      ]
+    },
+    "nature": {
+      "roll": "1d6",
+      "entries": [
+        { "roll": 1, "name": "Natural Cure", "timing": ["combat", "non_combat"], "effects": [{ "type": "heal_self", "amount": 12 }], "rules_text": "Recovers 12 HP." },
+        { "roll": 2, "name": "Vimes", "timing": ["combat"], "effects": [{ "type": "skip_target_attacks", "duration_roll": "1d6" }], "rules_text": "Leaves a monster without attacking for 1d6 turns." },
+        { "roll": 3, "name": "Camouflage", "timing": ["world"], "effects": [{ "type": "ignore_generated_event", "terrains": ["forest", "swamp"] }], "rules_text": "Can ignore an Event generated in a forest or swamp territory." },
+        { "roll": 4, "name": "Create Food", "timing": ["non_combat", "world"], "refresh_in_city": false, "restore_eligible": false, "effects": [{ "type": "gain_provisions", "amount": 4 }], "rules_text": "Creates 4 Provisions." },
+        { "roll": 5, "name": "Summon Wolf", "timing": ["combat"], "effects": [{ "type": "summon_ally", "ally": { "name": "Wolf", "hp": 4, "damage": 2 }, "duration": "end_of_fight" }], "rules_text": "Summons a Wolf (4 HP; Damage 2) to help you until the end of the fight." },
+        { "roll": 6, "name": "Insect Rain", "timing": ["combat"], "effects": [{ "type": "damage_all_enemies", "amount": 7 }], "rules_text": "Attack that deals 7 damage to all opponents." }
+      ]
+    },
+    "death": {
+      "roll": "1d6",
+      "entries": [
+        { "roll": 1, "name": "Ethereal Body", "timing": ["combat"], "effects": [{ "type": "reduce_incoming_damage", "amount": 1, "duration": "end_of_fight" }], "rules_text": "Until the end of the fight, all damage you take will be reduced by 1 point." },
+        { "roll": 2, "name": "Absorb Soul", "timing": ["combat"], "effects": [{ "type": "post_fight_heal_per_kill", "amount": 3 }], "rules_text": "After a fight, recover 3 HP for each monster killed." },
+        { "roll": 3, "name": "Banish the Dead", "timing": ["combat", "non_combat"], "effects": [{ "type": "destroy_trait_targets", "trait": "Undead" }], "rules_text": "Destroy any Undead that are in the same area as you." },
+        { "roll": 4, "name": "Fire of the Dead", "timing": ["combat"], "effects": [{ "type": "post_fight_torches_per_kill", "amount": 1 }], "rules_text": "After a fight, you get 1 torch for every monster you killed." },
+        { "roll": 5, "name": "Summon Skeleton", "timing": ["combat", "non_combat"], "refresh_in_city": false, "restore_eligible": false, "effects": [{ "type": "summon_ally", "ally": { "name": "Skeleton", "hp": 4, "damage": 1, "traits": ["Undead"] }, "duration": "until_exit_dungeon" }], "rules_text": "Summons a Skeleton (4 HP; Damage 1; Undead) that will stay until you exit the dungeon." },
+        { "roll": 6, "name": "Awakening", "timing": ["combat"], "effects": [{ "type": "summon_multiple_allies", "count_roll": "1d6", "ally": { "name": "Skeleton", "hp": 4, "damage": 1, "traits": ["Undead"] }, "duration": "end_of_combat" }], "rules_text": "Summons 1d6 Skeletons (4 HP; Damage 1; Undead) to aid you until the end of combat." }
+      ]
+    },
+    "elemental": {
+      "roll": "1d6",
+      "entries": [
+        { "roll": 1, "name": "Summon Elemental", "timing": ["combat"], "effects": [{ "type": "summon_ally", "ally": { "name": "Elemental", "hp": 3, "damage": 2 }, "duration": "end_of_fight" }], "rules_text": "Summons an Elemental (3 HP; Damage 2) to aid you until the end of the fight." },
+        { "roll": 2, "name": "Stone Armor", "timing": ["combat", "non_combat"], "refresh_in_city": false, "restore_eligible": false, "effects": [{ "type": "create_temporary_armor", "hp": 4, "duration": "until_leave_dungeon" }], "rules_text": "Creates a piece of armor with 4 HP. It destroys itself after you leave the dungeon." },
+        { "roll": 3, "name": "Cold Ray", "timing": ["combat"], "effects": [{ "type": "damage_single", "amount": 4 }, { "type": "skip_target_next_attack", "turns": 1 }], "rules_text": "Deals 4 damage to one monster and it cannot attack next turn." },
+        { "roll": 4, "name": "Lightning", "timing": ["combat"], "effects": [{ "type": "damage_single", "amount": 6 }], "rules_text": "Deals 6 damage to one monster." },
+        { "roll": 5, "name": "Fireball", "timing": ["combat"], "effects": [{ "type": "damage_all_enemies", "amount": 5 }], "rules_text": "Deals 5 damage to all monsters in the same room." },
+        { "roll": 6, "name": "Collapse", "timing": ["non_combat"], "effects": [{ "type": "destroy_room_and_contents" }], "rules_text": "A dungeon room is completely destroyed with everything inside." }
+      ]
+    },
+    "advanced": {
+      "roll": "2d6",
+      "entries": [
+        { "roll": 2, "name": "Insect Rain", "timing": ["combat"], "effects": [{ "type": "damage_all_enemies", "amount": 7 }], "rules_text": "Attack that deals 7 damage to all opponents." },
+        { "roll": 3, "name": "Open Portal", "timing": ["world", "non_combat"], "effects": [{ "type": "open_temporary_portal", "destination": "unknown" }], "rules_text": "You can open a temporary Portal. You don't know where it's going." },
+        { "roll": 4, "name": "Create Food", "timing": ["world", "non_combat"], "refresh_in_city": false, "restore_eligible": false, "effects": [{ "type": "gain_provisions", "amount": 4 }], "rules_text": "Creates 4 Provisions." },
+        { "roll": 5, "name": "Paralyze", "timing": ["combat"], "effects": [{ "type": "skip_all_enemy_attacks", "turns": 2 }], "rules_text": "Leave all monsters in a room without attacking for 2 turns." },
+        { "roll": 6, "name": "Fly", "timing": ["world"], "effects": [{ "type": "move_without_provision_cost_but_still_trigger_events" }], "rules_text": "Can move through any land without spending any Provision and activate Event." },
+        { "roll": 7, "name": "Reload Mana", "timing": ["combat", "non_combat"], "refresh_in_city": false, "restore_eligible": false, "effects": [{ "type": "restore_spell_use", "amount": 1, "target": "another_spell" }], "rules_text": "Recovers 1 use of another spell." },
+        { "roll": 8, "name": "Magic Shield", "timing": ["combat"], "effects": [{ "type": "create_stackable_damage_shield", "amount": 4 }], "rules_text": "Once created, it can absorb 4 damage points. Can cast more than one." },
+        { "roll": 9, "name": "Stone Armor", "timing": ["combat", "non_combat"], "refresh_in_city": false, "restore_eligible": false, "effects": [{ "type": "create_temporary_armor", "hp": 4, "duration": "until_leave_dungeon" }], "rules_text": "Creates a piece of armor with 4 HP. It destroys itself after you leave the dungeon." },
+        { "roll": 10, "name": "Magic Blast", "timing": ["combat"], "effects": [{ "type": "damage_single", "amount": 12 }], "rules_text": "Attack that deals 12 damage." },
+        { "roll": 11, "name": "Summon Elemental", "timing": ["combat"], "effects": [{ "type": "summon_ally", "ally": { "name": "Elemental", "hp": 3, "damage": 2 }, "duration": "end_of_fight" }], "rules_text": "Summons an Elemental (3 HP; Damage 2) to aid you until the end of the fight." },
+        { "roll": 12, "name": "Ethereal Body", "timing": ["combat"], "effects": [{ "type": "reduce_incoming_damage", "amount": 1, "duration": "end_of_fight" }], "rules_text": "Until the end of the fight, all damage you take will be reduced by 1 point." }
+      ]
+    }
+  },
+  "dungeon_rules": {
+    "darkness": {
+      "rule": "If at any time you are in the middle of the dungeon without a torch, the darkness devours you.",
+      "result": "character_dies",
+      "exception_tags": ["can_leave_dungeon_without_torches"]
+    },
+    "entry_cost": {
+      "torches": 1
+    },
+    "actions": [
+      { "name": "Open Lock", "cost": { "torches": 1 }, "effect": "Unlock a locked door." },
+      { "name": "Breaking the Door", "cost": {}, "effect": "Open a locked door without time cost. Monsters in that segment attack first and the door cannot be closed again.", "tags": ["monsters_attack_first", "door_becomes_broken"] },
+      { "name": "Move Silently", "cost": { "torches": 1 }, "effect": "Roll 1d6 for each monster in the room. If any die shows 1, monsters see you and attack first. If successful, you can pass unnoticed, secure valuable proof of victory, and open doors.", "blocked_in_boss_room": true },
+      { "name": "Disarm Traps", "cost": { "torches": 1 }, "effect": "Prevent any trap inside this room from taking effect." },
+      { "name": "Find Secret Passage", "cost": { "torches": 1 }, "effect": "If the segment may have a secret passage, roll on the Secret Passage table." },
+      { "name": "Open a Chest", "cost": {}, "effect": "Roll two dice. Highest die is coins, lowest die is reputation. Double ones means the chest was empty and activated a trap." }
+    ],
+    "broken_doors": {
+      "rule": "Whenever you have a broken door in a segment, monsters can communicate between segments. If monsters in one connected segment are alerted, monsters in the other are also alerted and attack the adventurer."
+    },
+    "keys": {
+      "rule": "A key opens any door in the current dungeon. Keys from one dungeon do not open doors in another. The Master Key opens any door in any dungeon."
+    },
+    "returning_to_dungeon": {
+      "empty_rooms": "roll_on_monster_table_again_for_each_empty_room_entered",
+      "rooms_with_monsters": "existing_monsters_recover_all_hp"
+    }
+  },
+  "city_rules": {
+    "rest": {
+      "cost_coins": 1,
+      "effects": ["recover_all_hp", "refresh_all_spells"]
+    },
+    "fix_armor": {
+      "cost_coins": 1,
+      "effects": ["restore_one_armor_piece_to_full_hp"]
+    },
+    "buy_torch": {
+      "cost_coins": 1,
+      "effects": ["gain_1_torch"],
+      "cap": 10
+    },
+    "sell_items": {
+      "normal_item_coin_value": 1,
+      "magic_item_coin_roll": "1d6-1"
+    }
+  },
+  "hirelings": {
+    "common_rules": {
+      "hire_scope": "one_city_or_fortress",
+      "duration": "one_dungeon_run",
+      "require_provisions": true,
+      "carry_limits": {
+        "provisions": 20,
+        "torches": 10
+      },
+      "equipment_rule": "You can give equipment and weapons to a hireling, but they will not give them back."
+    },
+    "tables": {
+      "Human City or Fortress": [
+        { "name": "Torchbearer", "cost": 10, "hp": 10, "service": "None and doesn't know how to fight.", "equipment": "None" },
+        { "name": "Mercenary", "cost": 30, "hp": 14, "service": "None.", "equipment": "Club (1d6-2 damage)" }
+      ],
+      "Human Fortress": [
+        { "name": "Jester", "cost": 30, "hp": 17, "service": "Can clown.", "equipment": "None" },
+        { "name": "Burglar", "cost": 40, "hp": 14, "service": "Open locks without wasting torches.", "equipment": "Dagger (1d6-1 damage)" },
+        { "name": "Bodyguard", "cost": 60, "hp": 16, "service": "None.", "equipment": "Shortsword (1d6 damage)" },
+        { "name": "Minstrel", "cost": 60, "hp": 16, "service": "Can play music in combat (+2 damage).", "equipment": "Mandolin (Two-handed)" },
+        { "name": "Rent Wizard", "cost": 80, "hp": 14, "service": "Can cast 4 random Basic Spells.", "equipment": "Staff (1d6-1 damage)" },
+        { "name": "War Veteran", "cost": 100, "hp": 20, "service": "None.", "equipment": "Longsword (1d6+1 damage)" }
+      ],
+      "Elven City": [
+        { "name": "Elf Ranger", "cost": 30, "hp": 11, "service": "Ignores Travel Events.", "equipment": "Saber (1d6 damage)" },
+        { "name": "Elf Soldier", "cost": 60, "hp": 13, "service": "Can cast 3 random Basic Spells.", "equipment": "Staff (1d6-2 damage)" }
+      ],
+      "Dwarf City or Fortress": [
+        { "name": "Dwarf Miner", "cost": 40, "hp": 15, "service": "To Find Secret Passages, roll two dice.", "equipment": "Pickaxe (1d6-1 damage)" },
+        { "name": "Dwarf Soldier", "cost": 50, "hp": 16, "service": "Deals +1 damage against Orcs and Goblins.", "equipment": "Axe (1d6+1 damage)" }
+      ],
+      "Gnome City": [
+        { "name": "Gnome Helper", "cost": 30, "hp": 7, "service": "Can cast 4 random Basic Spells.", "equipment": "None" }
+      ],
+      "Orc or Goblin City or Fortress": [
+        { "name": "Goblin Helper", "cost": 10, "hp": 1, "service": "It can explode at any time, dealing 5 damage.", "equipment": "None" },
+        { "name": "Orc Soldier", "cost": 50, "hp": 17, "service": "None.", "equipment": "Gladio (1d6 damage)" },
+        { "name": "Cargo Ogre", "cost": 80, "hp": 40, "service": "Can carry 40 items (return it to you at the end).", "equipment": "Can't use anything" }
+      ]
+    }
+  }
+}

@@ -1,0 +1,58 @@
+59
+Table : R ewa RD
+1d6 Treasure Wonders Magic Item
+1 Health Potion  
+(Recovers all HP)
+Luck Potion 
+(Ignore the next activated Trap)
+[Armor] of Strength 
+(+1 Damage)
+2 Health Potion  
+(Recovers all HP)
+Fury Potion 
+(+2 damage until end of combat)
+[Armor] of the infernal devil 
+(+3 HP)
+3 Magic Scroll 
+(Random Basic Magic; Use once)
+Purification Potion 
+(remove a Cursed item)
+[Weapon] of Destruction 
+(+2 Damage)
+4 Lost jewel  
+(worth 2d6 Coins in the town)
+Sapphire of Magic 
+(Learn a Random Basic Spell)
+Cosmic [Weapon] 
+(If it drops 1, it opens a Portal)
+5 [Roll in the "Wonders" 
+column]
+Durability Ruby 
+(Attach to an armor for +2 HP)
+[Weapon] of the Last Sigh
+(+4 damage if you have 1 HP)
+6 [Roll in the "Magic Item" 
+column]
+Enchantment Ruby 
+(Attach to Armor for +1 Damage)
+Vorpal [Weapon]  
+(Kills instantly when get '6' on the die)
+Special Rules
+This dungeon does not have an Final Room or Dungeon Boss. 
+Tunnels: The Tunnels work like corridors but you can't see the rest of it. Each tunnel segment 
+continues the previous. 
+There are two types of Tunnels (narrow and wide) and must be treated differently (according to 
+each column of Segment). In a Wide Tunnel you must roll to add Monster but not Content. Narrow 
+Tunnels have nothing.
+Organ: Organ is the name for a place where there is more room to the sides and up. It works like 
+Rooms in the basic dungeons. You will need to roll to add Monster as well as Content.
+Backflow: For every 4 torches spent, roll on the table below.
+Table : backflow
+1d6 Backflow
+1 The walls close quickly (8 damage).
+2 Acid squirts from the pores of the walls corrodes a piece of armor you're wearing (your choice).
+3 A creature looking like a white amoeba carrying a halberd appears out of nowhere!
+White Globule (10 HP; Damage 3; Regeneration).
+If defeated you found a Chest.4
+5 Everything moves but nothing happens.
+6 A Portal appears on one of the walls of the organ wherever you are.

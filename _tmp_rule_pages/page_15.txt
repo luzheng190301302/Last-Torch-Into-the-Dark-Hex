@@ -1,0 +1,59 @@
+15
+Table : R ewa RD
+1d6 Treasure Wonders Magic Item
+1 Religious Object  
+(worth 3 Coins in the town)
+Garlic necklace
+(+1 against Vampire and Ghoul)
+[Armor] of the Dead 
+(It always stinks)
+2 Health Potion  
+(Recovers all HP)
+Potion of Luck 
+(Ignores the next activated Trap)
+[Armor] of the Spider Queen 
+(ignores the effect Paralyze)
+3 Magic Scroll 
+(Random Basic Magic; Use once)
+Potion of Fury 
+(Damage +2 until the end of the fight)
+Count's [Armor] 
+(+2 HP)
+4 Valuable jewel  
+(worth 2d6 x 10 Coins in the town)
+Salamander Potion 
+(Recovers lost arm)
+[Weapon] of Destruction 
+(Deals +2 damage)
+5 [Roll in the "Wonders" column] Master key 
+(Open any door)
+Vampiric [Weapon]  
+(Recovers 1 HP with each attack)
+6 [Roll in the "Magic Item" column] Potion of Luminescence 
+(Worth like two torches)
+Boatman's Oar
+(1d6+1 Dmg; ignores Intangible)
+Table : boss
+1d6 Dungeon Boss
+1 The room is covered with cobwebs. In the center of the web is the Spider Queen (20 HP; 3 Damage; Paralyze).
+2 In the center of the room is a large mass of mucus that writhes to form the Death Dessert (30 HP; 2 Damage).
+3 The sinister figure in the center of the room carries an oar. He is the Death Boatman (20 HP; 2 Dmg; Deathtouch). 
+4 In the center of the room is an open coffin and the Master Vampire (20 HP; 5 Dmg; Regeneration) is waking up.
+5 This room is covered by war banners. In the center is the ghost of the Eternal Warrior (10 HP; 5 Dmg; Intangible).
+6 Trapped by several chains inside the room, the Vampiric Beast (19 HP; 7 Dmg) squirms with rage.
+Table : w eapon
+1d6 Weapon
+1 Femur (1d6-1 Damage)
+2 Pickaxe (1d6 Damage) 
+3 Dagger (1d6 Damage)
+4 Warhammer (1d6+1 Damage)
+5 Sickle (1d6+1 Damage) 
+6 Glaive (1d6+2 Dmg; Two-handed)
+Table : aRmo R
+1d6 Armor
+1 Ring (0 HP)
+2 Bracelets (2 HP)
+3 Boots (3 HP)
+4 Shoulderpads (3 HP)
+5 Helm (4 HP)
+6 Breastplate (10 HP)

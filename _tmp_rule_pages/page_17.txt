@@ -1,0 +1,59 @@
+17
+Table : R ewa RD
+1d6 Treasure Wonders Magic Item
+1 Mana Potion  
+(Recovers all Spells)
+Crown of the beheaded prince 
+(Does not die in blade traps)
+Bone [Armor]
+(-1 HP)
+2 Health Potion  
+(Recovers all HP)
+Potion of Luck 
+(Ignores the next activated Trap)
+[Armor] of Strength 
+(+1 Damage)
+3 Magic Scroll 
+(Random Basic Magic; Use once)
+Potion of Luck 
+(Ignores the next activated Trap)
+[Armor] of the Special Guard 
+(+1 HP)
+4 Valuable jewel  
+(worth 2d6 x 10 Coins in the town)
+Potion of Fury 
+(Damage +2 until the end of the fight)
+[Weapon] of Destruction 
+(Deals +2 damage)
+5 [Roll in the "Wonders" column] Sapphire of Magic 
+(Learn a random Spell)
+Vampiric [Weapon]  
+(Recovers 1 HP with each attack)
+6 [Roll in the "Magic Item" column] Lamp 
+(No need to use hands to light)
+Vorpal [Weapon]  
+(Kills instantly when get '6' on the die)
+Table : boss
+1d6 Dungeon Boss
+1 Greenish cloud covers the room. Lying on an altar is the Emperor Scorpio (20 HP; 3 Damage; Poison).
+2 On a great throne is the giant skeleton of the Skeleton King (12 HP; 7 Damage; Undead).
+3 Floating on an altar is the Queen of Bladed Hands (11 HP; 10 Damage).
+4 Flying around your sarcophagus is the Ghost King of the Lost Swamp (10 HP; 4 Damage; Intangible).
+5 In this room are the walking skeletons of the Seven Necrotic Kings (4 HP; 1 Damage; Undead).
+6 From inside a sarcophagus comes the Lich King of the Ethernal Wars (22 HP; 6 Damage; Necromancy, Undead).
+Table : w eapon
+1d6 Weapon
+1 Shovel (1d6-1 Damage)
+2 Sword (1d6 Damage) 
+3 Axe (1d6+1 Damage)
+4 Warhammer (1d6+1 Damage)
+5 Sickle (1d6+1 Damage) 
+6 Scythe (1d6+2 Dmg; Two-handed)
+Table : aRmo R
+1d6 Armor
+1 Ring (0 HP)
+2 Bracelets (2 HP)
+3 Boots (3 HP)
+4 Shoulderpads (3 HP)
+5 Helm (4 HP)
+6 Breastplate (10 HP)

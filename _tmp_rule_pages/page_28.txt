@@ -1,0 +1,58 @@
+28
+When you are in a city or fortress you can do these 
+actions:
+Rest: Spend 1 coin and recover all your Hit Points 
+(HP) and spells consumed.
+Fix: Spend 1 coin to recover all HP from an 
+armor.
+Buy: Spend 1 coin and add 1 torch or 1 provision. 
+You can only carry a maximum of 10 torches and 20 
+provisions.
+Sell: You can sell any item in any city for 1 coin. 
+Magic items can be sold for 1d6-1 coins. If it is a 
+Fortress, double this value.
+Ask: You can ask where the nearest dungeon to 
+town is (see below).
+Hire Boat: If you are in a city or fortress beside a 
+water terrain, you can spend 1 coin and go on water 
+terrain. You will travel normally but once you enter non-
+water terrain you will leave the boat.
+Different cultures
+In addition to the options on the left, each city has 
+an extra action depending on the race of the location:
+Human: Can eliminate a Curse or Cursed Iten for 
+200 coins.
+Dwarf: You can buy a Lamp for 40 coins. With the 
+lamp you can use both hands in combat.
+Elf: You can buy a pair of Elven Boots (2 HP) for 
+60 coins. With them you can only spend 1 provision to 
+move through forests.
+Gnome: You can learn a random Basic Magic for 
+80 coins. 
+Goblin: You can buy a Verdosa Potion for 30 coins. 
+When drinking roll a die. If it's 3 or more you regain all 
+your HP. If not you will be itchy for a whole day.
+Orc: You can buy an Orc Gladio (1d6+1 damage) 
+for 70 coins.
+- Cities and Fortresses -
+Affinity between Races
+If you are of any race that has an affinity for the city or fortress, you can enter and do city actions normally. 
+However, some places you will be banned from entering or trading.
+Table : affiniTy 
+Your Race
+City/Fortress
+Human Dwarven Elven Gnome Goblin Orc
+Human Ok Ok Ok Ok Ok Not allowed
+Dwarf Ok Ok Not allowed Ok Not allowed Not allowed
+Elf Ok Not allowed Ok Ok Not allowed Not allowed
+Gnome Ok Ok Ok Ok Ok Not allowed
+Halfling Ok Ok Ok Ok Ok Ok
+Pixie Ok Not allowed Ok Ok Ok Not allowed
+Catfolk Ok Ok Ok Ok Ok Not allowed
+Rinoceroid Ok Ok Ok Ok Ok Not allowed
+Lightbugster Ok Ok Ok Ok Ok Not allowed
+Slimeman Ok Ok Ok Ok Ok Ok
+Dragonkin Ok Not allowed Not allowed Ok Ok Ok
+Goblin Ok Not allowed Not allowed Ok Ok Ok
+Orc/Ogre Not allowed Not allowed Not allowed Not allowed Ok Ok
+Other race... Ok Ok Ok Ok Ok Not allowed

@@ -1,0 +1,6 @@
+{
+  "travel_events": [
+    { "id": "traveling_adventurer", "weight": 5 },
+    { "id": "wandering_merchant", "weight": 3 }
+  ]
+}

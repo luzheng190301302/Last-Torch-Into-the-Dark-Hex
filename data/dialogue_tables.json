@@ -1,0 +1,30 @@
+{
+  "topics": {
+    "ask_old_seals": {
+      "id": "ask_old_seals",
+      "label": "Ask About The Old Seals",
+      "result_type": "world_goal_rumor",
+      "allowed_reaction_bands": ["neutral", "trusted", "revered"]
+    },
+    "ask_rumors": {
+      "id": "ask_rumors",
+      "label": "Ask For Rumors",
+      "result_type": "rumor_bundle"
+    },
+    "ask_hazards": {
+      "id": "ask_hazards",
+      "label": "Ask About Nearby Hazards",
+      "result_type": "hazard_warning"
+    },
+    "ask_extra_dungeons": {
+      "id": "ask_extra_dungeons",
+      "label": "Ask About Nearby Dungeons",
+      "result_type": "extra_dungeon_lead"
+    },
+    "trade_supplies": {
+      "id": "trade_supplies",
+      "label": "Trade",
+      "result_type": "trade"
+    }
+  }
+}

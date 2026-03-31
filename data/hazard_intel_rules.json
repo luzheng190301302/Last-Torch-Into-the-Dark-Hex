@@ -1,0 +1,9 @@
+{
+  "hazard_types": [
+    "storm",
+    "avalanche",
+    "sand_storm",
+    "blizzard",
+    "portal_instability"
+  ]
+}

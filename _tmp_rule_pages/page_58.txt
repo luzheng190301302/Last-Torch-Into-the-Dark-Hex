@@ -1,0 +1,73 @@
+58
+- Entrails -  
+You see a huge, monstrous mass of shapeless flesh and mucus. It looks like it's a colossal 
+creature that came from any other world, maybe from space or a nightmare. You find an entrance that 
+appears to be an open mouth. You just see a disgusting, dark tunnel into the creature.
+Table : segmen Ts
+1d6 Following a Wide Tunnel Following a Narrow Tunnel
+1 If 3 large organs have already appeared, this is the dun-
+geon exit. Otherwise, the tunnel goes on. It ends up in a small Organ.
+2 Wide tunnel follows. There is a narrow tunnel on the side. It ends up in a big Organ.
+3 Wide tunnel follows. There is a narrow tunnel on the side. It ends up in a big Organ.
+4 Wide tunnel follows. There is a narrow tunnel on the side. A small Organ. Narrow tunnel goes on.
+5 Arrives in a big Organ. Wide tunnel goes forward. Narrow tunnel goes on.
+6 Arrives in a big Organ. Wide tunnel goes forward. The tunnel splits into two narrow tunnels.
+Table : sec ReT passage
+1d6 Secret Passage
+1 You have activated a Trap!
+2 There's nothing here.
+3 A Treasure in the midst of a lot of mucus!
+4 A Treasure in the midst of a lot of mucus!
+5 A Treasure in the midst of a lot of mucus!
+6 You found a Narrow Tunnel.
+Table : R oom  c on Ten T
+2d6 Room Content
+2 Everything is awash in blue liquid. Spend 1 more 
+torch to get out of this organ.
+3 A Chest hidden in the middle of the gray goo.
+4 This is a dry organ with pores in the walls.
+5 Tentacles swing from the ceiling.
+6 This organ has thick, wrinkled walls.
+7 Translucent sticky goops on all sides.
+It may have Secret Passage.
+8 This organ appears to be like the tunnel.
+9 Looks like someone has been living in this organ. 
+There is a camp with some 1d6 Treasures.
+10 Translucent sticky goops on all sides.
+It may have Secret Passage.
+11
+This organ is covered in a dark, stinking ooze. You 
+can see some bones of assorted creatures inside 
+of this goo.
+12 You see 2d6 Treasures strewn among a sort of 
+whitish mucus.
+Table : T Rap
+1d6 Trap
+1 The walls close quickly (8 damage).
+2
+Acid squirts from the pores of the walls corrodes a 
+piece of armor you're wearing (your choice).3
+4
+5 Everything moves but nothing happens.
+6 Everything moves but nothing happens.
+Table : m ons TeRs
+2d6 Monsters
+2 Poorly Digested Birthday Cake
+(80 HP; 5 dmg; Weakness)
+3 Giant Tick
+(17 HP; 7 dmg; Regeneration)
+4 Gut Cleaner Orc
+(6 HP; 2 dmg; Loot)
+5 Carrion Worm
+(18 HP; 4 dmg; Weakness)
+6 2d6 Hemogoblin 
+(1 HP; 1 dmg; Explosive)
+7 - 8 There are no monsters in this room.
+9 Giant Roundworm
+(9 HP; 2 dmg)
+10 2 Giant Roundworms
+(9 HP; 2 dmg)
+11 3 Giant Roundworms
+(9 HP; 2 dmg)
+12 4 Giant Roundworms
+(9 HP; 2 dmg)

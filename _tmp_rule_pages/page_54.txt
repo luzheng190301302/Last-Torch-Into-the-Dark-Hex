@@ -1,0 +1,71 @@
+54
+- Laboratory -  
+The entrance to this dungeon is an abandoned tower in ruins. Entering you will find a large trapdoor 
+already open with a stairway covered in slime and plants. Downstairs you can see a rusty metal door.
+Table : segmen Ts
+1d6 Open from a Staircase Open from a Corridor Open from a Room
+1 Corridor with another door. Small room with another door. Large hall with pillars.
+2 Corridor with another door. Medium size room with another door. Large hall with pillars.
+3 Corridor with two other doors. Medium size room with another door. Corridor with another door.
+4 Corridor with two other doors. Medium size room with another door. Corridor with another door.
+5 Corridor with three other doors. Wide room with two other doors. Staircase with a door in the end.
+6 Corridor with three other doors. Wide room with two other doors. Staircase with a door in the end.
+Table : sec ReT passage
+1d6 Secret Passage
+1 You have activated a Trap!
+2 There's nothing here.
+3 There's nothing here.
+4 Found a hidden Chest!
+5 Found a hidden Chest!
+6 Passage to a Staircase.
+Table : R oom  c on Ten T
+2d6 Room Content
+2
+Cabinets with bodies of dead creatures stuffed or 
+in glass jars.
+It may have Secret Passage.
+3 Table with a dry human body.
+It may have Secret Passage.
+4 Three cells with dead animals.
+It may have Secret Passage.
+5 Wardrobe with 1d6 Treasures.
+6 Large library of alchemy books.
+7 Large table with 1d6 Treasures.
+8 Table with some books and notes.
+9
+Large cauldron with strange liquid. If you want to 
+drink, roll on the Potion table and find out which 
+potion you just drank.
+10 Well covered by garbage and 1 treasure.
+11 Table with various kitchen items.
+It may have Secret Passage.
+12 Room with a crown under the bed and a Chest.
+Table : T Rap
+1d6 Trap
+1 A blade cuts off one of your hands.
+2 Acid squirts from the ceiling destroying a piece of 
+armor you're wearing.
+3 You fall into a hole with stakes (3 damage).
+4 Emerges a Killer Blob (9 HP; 3 dmg; Regen)
+5 You hear a click, but nothing happens.
+6 You hear a click, but nothing happens.
+Table : m ons TeRs
+2d6 Monsters
+2 Sewn Ogre 
+(40 HP; 3 dmg; Undead, Weakness)
+3 Floating Evil Eye 
+(20 HP; 2 dmg; Paralyze)
+4 2 Toxic zombies
+(4 HP; 3 dmg; Undead, Poison)
+5 Toxic zombie 
+(4 HP; 3 dmg; Undead, Poison)
+6 1d6 Living Chairs (2 HP; 1 dmg)
+7-8 There are no monsters in this room.
+9 Killer Blob
+(9 HP; 3 dmg; Regeneration)
+10 3 Mutant Rats
+(6 HP; 3 dmg)
+11 3 Toxic Hounds 
+(5 HP; 3 dmg; Poison)
+12 Aberration 
+(29 HP; 4 dmg; Weakness)

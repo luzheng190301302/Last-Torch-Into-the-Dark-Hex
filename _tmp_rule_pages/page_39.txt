@@ -1,0 +1,141 @@
+39
+- New Spells -
+T
+able
+: 
+n
+a
+T
+u
+R
+e
+ 
+s
+pells
+1d6
+Spell
+Effect
+1
+Natural Cure
+Recovers 12 HP.
+2
+Vimes
+Leaves a monster without attacking for 1d6 turns.
+3
+Camouflage
+Can ignore an Event generated in a forest or swamp territory.
+4
+Create Food
+Creates 2d6 Provisions.
+5
+Summon Wolf
+Summons a Wolf (4 HP; Damage 2) to help you until the end of the fight.
+6
+Insect Rain
+Attack that deals 7 damage to all opponents.
+T
+able
+: D
+ea
+TH
+ 
+s
+pells
+1d6
+Spell
+Effect
+1
+Ethereal Body
+Until the end of the fight, all damage you take will be reduced by 1 point.
+2
+Absorb Soul
+After a fight, recover 5 HP for each monster killed.
+3
+Banish the Dead
+Destroy any Undead that are in the same area as you.
+4
+Fire of the Dead
+After a fight, you get 2 torches for every monster you killed.
+5
+Summon Skeleton
+Summons a Skeleton (4 HP; Damage 1; Undead) that will stay until you exit the dungeon.
+6
+Awakening
+Summons 1d6 Skeletons (4 HP; Damage 1; Undead) to aid you until the end of combat.
+T
+able
+: 
+e
+lemen
+T
+al
+ 
+s
+pells
+1d6
+Spell
+Effect
+1
+Summon Elemental
+Summons an Elemental (3 HP; Damage 2) to aid you until the end of the fight.
+2
+Stone Armor
+Creates a piece of armor with 5 HP. It destroys itself after you leave the dungeon.
+3
+Cold Ray
+Deals 4 damage to one monster and it cannot attack next turn.
+4
+Lightning
+Deals 6 damage to one monster.
+5
+Fireball
+Deals 5 damage to all monsters in the same room.
+6
+Collapse
+A dungeon room is completely destroyed with everything inside.
+T
+able
+: 
+a
+D
+vance
+D
+ 
+s
+pells
+2d6
+Spell
+Effect
+2
+Insect Rain
+Attack that deals 7 damage to all opponents.
+3
+Open Portal
+You can open a temporary Portal. You don't know where it's going.
+4
+Create Food
+Creates 2d6 Provisions.
+5
+Paralyze
+Leave all monsters in a room without attacking for 2 turns.
+6
+Fly
+Can move through any land without spending any Provision and activate Event.
+7
+Reload Mana
+Recovers 1 use of another spell.
+8
+Magic Shield
+Once created, it can absorb 4 damage points. Can cast more than one.
+9
+Stone Armor
+Creates a piece of armor with 5 HP. It destroys itself after you leave the dungeon.
+10
+Magic Blast
+Attack that deals 12 damage.
+11
+Summon Elemental
+Summons an Elemental (3 HP; Damage 2) to aid you until the end of the fight.
+12
+Ethereal Body
+Until the end of the fight, all damage you take will be reduced by 1 point.

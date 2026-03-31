@@ -1,0 +1,70 @@
+46
+- Sewers -  
+Every fortress has a sewer complex. Going down a manhole by a dirty metal ladder. You arrive at 
+a tunnel at an intersection with 4 corridors with water flows (north, south, east and west). Every tunnel 
+here has stinky, dark shallow water running through.
+Table : segmen Ts
+1d6 Following a Tunnel Open from a Tunnel Open from a Room
+1 Tunnel that ends in a Floodgate. A small room. A small room.
+2 Tunnel follows. Has a Floodgate. A small room. A small room.
+3 Tunnel follows. Has a Floodgate. An average room. An average room.
+4 Tunnel follows. A room with a Floodgate. An average room.
+5 Tunnel follows making a curve. A room with a Floodgate. A tunnel that goes on.
+6 Tunnel follows. Has a ladder. A room with a Floodgate. A tunnel that goes on.
+Table : sec ReT passage
+1d6 Secret Passage
+1 You have activated a Trap!
+2 There's nothing here.
+3 There's nothing here.
+4 There's nothing here.
+5 Found a hidden Treasure!
+6 There is a hidden door here.
+Table : R oom  c on Ten T
+2d6 Room Content
+2 It's all flooded. Spend 1 torch to leave the room.
+3 Destroyed closet with a Chest inside.
+4 Destroyed furniture.
+It may have Secret Passage.
+5
+8 stacked crates. If you investigate roll 1 dice 
+for each. If '1', it activates a Trap. If it's '5' or 
+more, you have found 1 Treasure.
+6 Trash pile with a Treasure inside.
+7 Dirt everywhere.
+It may have Secret Passage.
+8 A dirty bed and a sign of a recent fire.
+It may have Secret Passage.
+9 Trash pile with a Treasure inside.
+10 A metal ladder leads to the surface.
+It may have Secret Passage.
+11 A trapdoor that leads to a Laboratory.
+12 A lost Chest.
+Table : T Rap
+1d6 Trap
+1 One of your arms is cut off by a blade.
+2 An explosion! (4 damage).
+3 Gust of acid (3 damage).
+4 A dart hits you (1 damage).
+5 You hear a click, but nothing happens.
+6 You hear a click, but nothing happens.
+Table : m ons TeRs
+2d6 Monsters
+2 Rat swarm 
+(20 HP; 2 dmg; Regeneration)
+3 Cockroaches swarm
+(26 HP; 1 dmg; Regeneration)
+4 1d6 Goblins 
+(3 HP; 1 dmg; Explosive)
+5 Sewer Worm
+(10 HP; 3 dmg; Poison)
+6 1d6 Giant Rats 
+(2 HP; 1 dmg)
+7 - 8 There are no monsters in this room.
+9 Trash Golem 
+(15 HP; 4 dmg; Weakness)
+10 4 Bandids 
+(5 HP; 2 dmg; Loot)
+11 Walking Slime 
+(10 HP; 1 Damage; Loot; Regeneration)
+12 Giant Crocodile 
+(30 HP; 5 dmg)

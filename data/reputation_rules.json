@@ -1,0 +1,18 @@
+{
+  "caps": {
+    "min": -100,
+    "max": 100
+  },
+  "global": {
+    "starting_value": 0
+  },
+  "factions": {
+    "human": { "starting_value": 0 },
+    "dwarven": { "starting_value": 0 },
+    "elven": { "starting_value": 0 },
+    "gnome": { "starting_value": 0 },
+    "goblin": { "starting_value": 0 },
+    "orc": { "starting_value": 0 },
+    "adventurers_guild": { "starting_value": 0 }
+  }
+}

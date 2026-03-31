@@ -1,0 +1,56 @@
+35
+Exotic Races
+These are races that came from some distant 
+continent. When playing with one of them, you start out 
+in a water territory surrounded by water territories. You 
+are on a boat.
+Rinoceroid: They live in big cities in the distant 
+savannas. Some do not adapt to this life and prefer to 
+go out into the world in search of adventure.
+Samambro: Plant-like beings live peacefully in 
+small communities in a distant jungle. They don't cause 
+war and prefer to listen to music and tell jokes.
+Corvino: They have no cities and live in isolated 
+huts in distant swamps. Some end up traveling in 
+search of wealth and fame.
+Patovsky: They live in a great nation built on a 
+great civil war. Some travel the world looking to find 
+political allies.
+Pandakhan: Conquerors and territorialists, these 
+people have already conquered half of the continent 
+where they live. Some travel the world in search of 
+becoming a new great emperor of the place.
+Sharkin: They live in big underwater cities in the 
+middle of the ocean. They have a very closed society 
+and do not allow anyone to enter or leave. Only criminals 
+are exiled and sent to the surface.
+Monstrous Races
+      These people are seen as monsters by all civilized 
+peoples. You start the game in an Orc or Goblin town 
+in a Mountain or Forest territory (respectively).
+Goblin: Goblins live in packs and besides enjoying 
+playing with explosives, they have a great tendency to 
+spontaneously explode. Their cities are big, made of 
+hollow tree trunks and dirt.
+Orc: Orcs live in large heavily militarized cities. 
+They have a great sense of hierarchy and will impose 
+their laws on everyone.
+Centaur: In the past, centaurs banded together 
+to destroy civilizations just for fun. Until the arrival of 
+humans, when they lost to the competition. The few 
+who still live have allied themselves with orcs and 
+goblins, and some of them even rule goblin cities.
+Fungoid: All Fungoid originates in a single city: 
+Fungopolis. A mega underground city so hidden that 
+few people know where it is. After leaving there, a 
+Fungoid looks for another civilization to live with, and 
+they usually ally themselves with goblins and orcs.
+Ogre: Big and dumb. They cannot form a simple 
+sentence and can be fooled by the dumbest goblin. 
+They usually live with goblins and orcs in their cities, 
+providing services of all kinds.
+Dragonkin: No one knows how they come 
+about, but sometimes they come from dragon eggs 
+abandoned by the female. With no way out, they end up 
+allied with the orcs where they live in their cities. Some 
+goblins worship them as gods.

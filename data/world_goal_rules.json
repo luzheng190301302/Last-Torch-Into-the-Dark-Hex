@@ -1,0 +1,28 @@
+{
+  "main_story_stage": "intro",
+  "intro_revealed": false,
+  "world_heart_status": "sealed",
+  "sigils": {
+    "iron": {
+      "label": "Iron Sigil",
+      "required_clues": 3,
+      "required_clue_types": ["knowledge", "geography", "artifact"],
+      "guardian_id": "iron_warden",
+      "boon_id": "warden_judgement"
+    },
+    "grave": {
+      "label": "Grave Sigil",
+      "required_clues": 3,
+      "required_clue_types": ["knowledge", "geography", "artifact"],
+      "guardian_id": "nameless_king",
+      "boon_id": "listen_to_the_dead"
+    },
+    "rift": {
+      "label": "Rift Sigil",
+      "required_clues": 3,
+      "required_clue_types": ["knowledge", "geography", "artifact"],
+      "guardian_id": "gate_devourer",
+      "boon_id": "folded_paths"
+    }
+  }
+}
